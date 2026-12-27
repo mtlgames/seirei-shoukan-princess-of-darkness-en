@@ -12,4 +12,5 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| `text.md` | where the text is, script format, renderer, free space | read from files and disassembly; not yet hooked in the emulator |
+| `graphics.md` | pictures with text, what gets redrawn | surveyed from all TIMs and the opening movie |
