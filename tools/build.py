@@ -1,7 +1,7 @@
 """Build the translated disc: build/seirei_en.bin (both tracks) + .cue.
 
     python -X utf8 tools/build.py              # the translation
-    python -X utf8 tools/build.py --identity   # no edits: exit 1 unless the image equals the dump byte for byte
+    python -X utf8 tools/build.py --identity   # no changes: exit 1 unless the image equals the dump byte for byte
 
 Checks the dump against rom.sha1, unpacks it to work/disc/ if that is missing, then packs it again with mkpsxiso.
 edits() returns the changed files. They reach the image through `source` attributes in a generated layout, so
@@ -98,17 +98,59 @@ def edits():
     return {}
 
 
+def text_files():
+    """{disc path: original bytes} of every file the translation will replace: the scripts and the EXEs."""
+    unpack()
+    tree = DISC / "tree"
+    return {p.relative_to(tree).as_posix(): p.read_bytes()
+            for p in sorted([*tree.glob("MSG/**/*.MSG"), *tree.glob("BIN/*.EXE")])}
+
+
+def cue_indices(cue):
+    """[(track, index, sector)] of a cue sheet, sectors counted from the start of the disc: a FILE's times are
+    relative to it, so each earlier FILE's length is added."""
+    found, base, size, track = [], 0, 0, 0
+    for line in cue.read_text(encoding="utf-8").splitlines():
+        words = line.split()
+        if words[:1] == ["FILE"]:
+            base += size
+            size = (cue.parent / line.split('"')[1]).stat().st_size // SECTOR
+        elif words[:1] == ["TRACK"]:
+            track = int(words[1])
+        elif words[:1] == ["INDEX"]:
+            m, s, f = map(int, words[2].split(":"))
+            found.append((track, int(words[1]), base + (m * 60 + s) * 75 + f))
+    return found
+
+
+def identity():
+    """Repack with every file the translation touches replaced by its own bytes, so the replacement path is the one
+    under test. Returns the problems; none means both tracks and the track positions equal the dump's."""
+    out = ROOT / "build/identity.bin"
+    pack(text_files(), out)
+    bad = differences(out)
+    problems = [f"{len(bad)} sectors differ {bad[:20]}"] if bad else []
+    got, want = cue_indices(out.with_suffix(".cue")), cue_indices(CUE)
+    if got != want:
+        problems.append(f"track positions {got}, the dump's {want}")
+    if not problems:  # half a gigabyte; a failed image stays for a look
+        out.unlink()
+        out.with_suffix(".cue").unlink()
+    return problems
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--identity", action="store_true")
     a = ap.parse_args()
     check_rom.check()
     if a.identity:
-        out = ROOT / "build/identity.bin"
-        pack({}, out)
-        bad = differences(out)
-        print(f"identity: {len(bad)} sectors differ {bad[:20]}" if bad else "identity: byte-identical to the dump")
-        return 1 if bad else 0
+        problems = identity()
+        for p in problems:
+            print(f"identity: {p}")
+        if not problems:
+            print("identity: byte-identical to the dump")
+        return 1 if problems else 0
     pack(edits(), OUT)
     print(f"built {OUT.relative_to(ROOT).as_posix()}")
     return 0
