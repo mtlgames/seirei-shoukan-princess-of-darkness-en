@@ -49,7 +49,18 @@ The gate reuses them when the input files, routes and viewer match the previous 
   95 glyphs in `tbl/latin.txt` pack to 12 bytes each including advance. VISUAL expands them for the
   existing glyph packer. MAIN and CAMP retain texture caching, use byte keys and measure even cache hits.
   Their menu draw and sizing routines share the same widths. They interpret ~cRGB as a colour.
-* EXE text is plain ASCII except the card title. Preserve printf conversions exactly, including widths.
+* After a command between two lines (every voice line), the reader at 0x80030380 sets the column count so that the
+  next text starts a new row. It must be one less than the row length: 63 for our 64. With the original's 15 the
+  next message got a blank row, and its last row fell out of the window. Tested by running the reader in Unicorn
+  (`tests/test_latin.py`).
+* The message windows of CAMP (0x8002461C) and MAIN (0x8002B994) got an x set by hand for each Japanese text and a width
+  in 16px cells. Our sizing routine also returns the exact width in v1 and the centred x in v0, and the window uses
+  those, so a window fits its text and stands in the middle whatever the caller asks for. Rows inside a window stay
+  left-aligned: a Yes/No row, `CAMP-00f50` (fixed panel) and the title in `MAIN-01638` are centred with leading spaces
+  (4px each), so adjust those when the text around them changes.
+* `layout.final()` puts the last wait of a page that a [cls] wipes behind its last word: there is no button there.
+* EXE text is plain ASCII except the card title. Preserve printf conversions exactly, including widths
+  (`CAMP-00d14` and `CAMP-00eb8` pad the chapter to two places, `%-2s`, so the columns line up: seen with "Chapter 13").
   For a literal percent in a format use %%. Unit-name and item pointers can move into the remaining
   conversion-code space. The build refuses relocation for code references and indexed records. Check
   every slot including the final NUL. In VISUAL the first 12 choice records need an eight-space indent

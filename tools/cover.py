@@ -75,6 +75,10 @@ def screens(number):
                 seen.add(places[spot])
                 continue
             filled = set()
+            if program == "VISUAL":  # logged from the second letter on; "\0" keeps the rest from passing as a line
+                seen |= {e["id"] for e, whole, _ in entries[program]
+                         if whole[1:] == text or whole[0] != "%" and "%" in whole and pattern(whole[1:]).fullmatch(text)}
+                text = "\0" + text
             for e, _, wanted in entries[program]:
                 for m in wanted.finditer(text):
                     seen.add(e["id"])

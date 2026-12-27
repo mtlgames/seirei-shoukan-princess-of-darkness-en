@@ -18,8 +18,9 @@ embedded in `CAMP.EXE` at 0x1240 is a 16x48 icon).
 
 All redrawn 2026-12-28: `tools/gfx.py` draws `gfx/text.json` onto the disc's own TIMs, `gfx/out/` shows the results,
 `build.edits()` puts them on the disc. Same size, VRAM place and CLUT count as the originals. **Verified** in the
-emulator (warps `intro_3`, `prologue`, `credits`): a chapter card, the first narration page, the last ending paragraph,
-STAFF and NO00. The other pages and the attack plates are not seen in game yet (phase 8).
+game from cold boots: all of them, by the phase 8 tours (`tools/tour.py`: 13 chapter cards, 13 narration and ending
+pages, STAFF, NO00-NO08; `tools/menus.py plate`: the 21 plates, each in a real fight). `tools/centred.py` measures that
+narration, cards and plates stand on the original's centre lines.
 
 - Narration: PROLOGUE.MSG and STAGE13B.MSG show one paragraph at a time, `ISPRITE (layer, clut)-(clut x, y)-(screen x, y)
   -(width, height)-(source x, y)-...`. The English takes other rows, so `gfx.show()` rewrites height and source y.

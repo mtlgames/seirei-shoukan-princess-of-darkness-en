@@ -115,6 +115,26 @@ def test_a_command_between_two_lines_leaves_no_blank_row(lines, shown):
     assert read_script(latin.assemble("VISUAL", path.read_bytes()), script).decode("ascii") == shown
 
 
+@pytest.mark.parametrize("program, window, record, opened", [
+    ("CAMP", 0x8002461C, 0x8003F604, 0x80023344), ("MAIN", 0x8002B994, 0x8004C598, 0x800228D0)])
+@pytest.mark.parametrize("rows", [["Game saved."], ["~c832Could not access", "the memory card."], ["Retreat?", ""]])
+def test_a_message_window_fits_its_text_and_stands_in_the_middle(program, window, record, opened, rows):
+    path = latin.ROOT / f"work/disc/tree/BIN/{program}.EXE"
+    if not path.exists() or not (latin.ROOT / "tools/armips/armips.exe").exists():
+        pytest.skip("needs unpacked disc and armips")
+    cpu, reg = machine(latin.assemble(program, path.read_bytes()))
+    cpu.mem_write(0x10000, "\n".join(rows).encode("ascii") + b"\0")
+    for r, val in [(reg.UC_MIPS_REG_A0, 1), (reg.UC_MIPS_REG_A1, 16), (reg.UC_MIPS_REG_A2, 100),
+                   (reg.UC_MIPS_REG_A3, 0x80010000), (reg.UC_MIPS_REG_SP, 0x80012000), (reg.UC_MIPS_REG_GP, 0x80011000)]:
+        cpu.reg_write(r, val)
+    cpu.emu_start(window, opened, count=2000)
+    assert cpu.reg_read(reg.UC_MIPS_REG_PC) % 2**32 == opened
+    x, y, width, height = struct.unpack("<4h", cpu.mem_read(record % 0x200000 + 4, 8))
+    assert width == max(latin.pixels(r.removeprefix("~c832")) for r in rows) + 3
+    assert abs(x + width / 2 - 160) <= 1
+    assert (y, height) == (100, 16 * len(rows) + 3)
+
+
 def test_name_relocation_and_sizing_hook():
     path = latin.ROOT / "work/disc/tree/BIN/CAMP.EXE"
     if not path.exists() or not (latin.ROOT / "tools/armips/armips.exe").exists():

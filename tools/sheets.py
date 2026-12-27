@@ -1,6 +1,6 @@
 """Contact sheets for the visual QA from the tour's shots: English on the left, the original on the right, one row each.
 
-    python -X utf8 tools/sheets.py          work/qa/tour/<story|pictures|menus>/*.png
+    python -X utf8 tools/sheets.py [story] [menus]          work/qa/tour/<story|pictures|menus>/*.png
 
 Story pages are cut to the dialogue window at twice the size, twelve rows a sheet; pictures and menus stay whole
 frames. The sheets are rebuilt from the shots every time, so run it after tools/tour.py and tools/menus.py: both skip
@@ -67,7 +67,7 @@ def held(rom, name, disc):
 
 
 def story():
-    count = 0
+    count, seen = 0, set()
     for name, (path, disc) in tour.scripts().items():
         stops, _ = tour.pages("en", path, disc)
         en, jp = tour.RUNS / "en" / name, tour.RUNS / "jp" / name
@@ -84,7 +84,8 @@ def story():
         old = held("jp", name, disc)
         for n, shot in sorted(held("en", name, disc).items()):
             im = load(shot)
-            if not blank(im):
+            if not blank(im) and im.tobytes() not in seen:  # NOW LOADING and the empty window come up in every script
+                seen.add(im.tobytes())
                 full.append((f"{name} {shot.stem}", im, load(old[n]) if n in old else None))
         for i, part in enumerate(batches(full, 4), 1):
             sheet(OUT / f"pictures/{name}_{i:02}.png", part)
@@ -100,8 +101,10 @@ def screens():
         labels = [label for _, label in case.shots] + ([case.pick[2]] if case.pick else [])
         for label in labels:
             shot = f"{menus.file_name(label)}.png"
+            # an unpoked talk picks its lines at random: the other disc's shot is of other lines
+            dice = name.endswith("_as_is")
             groups.setdefault(kind, []).append((f"{name}: {label}", load(menus.RUNS / "en" / name / shot),
-                                                load(menus.RUNS / "jp" / name / shot)))
+                                                None if dice else load(menus.RUNS / "jp" / name / shot)))
     for kind, rows in groups.items():
         for i, part in enumerate(batches(rows, 4), 1):
             sheet(OUT / f"menus/{kind}_{i:02}.png", part)
@@ -109,9 +112,15 @@ def screens():
 
 
 def main():
-    for part in ("story", "pictures", "menus"):
-        shutil.rmtree(OUT / part, ignore_errors=True)
-    n = story() + screens()
+    only = sys.argv[1:] or ["story", "menus"]
+    n = 0
+    if "story" in only:
+        shutil.rmtree(OUT / "story", ignore_errors=True)
+        shutil.rmtree(OUT / "pictures", ignore_errors=True)
+        n += story()
+    if "menus" in only:
+        shutil.rmtree(OUT / "menus", ignore_errors=True)
+        n += screens()
     print(f"{n} shots on {len(list(OUT.rglob('*.png')))} sheets in {OUT.relative_to(ROOT).as_posix()}")
 
 

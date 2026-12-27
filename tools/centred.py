@@ -2,8 +2,9 @@
 
     python -X utf8 tools/centred.py
 
-Narration pages, chapter cards and skill plates, row by row, against the original's centre line. Choice rows, menus and
-prompts are left-aligned in the original too: they are not measured here.
+Narration pages, chapter cards and skill plates, row by row, against the original's centre line. Menus and choice rows
+are left-aligned in the original too. Message windows centre themselves (tools/latin.asm); tests/test_latin.py measures
+that on the game's own code.
 """
 import sys
 from pathlib import Path

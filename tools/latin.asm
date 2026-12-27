@@ -259,17 +259,28 @@ keep_width:
     b measure
     addiu t9,t9,1
 measured:
+    move v1,t8
     addiu t8,t8,15
     beqz a1,no_width
     srl t8,t8,4
     sw t8,0(a1)
 no_width:
     beqz a2,done
-    nop
+    srl v0,v1,1
     sw t9,0(a2)
 done:
+    addiu a0,zero,158
     jr t6
-    nop
+    subu v0,a0,v0
 .endarea
+; The message window's x was set by hand for each Japanese text. The sizing
+; routine also returns the width in pixels (v1) and the x that centres a window
+; of that width + 3 on the screen (v0): use both.
+.org draw+0x534
+    nop
+.org draw+0x53c
+    sh v0,4(a2)
+.org draw+0x548
+    nop
 .endif
 .close

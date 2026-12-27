@@ -554,7 +554,7 @@
  {
   "id": "MAIN-01638",
   "jp": "　　　レベルアップ！　　[n]ＨＰ　＋%-2d　ＭＰ　＋%d[n]ＳＴＲ＋%-2d　ＤＥＦ＋%d[n]ＡＧＩ＋%-2d　ＩＮＴ＋%d[n]ＬＵＫ＋%-2d[n]",
-  "en": "           Level Up![n]HP +%-2d   MP +%d[n]STR +%-2d   DEF +%d[n]AGI +%-2d   INT +%d[n]LUK +%-2d[n]",
+  "en": "        Level Up![n]HP   +%-2d    MP   +%d[n]STR +%-2d    DEF  +%d[n]AGI  +%-2d    INT  +%d[n]LUK +%-2d[n]",
   "off": 5688,
   "room": 116,
   "dup": "MAIN-01638"

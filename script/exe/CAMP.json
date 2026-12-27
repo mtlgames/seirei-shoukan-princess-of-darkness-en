@@ -322,7 +322,7 @@
  {
   "id": "CAMP-00ed8",
   "jp": "再開してもよろしいですか？[n]　はい…[~c832]○[~c888]　　いいえ…[~c558]×[~c888]",
-  "en": "Continue from this file?[n]  Yes: [~c832]O[~c888]    No: [~c558]X[~c888]",
+  "en": "Continue from this file?[n]       Yes: [~c832]O[~c888]    No: [~c558]X[~c888]",
   "off": 3800,
   "room": 72,
   "dup": "CAMP-00ed8"
@@ -338,7 +338,7 @@
  {
   "id": "CAMP-00f50",
   "jp": "対象キャラクタ選択[n]",
-  "en": "Choose a character[n]",
+  "en": "   Choose a character[n]",
   "off": 3920,
   "room": 20,
   "dup": "CAMP-00f50"
@@ -354,7 +354,7 @@
  {
   "id": "CAMP-01034",
   "jp": "すでにデータが存在します。[n]上書きしてもよろしいですか？[n]　はい…[~c832]○[~c888]　　　いいえ…[~c558]×[~c888]",
-  "en": "This file already has data.[n]Overwrite it?[n]  Yes: [~c832]O[~c888]    No: [~c558]X[~c888]",
+  "en": "This file already has data.[n]Overwrite it?[n]         Yes: [~c832]O[~c888]    No: [~c558]X[~c888]",
   "off": 4148,
   "room": 104,
   "dup": "CAMP-01034"
@@ -362,7 +362,7 @@
  {
   "id": "CAMP-0109c",
   "jp": "メモリーカードがフォーマットされて[n]いないので、データが書き込めません。[n]フォーマットしてもよろしいですか？[n]　　　はい…[~c832]○[~c888]　　　いいえ…[~c558]×[~c888]",
-  "en": "The memory card is not formatted,[n]so data cannot be saved.[n]Format it now?[n]  Yes: [~c832]O[~c888]    No: [~c558]X[~c888]",
+  "en": "The memory card is not formatted,[n]so data cannot be saved.[n]Format it now?[n]                Yes: [~c832]O[~c888]    No: [~c558]X[~c888]",
   "off": 4252,
   "room": 160,
   "dup": "CAMP-0109c"
@@ -411,7 +411,7 @@
  {
   "id": "CAMP-014cc",
   "jp": "開始してもよろしいですか？[n]　はい…[~c832]○[~c888]　　いいえ…[~c558]×[~c888]",
-  "en": "Start the battle now?[n]  Yes: [~c832]O[~c888]    No: [~c558]X[~c888]",
+  "en": "Start the battle now?[n]      Yes: [~c832]O[~c888]    No: [~c558]X[~c888]",
   "off": 5324,
   "room": 72,
   "dup": "CAMP-014cc"

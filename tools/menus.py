@@ -3,8 +3,9 @@
     python -X utf8 tools/menus.py [CASE ..] [--jobs 8] [--only en|jp] [--list]
 
 A few cold boots (tools/debug/warp.lua + state.lua) leave a savestate a program; each case then plays a short route from
-one of them on the recompiler, with RAM pokes (tools/debug/poke.lua) that pick the message, item, unit or skill to show.
-Cases whose inputs are unchanged are skipped. Shots: work/qa/menu_run/<en|jp>/<case>/<label>.png.
+one of them, with RAM pokes (tools/debug/cases.lua) that pick the message, item, unit or skill to show. One emulator plays
+many cases, so the tour needs few of the machine's emulator slots. On the English disc tools/debug/drawn.lua logs what
+the game drew. Cases whose inputs are unchanged are skipped. Shots: work/qa/menu_run/<en|jp>/<case>/<label>.png.
 """
 import argparse
 import hashlib
@@ -22,11 +23,11 @@ from skill import SCRIPTS
 from tour import ROMS, disc_file
 
 sys.path.append(SCRIPTS)
-from pool import run_cmd, run_pool
+from pool import current, mark, run_cmd, run_pool
 
 ROOT = build.ROOT
 RUNS = ROOT / "work/qa/menu_run"
-LUA = [ROOT / "tools/debug" / f for f in ("warp.lua", "state.lua", "poke.lua", "drawn.lua")]
+LUA = [ROOT / "tools/debug" / f for f in ("warp.lua", "state.lua", "cases.lua", "drawn.lua")]
 BASE = latin.BASE
 NAMES = {"MAIN": 0x56C18, "CAMP": 0x2266C}  # file offset of the first unit name
 
@@ -59,6 +60,7 @@ CAMP_MESSAGES = [(0xC0C, 8, 100), (0xC38, 40, 100), (0xC5C, 56, 100), (0xC90, 48
 BATTLE_MESSAGES = [(0x12F0, 92, 60), (0x1338, 100, 40)]
 TABLES = [(0x8002_0274, 0x40, 12), (0x8002_0574, 0x40, 12)]  # choices, what Fitt says for each
 SPIRITS = 0x80020874  # five blocks of 10 first replies and 5 answers, 0x80 bytes each
+LOADED = 0x80030150  # code well behind the tables: once it is there, the disc no longer overwrites them
 
 
 def keys(text):
@@ -113,8 +115,8 @@ def cases():
     for off, x, y in CAMP_MESSAGES:
         c = out[f"camp_message_{off:05x}"] = Case("camp")
         c.pokes = [call(0x80026FAC, 0x8002461C, x, y, BASE + off)]
-        c.go("up circle").shot(f"CAMP-{off:05x} forced", 60)
-    out["camp_start"] = Case("camp").go("up circle").shot("start", 60)
+        c.go("down down down down circle").shot(f"CAMP-{off:05x} forced", 60)
+    out["camp_start"] = Case("camp").go("down down down down circle").shot("start", 60)
 
     # memory card: the real thing, on an empty card, one with a damaged file, and an unformatted one
     c = out["camp_files"] = Case("camp").go("down down circle").shot("save, empty card", 300)
@@ -133,13 +135,15 @@ def cases():
     for n in range(7):
         c.shot(f"command {n + 1}").go("right")
     c = out["battle_levels"] = Case("battle").go("right right circle")
+    c.fight = {"char": 0, "ally": False}  # level 50: all three skill levels are there
     for n in range(3):
         c.shot(f"level {n + 1}").go("right")
     c = out["battle_item_menu"] = Case("battle").go("right right right circle").shot("use").go("right").shot("equip")
     for name, first, columns in (("items", "circle", 6), ("equip", "right circle", 5)):
         out[f"battle_{name}"] = Case("battle").go(f"right right right circle {first}").grid(name, columns)
     out["battle_end"] = Case("battle").go("right right right right circle").shot("end turn", 60)
-    out["battle_retreat"] = Case("battle").go("right right right right right right circle").shot("retreat", 60)
+    c = out["battle_retreat"] = Case("battle").go("right right right right right right circle").shot("retreat", 60)
+    c.go("circle").shot("retreated", 400)
     for off, x, y in BATTLE_MESSAGES:
         c = out[f"battle_message_{off:05x}"] = Case("battle")
         c.pokes = [call(0x80032610, 0x8002B994, x, y, BASE + off)]
@@ -170,7 +174,7 @@ def cases():
     for n, e in enumerate(e for e in extract.load(extract.SCRIPT / "exe/MAIN.json") if e["off"] >= 0x56C18):
         c = out[f"battle_name_{n:02}"] = Case("battle")
         c.name = e["id"]
-        c.go("right").shot(f"name {e['id']}", 60)
+        c.go("right right circle circle").shot(f"name {e['id']}", 60)  # the panel is drawn again here
 
     # skill plates: a real fight for each character and level
     for char, who in enumerate(("Fitt", "Prim", "Shura", "Marm", "Silk", "Gaia", "Rena")):
@@ -211,7 +215,7 @@ def talk_blob(rom, spirit, n, k):
     slots = [bytes(data[at + i * 0x80:at + (i + 1) * 0x80]) for i in range(15)]
     for i in range(15):
         data[at + i * 0x80:at + (i + 1) * 0x80] = slots[n if i < 10 else 10 + n % 5]
-    return SPIRITS - 0x600, exe[SPIRITS - BASE:SPIRITS - BASE + 4], bytes(data)
+    return SPIRITS - 0x600, exe[LOADED - BASE:LOADED - BASE + 4], bytes(data)
 
 
 def lua_table(words):
@@ -226,21 +230,33 @@ def name_pointers(rom, program):
             if e["off"] >= NAMES[program] and "%" not in e["jp"]}
 
 
-def setup(rom, c, out):
-    """The case's Lua globals."""
-    lines = ["POKES = {" + ", ".join(f"{{at = {p['at']}, {lua_table(p['words'])}}}" for p in c.pokes) + "}"]
+def watched(rom, program):
+    """Addresses of the strings the text function never gets itself: unit names, and the camp's two formats of the
+    chapter number, which sprintf reads for the file lists."""
+    if program == "VISUAL":
+        return []
+    formats = [BASE + 0x2269C, BASE + 0x226A4] if program == "CAMP" else []
+    return sorted({*name_pointers(rom, program).values(), *formats})
+
+
+def setup(rom, name, c):
+    """(the case as an entry of cases.lua's CASES, the bytes of its blob.bin)"""
+    route = ", ".join("{%s, '%s'}" % tuple(s.split()) for s in [*c.route, "10 -"])
+    shots = [f for f, _ in c.shots] + (list(range(c.pick[0], c.pick[1], 8)) if c.pick else [])
+    parts = [f"name = '{name}'", f"route = {{{route}}}", f"shots = {{{', '.join(f'[{f}] = true' for f in shots)}}}",
+             "pokes = {" + ", ".join(f"{{at = {p['at']}, {lua_table(p['words'])}}}" for p in c.pokes) + "}"]
     if c.name:
-        lines.append(f"NAME = 0x{name_pointers(rom, 'MAIN')[c.name]:X}")
+        parts.append(f"unit = 0x{name_pointers(rom, 'MAIN')[c.name]:X}")
     if c.fight:
-        name = struct.unpack_from("<I", disc_file(rom, "BIN/MAIN.EXE"), CHARACTERS + 0x6C * c.fight["char"])[0]
-        lines.append(f"FIGHT = {{char = {c.fight['char']}, name = 0x{name:X}, "
+        who = struct.unpack_from("<I", disc_file(rom, "BIN/MAIN.EXE"), CHARACTERS + 0x6C * c.fight["char"])[0]
+        parts.append(f"fight = {{char = {c.fight['char']}, name = 0x{who:X}, "
                      f"ally = {'true' if c.fight['ally'] else 'nil'}}}")
+    data = b""
     if c.blob:
         addr, magic, data = talk_blob(rom, *c.blob)
-        (out / "blob.bin").write_bytes(data)
-        lines.append(f"BLOB = {{file = [[{(out / 'blob.bin').as_posix()}]], addr = 0x{addr:X}, "
-                     f"when = {{0x{SPIRITS:X}, 0x{int.from_bytes(magic, 'little'):X}}}}}")
-    return "\n".join(lines) + "\n"
+        parts.append(f"blob = {{file = [[{(RUNS / rom / name / 'blob.bin').as_posix()}]], addr = 0x{addr:X}, "
+                     f"when = {{0x{LOADED:X}, 0x{int.from_bytes(magic, 'little'):X}}}}}")
+    return "{" + ", ".join(parts) + "}", data
 
 
 def state_key(rom, name):
@@ -268,8 +284,8 @@ def file_name(label):
     return re.sub(r"[^-\w ]", "", label)
 
 
-def plate_shot(out, name):
-    """Of the frames of a fight, the one where the plate (x 210-290, y 210-226, a blue field) shows best."""
+def plate_shot(shots, target):
+    """Keep the frame of a fight where the plate (x 210-290, y 210-226, a blue field) shows best."""
     from PIL import Image
 
     def blue(path):
@@ -279,43 +295,54 @@ def plate_shot(out, name):
         plate = im.crop((212, 212, 288, 224)).tobytes()
         return sum(1 for r, g, b in zip(*[iter(plate)] * 3) if b > 90 and b > 2 * r and b > 2 * g)
 
-    shots = sorted(out.glob("f0*.png"))
     best = max(shots, key=blue, default=None)
     if best is None or blue(best) < 100:
         return False
-    best.rename(out / f"{name}.png")
+    best.rename(target)
     for s in shots:
         s.unlink(missing_ok=True)
     return True
 
 
-def emulator(rom, state, out, route, *more, prove=False):
-    """prove: on the interpreter with tools/debug/drawn.lua, which logs what the game draws."""
-    if prove:
-        program, names = STATES[state][1], []
-        if program != "VISUAL":
-            at = name_pointers(rom, program).values()
-            names = ["--var", f"NAMES={{{lua_table(sorted(set(at)))}}}"]
-        more = [*more, "--debugger", "--var", f"PROGRAM='{program}'", *names, "--script", str(LUA[3])]
-    script = ROOT / "tools/emu_run.py" if prove else Path(SCRIPTS) / "emu.py"
-    return run_cmd([sys.executable, "-X", "utf8", str(script), str(ROMS[rom]), "--out", str(out), "--state-in",
-                    str(RUNS / rom / "_state" / state / "start.sstate"), "--route-str", ";".join([*route, "10 -"]),
-                    "--stall", "120", *more], out / "run.txt", 400)
+def emulator(rom, out, played, card=None):
+    """Play the cases {name: Case}, all from one state, in one emulator. On the English disc with drawn.lua, which
+    needs the interpreter's hooks except for VISUAL."""
+    out.mkdir(parents=True, exist_ok=True)
+    for old in out.glob("*.png"):
+        old.unlink()
+    entries = []
+    for name, c in played.items():
+        entry, blob = setup(rom, name, c)
+        entries.append(entry)
+        (RUNS / rom / name).mkdir(parents=True, exist_ok=True)
+        (RUNS / rom / name / "blob.bin").write_bytes(blob)
+    state = next(iter(played.values())).state
+    program = STATES[state][1]
+    hooks = rom == "en" and program != "VISUAL"
+    head = [f"START = [[{(RUNS / rom / '_state' / state / 'start.sstate').as_posix()}]]",
+            "CASES = {\n" + ",\n".join(entries) + "\n}", f"PROGRAM = '{program}'",
+            f"NAMES = {{{lua_table(watched(rom, program))}}}"]
+    (out / "list.lua").write_text("\n".join(head) + "\n", encoding="utf-8")
+    scripts = [out / "list.lua", LUA[2], *([LUA[3]] if rom == "en" else [])]
+    length = sum(frames(c.route) + 40 for c in played.values()) + 200
+    return run_cmd([sys.executable, "-X", "utf8", str(ROOT / "tools/emu_run.py" if hooks else Path(SCRIPTS) / "emu.py"),
+                    str(ROMS[rom]), "--out", str(out), "--frames", str(length), "--stall", "200",
+                    *(["--debugger"] if hooks else []), *(["--sav", str(card)] if card else []),
+                    *(a for s in scripts for a in ("--script", str(s)))], out / "run.txt", 300 + length // 8)
 
 
 def make_card(rom, kind, out):
     """A memory card image: "blank" was never formatted; "damaged" has a save the game wrote, copied to file 2, and
     file 1 with a wrong sum (files of 0x200 bytes from 0x2200, the sum in the last word)."""
+    out.mkdir(parents=True, exist_ok=True)
     card = out / "card.mcd"
     if kind == "blank":
         card.write_bytes(bytes(0x20000))
         return card
-    first = out / "save"
-    first.mkdir(exist_ok=True)
-    c = Case("camp").go("down down circle").shot("", 300).go("circle").shot("", 500)
-    if emulator(rom, "camp", first, c.route):
+    first = Case("camp").go("down down circle").shot("", 300).go("circle").shot("", 500)
+    if emulator(rom, out / "save", {"_save": first}):
         return None
-    data = bytearray((first / "memcard1.mcd").read_bytes())
+    data = bytearray((out / "save/memcard1.mcd").read_bytes())
     if not any(data[0x2200:0x2400]):
         return None
     data[0x2400:0x2600] = data[0x2200:0x2400]
@@ -324,38 +351,69 @@ def make_card(rom, kind, out):
     return card
 
 
-def play(job, table):
-    rom, name = job.split("/")
-    c = table[name]
-    out = RUNS / job
-    out.mkdir(parents=True, exist_ok=True)
-    for old in out.glob("*.png"):
+def collect(rom, name, c, out, log):
+    """Move a played case's shots and log lines to its own folder. False when something is missing."""
+    home = RUNS / rom / name
+    for old in home.glob("*.png"):
         old.unlink()
-    marks = out / "case.lua"
-    marks.write_text(setup(rom, c, out), encoding="utf-8")
-    shots = [f for f, _ in c.shots]
-    if c.pick:
-        shots += range(c.pick[0], c.pick[1], 8)
-    card = make_card(rom, c.card, out) if c.card else None
-    if c.card and not card:
-        print(f"{job}: the game wrote no save", flush=True)
-        return 1
-    rc = emulator(rom, c.state, out, c.route, "--shots", ",".join(map(str, shots)), "--script", str(marks), "--script",
-                  str(LUA[2]), *(["--sav", str(card)] if card else []), prove=rom == "en")
-    if rc:
-        return rc
+    (home / "log.txt").write_text(log, "utf-8")
+    shot = lambda f: out / f"{name}@{f:06d}.png"
+    if not all(shot(f).is_file() for f, _ in c.shots):
+        return False
     for f, label in c.shots:
-        (out / f"f{f:06d}.png").rename(out / f"{file_name(label)}.png")
-    if c.pick and not plate_shot(out, c.pick[2]):
-        print(f"{job}: no plate in {c.pick[0]}-{c.pick[1]}", flush=True)
+        shot(f).rename(home / f"{file_name(label)}.png")
+    return not c.pick or plate_shot(sorted(out.glob(f"{name}@*.png")), home / f"{file_name(c.pick[2])}.png")
+
+
+def play(chunk, table):
+    """chunk: (disc, number, case names). 0 when every case has its shots; the finished ones are marked either way."""
+    rom, number, names = chunk
+    todo = {n: table[n] for n in names if not current(RUNS / rom / n / "done", key(f"{rom}/{n}", table))}
+    out = RUNS / rom / "_batch" / number
+    kind = table[names[0]].card
+    card = make_card(rom, kind, out) if kind else None
+    if kind and not card:
+        print(f"{rom}/{names[0]}: the game wrote no save", flush=True)
         return 1
-    return 0
+    rc = emulator(rom, out, todo, card)
+    log = (out / "log.txt").read_text("utf-8", "replace") if (out / "log.txt").is_file() else ""
+    played = dict(re.findall(r"^CASE (\S+)\n(.*?)^END \1$", log, re.M | re.S)) if rc == 0 else {}
+    missing = 0
+    for name, c in todo.items():
+        if name in played and collect(rom, name, c, out, played[name]):
+            mark(RUNS / rom / name / "done", key(f"{rom}/{name}", table))
+        else:
+            missing += 1
+            print(f"{rom}/{name}: not all shots (emulator exit {rc})", flush=True)
+    return rc or int(missing > 0)
+
+
+def chunks(rom, names, table):
+    """The cases to play, by state, cut into runs of about the same length. A case with a card of its own is alone."""
+    out = []
+    for state in STATES:
+        same = [n for n in names if table[n].state == state]
+        out += [[n] for n in same if table[n].card]
+        most, size = (8000 if rom == "en" and STATES[state][1] != "VISUAL" else 20000), None
+        for n in same:
+            if table[n].card:
+                continue
+            length = frames(table[n].route)
+            if size is None or size + length > most:
+                out.append([])
+                size = 0
+            out[-1].append(n)
+            size += length
+    return [(rom, f"{table[c[0]].state}_{c[0]}", tuple(c)) for c in out]
 
 
 def key(job, table):
     rom, name = job.split("/")
     c = table[name]
-    h = hashlib.sha1((state_key(rom, c.state) + repr(sorted(vars(c).items(), key=str))).encode())
+    text, blob = setup(rom, name, c)
+    h = hashlib.sha1((state_key(rom, c.state) + repr(sorted(vars(c).items(), key=str)) + text).encode() + blob)
+    if rom == "en":
+        h.update(repr(watched(rom, STATES[c.state][1])).encode())
     for f in LUA[2:4 if rom == "en" else 3]:
         h.update(f.read_bytes())
     return h.hexdigest()
@@ -380,10 +438,12 @@ def main():
     if bad := [j for j, r in states.items() if r.startswith("FAIL")]:
         print("states failed:", *bad)
         return 1
-    done = run_pool([f"{r}/{n}" for r in roms for n in names], lambda j: play(j, table), workers=a.jobs,
-                    marker=lambda j: RUNS / j / "done", key=lambda j: key(j, table))
-    failed = [j for j, r in done.items() if r.startswith("FAIL")]
-    print(f"menu tour: {len(done) - len(failed)}/{len(done)} ok" + "".join(f"\n  FAILED {j}" for j in failed))
+    jobs = [f"{r}/{n}" for r in roms for n in names]
+    fresh = lambda j: current(RUNS / j / "done", key(j, table))
+    work = [c for r in roms for c in chunks(r, [n for n in names if not fresh(f"{r}/{n}")], table)]
+    run_pool(work, lambda c: play(c, table), workers=a.jobs, cost=lambda c: sum(frames(table[n].route) for n in c[2]))
+    failed = [j for j in jobs if not fresh(j)]
+    print(f"menu tour: {len(jobs) - len(failed)}/{len(jobs)} ok" + "".join(f"\n  FAILED {j}" for j in failed))
     return 1 if failed else 0
 
 

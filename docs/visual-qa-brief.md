@@ -11,11 +11,17 @@ small label above each row names the message or screen. Judge the left half; the
 - `story/*`: the dialogue window, one row a message. The window shows three text rows and **scrolls**: the first one or
   two rows often are the end of the message before, as on the right. The new message is the last text in the window and
   must be complete: it ends with punctuation, and the text next to it in the original has nothing the English lacks.
+  A message of more than three rows scrolls while it types, in the original too, so its last shot starts mid-sentence:
+  then the rows above it on the sheet, labelled `<id>_part1`, `_part2`.., show its beginning (they can be on the sheet
+  before). Those are shot while the text still types: there the lowest row may stop early or lack its last letter, and
+  the right half is empty. Judge the rows above the lowest one.
 - `pictures/*`: whole frames: narration, chapter cards, story art, credits.
 - `menus/*`: whole frames: camp, shop-like lists, prompts, battle messages, status panels, skill name plates (the small
   blue plate at the lower right of a fight), after-battle talk. Values are test values (99 of everything, Lv99, any
   item with any amount): numbers are never an issue, how they fit is. A row whose label ends in "forced" shows a
-  message on a screen where the game would not show it: judge only the message's own window.
+  message on a screen where the game would not show it: judge only the message's own window. "choice, both rows forced"
+  shows one answer on both rows, on both discs. `battle_name_*` puts every unit's name on one unit's panel, and `plate_*`
+  makes one unit into each character: a name beside another character's portrait or figure is no issue there.
 
 An `issue` is any of:
 - Japanese still visible in the left half (the logo 精霊召喚 / プリンセス オブ ダークネス stays Japanese on purpose);

@@ -16,8 +16,8 @@ BASE = 0x8001F800
 HOOKS = {"VISUAL": (0x8003D298, 0), "CAMP": (0x8002C444, 0x8002412C), "MAIN": (0x800384D8, 0x8002B4A4)}
 CONTROL = re.compile(r"\[(W[0-9K]|cls|n)\]")
 # SHA-1 of the dump's bytes under hook_spans(): the build stops if the patch would land on anything else.
-HOOK_SHA1 = {"VISUAL": "da0a67ac7e991cd42800135753a139f6cd224f48", "CAMP": "14743ddcefaec9c0ec4d66b66b3da4ba13b7e099",
-             "MAIN": "c8fc2199aec8d978d40ab5727ab9e57e8f6bd711"}
+HOOK_SHA1 = {"VISUAL": "da0a67ac7e991cd42800135753a139f6cd224f48", "CAMP": "c03634a78b77d78df09dfead25d20d274d3d8a7f",
+             "MAIN": "eecd8d33031cc4417fa241cdb049585b31e69da8"}
 
 
 def font_data():
