@@ -17,10 +17,13 @@ from skill import SCRIPTS
 
 
 def interpreter(cmd):
-    """The command with -dynarec swapped, when it starts PCSX-Redux on a disc; any other command unchanged."""
-    if isinstance(cmd, (list, tuple)) and "-loadiso" in cmd:
+    """PCSX-Redux on a disc: -dynarec swapped. A child emu.py (scene_states.py starts one per scene): started through
+    this file instead, so its emulator gets the swap too. Any other command unchanged."""
+    if not isinstance(cmd, (list, tuple)):
+        return cmd
+    if "-loadiso" in cmd:
         return ["-interpreter" if x == "-dynarec" else x for x in cmd]
-    return cmd
+    return [__file__ if Path(str(x)) == Path(SCRIPTS) / "emu.py" else x for x in cmd]
 
 
 class Popen(subprocess.Popen):

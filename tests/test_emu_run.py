@@ -16,6 +16,11 @@ def test_emulator_gets_the_interpreter():
     assert emu_run.interpreter(cmd) == ["pcsx-redux.main", "-loadiso", "game.cue", "-no-debugger", "-interpreter"]
 
 
+def test_a_child_emu_py_starts_through_emu_run():
+    cmd = ["python", "-X", "utf8", str(Path(emu_run.SCRIPTS) / "emu.py"), "game.cue"]
+    assert emu_run.interpreter(cmd) == ["python", "-X", "utf8", emu_run.__file__, "game.cue"]
+
+
 def test_other_commands_are_untouched():
     assert emu_run.interpreter(["taskkill", "-dynarec"]) == ["taskkill", "-dynarec"]
     assert emu_run.interpreter("a string -dynarec") == "a string -dynarec"
