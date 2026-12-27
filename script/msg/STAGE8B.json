@@ -58,18 +58,18 @@
  {
   "id": "STAGE8B-008",
   "jp": "しかし　一度に魔族二体が[n]攻撃して来るとは・・・[WK]",
-  "en": "But to think that two demons would attack us at once...",
+  "en": "Still, I can't believe two demons came at us at once...",
   "line": 62,
   "count": 2,
-  "speaker": "Prim"
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8B-009",
   "jp": "魔獣の数も相当なものだった[WK]",
-  "en": "There were a great many demon beasts, too.",
+  "en": "There were a whole lot of demon beasts, too.",
   "line": 65,
   "count": 1,
-  "speaker": "Gaia"
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8B-010",
@@ -77,7 +77,7 @@
   "en": "Oh, Master!",
   "line": 73,
   "count": 1,
-  "speaker": "Silk"
+  "speaker": "Prim"
  },
  {
   "id": "STAGE8B-011",
@@ -85,7 +85,7 @@
   "en": "The demons' hold is breaking. The demon beasts are turning back into humans!",
   "line": 75,
   "count": 2,
-  "speaker": "Silk"
+  "speaker": "Prim"
  },
  {
   "id": "STAGE8B-012",

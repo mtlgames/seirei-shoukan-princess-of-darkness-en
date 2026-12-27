@@ -242,7 +242,7 @@
  {
   "id": "STAGE11A-031",
   "jp": "この世界に限らず[n]暗闇を恐れないものはいないわ[WK]",
-  "en": "It's not just in this world. There's no one who isn't afraid of the dark.",
+  "en": "It's not only this world. Everyone everywhere is afraid of the dark.",
   "line": 357,
   "count": 2,
   "speaker": "Rena"
@@ -378,10 +378,10 @@
  {
   "id": "STAGE11A-048",
   "jp": "あれは・・・[WK]",
-  "en": "What's that...?",
+  "en": "What is that...?",
   "line": 458,
   "count": 1,
-  "speaker": "Fitt"
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE11A-049",
@@ -421,7 +421,7 @@
   "en": "Dammit!",
   "line": 478,
   "count": 1,
-  "speaker": "Shura"
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE11A-054",

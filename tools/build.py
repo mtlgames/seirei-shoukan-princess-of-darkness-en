@@ -24,6 +24,7 @@ NAME = "Seirei Shoukan - Princess of Darkness (Japan)"
 CUE = ROOT / f"rom/{NAME}.cue"
 TRACKS = [ROOT / f"rom/{NAME} (Track {n}).bin" for n in (1, 2)]
 OUT = ROOT / "build/seirei_en.bin"
+SPLIT = ROOT / "build/release"
 WRITES = ROOT / "build/writes"
 MKPSXISO = ROOT / "tools/mkpsxiso/mkpsxiso-2.30-win64"
 SECTOR = 2352
@@ -155,10 +156,43 @@ def identity():
     return problems
 
 
+def split(image=OUT, out=SPLIT):
+    """The release layout, as the player has the dump: a patched Track 1, the original Track 2 and the original .cue.
+    image holds both tracks and its audio is Track 2 unchanged (tools/discdiff.py), so Track 1 is all before it."""
+    audio = TRACKS[1].read_bytes()
+    out.mkdir(parents=True, exist_ok=True)
+    with open(image, "rb") as f:
+        data = f.read(image.stat().st_size - len(audio))
+        if f.read() != audio:
+            sys.exit(f"{image.name} does not end with Track 2: not split")
+    (out / TRACKS[0].name).write_bytes(data)
+    (out / TRACKS[1].name).write_bytes(audio)
+    shutil.copyfile(CUE, out / CUE.name)
+
+
+def split_problem(image=OUT, out=SPLIT):
+    """None when the release layout's two tracks joined are image, byte for byte."""
+    at = 0
+    with open(image, "rb") as whole:
+        for track in TRACKS:
+            with open(out / track.name, "rb") as part:
+                while a := part.read(SECTOR * 4096):
+                    if whole.read(len(a)) != a:
+                        return f"{out.name}/{track.name} differs from {image.name} after byte {at}"
+                    at += len(a)
+        return f"{image.name} is longer than the two tracks" if whole.read(1) else None
+
+
 def main():
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap =argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--identity", action="store_true")
+    ap.add_argument("--split", action="store_true", help="also write build/release/, the layout the patch makes")
+    ap.add_argument("--split-check", action="store_true", help="exit 1 unless build/release/ still is the built image")
     a = ap.parse_args()
+    if a.split_check:
+        problem = split_problem()
+        print(problem or "split: the two tracks are the built image")
+        return 1 if problem else 0
     check_rom.check()
     if a.identity:
         problems = identity()
@@ -174,6 +208,9 @@ def main():
         (WRITES / f"{name}.txt").write_text("".join(f"{off:X} {old.hex()} {new.hex()} {by}\n"
                                                     for off, old, new, by in rows), encoding="utf-8")
     print(f"built {OUT.relative_to(ROOT).as_posix()}")
+    if a.split:
+        split()
+        print(f"split into {SPLIT.relative_to(ROOT).as_posix()}/")
     return 0
 
 

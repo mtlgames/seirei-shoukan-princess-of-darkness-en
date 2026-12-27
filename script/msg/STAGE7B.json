@@ -26,18 +26,18 @@
  {
   "id": "STAGE7B-004",
   "jp": "助けてもらって[n]喜んでいるんですよ[WK]",
-  "en": "He's happy because you saved him!",
+  "en": "He's happy because you saved him.",
   "line": 110,
   "count": 2,
-  "speaker": "Silk"
+  "speaker": "Prim"
  },
  {
   "id": "STAGE7B-005",
   "jp": "マスターのことが[n]解るみたいです[WK]",
-  "en": "It looks like he can tell what you're like, Master.",
+  "en": "He seems to understand what kind of person you are, Master.",
   "line": 113,
   "count": 2,
-  "speaker": "Silk"
+  "speaker": "Prim"
  },
  {
   "id": "STAGE7B-006",
@@ -138,18 +138,18 @@
  {
   "id": "STAGE7B-018",
   "jp": "うーん・・・[n]私達が知らないとなると[WK]",
-  "en": "Hmm... If even we don't know what he is...",
+  "en": "Hmm... If even we dunno what he is...",
   "line": 192,
   "count": 2,
-  "speaker": "Prim"
+  "speaker": "Shura"
  },
  {
   "id": "STAGE7B-019",
   "jp": "魔獣の類でもなさそうだし[WK]",
-  "en": "He does not seem to be any kind of demon beast, either.",
+  "en": "And he don't seem like any kinda demon beast, either.",
   "line": 195,
   "count": 1,
-  "speaker": "Gaia"
+  "speaker": "Shura"
  },
  {
   "id": "STAGE7B-020",
@@ -234,7 +234,7 @@
  {
   "id": "STAGE7B-030",
   "jp": "この妖精に[n]水の加護が[n]ありますように・・・[WK]",
-  "en": "May this fairy have the protection of the water...",
+  "en": "May this fairy[n]have the protection[n]of the water...",
   "line": 278,
   "count": 3,
   "speaker": "Marm"

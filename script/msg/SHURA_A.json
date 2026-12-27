@@ -18,7 +18,7 @@
  {
   "id": "SHURA_A-003",
   "jp": "[W3]いや・・・[W4]別に用って訳じゃないんだ[W9]けど[n]・・・・・・・・[n][W4]なあマスタ[W7]ー・・・[n][W4]がさつな精霊って[n]嫌じゃないかな？[WK]",
-  "en": "Nah... It's not like I need anything... ... Hey, Master... Don't ya hate it when a spirit's all rough around the edges?",
+  "en": "Nah... It's not like I need anything, but... Hey, Master... Don't ya hate it when a spirit's all rough around the edges?",
   "line": 64,
   "count": 5,
   "speaker": "Shura"
@@ -66,7 +66,7 @@
  {
   "id": "SHURA_A-009",
   "jp": "[W3]そこが好きなんだけど・・って[n]言ったんです[W8]！　　[n][W3]マスターが好きなの[W9]！　　[n][W3]こんな事何度も言わせないでくださいよ[W9]！　　　[n][W4]私はこうゆーの苦手なんだか[W9]ら・・・[WK]",
-  "en": "I said, that's what I love about you! I love you, Master! Please don't make me say it over and over! I'm no good at this sort of thing...",
+  "en": "I said, that's what I love about you! I love you, Master! Please don't make me keep sayin' it! I'm lousy at this stuff...",
   "line": 113,
   "count": 5,
   "speaker": "Shura"
@@ -106,7 +106,7 @@
  {
   "id": "SHURA_A-014",
   "jp": "プリムがオレの事見てたのは[n]彼女のお母さんがオレの生みの親と契約してた精霊だったからで　初めての契約が彼女なのもシュラと出会うまで契約の重さってやつを知らなかったからだよ・・・[WK]",
-  "en": "Prim watched over me because her mom was my birth parent's spirit. And I made my first pact with Prim because, until I met you, Shura, I didn't know what a pact really meant...",
+  "en": "Prim watched over me because her mom was the spirit in a pact with one of my birth parents. And I made my first pact with Prim because, until I met you, Shura, I didn't know what a pact really meant...",
   "line": 171,
   "count": 2,
   "speaker": "Fitt"
@@ -130,7 +130,7 @@
  {
   "id": "SHURA_A-017",
   "jp": "[W9]え・・・[n]シュラもって・・・[n]マスターも？　　[n][W7]マスターも・・・[n]私の事・・・[WK]",
-  "en": "Huh...? Shura... \"too\"...? You too, Master? You... love me...?",
+  "en": "Huh...? \"You love me, too, Shura\"...? Then you too, Master? You... love me...?",
   "line": 195,
   "count": 5,
   "speaker": "Shura"

@@ -893,7 +893,7 @@
  {
   "id": "VISUAL-039f8",
   "jp": "何て言おう？　　　　",
-  "en": "What now?",
+  "en": "What to say?",
   "off": 14840,
   "room": 24,
   "dup": "VISUAL-039f8",
@@ -902,7 +902,7 @@
  {
   "id": "VISUAL-03a10",
   "jp": "何て言おう？[n]%s[n]%s",
-  "en": "What now?[n]%s[n]%s",
+  "en": "What to say?[n]%s[n]%s",
   "off": 14864,
   "room": 20,
   "dup": "VISUAL-03a10",

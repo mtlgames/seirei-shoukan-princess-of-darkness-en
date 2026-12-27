@@ -114,10 +114,10 @@
  {
   "id": "STAGE9A-015",
   "jp": "この気[n]ただ事じゃありません・・・[WK]",
-  "en": "There's something very wrong about this presence...",
+  "en": "This presence... There's something really wrong about it...",
   "line": 223,
   "count": 2,
-  "speaker": "Prim"
+  "speaker": "Silk"
  },
  {
   "id": "STAGE9A-016",
@@ -125,7 +125,7 @@
   "en": "What could it be?",
   "line": 226,
   "count": 1,
-  "speaker": "Prim"
+  "speaker": "Silk"
  },
  {
   "id": "STAGE9A-017",
@@ -170,10 +170,10 @@
  {
   "id": "STAGE9A-022",
   "jp": "近くに魔族が[n]いるのかもしれません・・・[WK]",
-  "en": "There may be a demon nearby...",
+  "en": "Maybe there's a demon nearby...",
   "line": 258,
   "count": 2,
-  "speaker": "Prim"
+  "speaker": "Silk"
  },
  {
   "id": "STAGE9A-023",
@@ -202,10 +202,10 @@
  {
   "id": "STAGE9A-026",
   "jp": "マスター　きっと[n]夢でも見たんですよ[WK]",
-  "en": "Maybe you just dreamed it, Master!",
+  "en": "Maybe you just dreamed it, Master.",
   "line": 293,
   "count": 2,
-  "speaker": "Silk"
+  "speaker": "Prim"
  },
  {
   "id": "STAGE9A-027",
@@ -237,7 +237,7 @@
   "en": "Yes! I'm sure you did!",
   "line": 317,
   "count": 1,
-  "speaker": "Silk"
+  "speaker": "Prim"
  },
  {
   "id": "STAGE9A-031",
@@ -357,7 +357,7 @@
   "en": "It can't be... You mean that demon is Princess Rena?",
   "line": 488,
   "count": 3,
-  "speaker": "Silk"
+  "speaker": "Prim"
  },
  {
   "id": "STAGE9A-046",
@@ -365,7 +365,7 @@
   "en": "A demon giving off an aura that evil...?",
   "line": 492,
   "count": 2,
-  "speaker": "Gaia"
+  "speaker": "Prim"
  },
  {
   "id": "STAGE9A-047",
@@ -421,15 +421,15 @@
   "en": "Master, that demon...",
   "line": 521,
   "count": 1,
-  "speaker": "Prim"
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE9A-054",
   "jp": "今までとは比べ物に[n]ならないくらいの戦闘値です[WK]",
-  "en": "Her battle power is beyond anything we've faced until now!",
+  "en": "Her battle power is beyond anything we have faced until now!",
   "line": 523,
   "count": 2,
-  "speaker": "Prim"
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE9A-055",
@@ -437,7 +437,7 @@
   "en": "Please be careful!",
   "line": 526,
   "count": 1,
-  "speaker": "Prim"
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE9A-056",
@@ -450,10 +450,10 @@
  {
   "id": "STAGE9A-057",
   "jp": "あの魔族からでている・・・[WK]",
-  "en": "It's coming from that demon...",
+  "en": "It's comin' from that demon...",
   "line": 537,
   "count": 1,
-  "speaker": "Silk"
+  "speaker": "Shura"
  },
  {
   "id": "STAGE9A-058",
@@ -482,10 +482,10 @@
  {
   "id": "STAGE9A-061",
   "jp": "マスター　敵がきます[WK]",
-  "en": "Master, the enemy is coming.",
+  "en": "Master, the enemy's coming!",
   "line": 570,
   "count": 1,
-  "speaker": "Gaia"
+  "speaker": "Prim"
  },
  {
   "id": "STAGE9A-062",
@@ -493,7 +493,7 @@
   "en": "Prepare for battle!",
   "line": 572,
   "count": 1,
-  "speaker": "Gaia"
+  "speaker": "Prim"
  },
  {
   "id": "STAGE9A-063",

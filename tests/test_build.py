@@ -14,6 +14,25 @@ def test_identity_build():
     assert build.identity() == []
 
 
+def test_split_is_a_patched_track_1_and_the_original_audio(tmp_path, monkeypatch):
+    tracks = [tmp_path / "1.bin", tmp_path / "2.bin"]
+    tracks[1].write_bytes(b"a" * 100)
+    cue = tmp_path / "d.cue"
+    cue.write_text("cue")
+    monkeypatch.setattr(build, "TRACKS", tracks)
+    monkeypatch.setattr(build, "CUE", cue)
+    image, out = tmp_path / "image.bin", tmp_path / "release"
+    image.write_bytes(b"d" * 250 + b"a" * 100)
+    build.split(image, out)
+    assert (out / "1.bin").read_bytes() == b"d" * 250
+    assert build.split_problem(image, out) is None
+    image.write_bytes(b"e" + b"d" * 249 + b"a" * 100)
+    assert build.split_problem(image, out)
+    image.write_bytes(b"d" * 251 + b"b" * 100)
+    with pytest.raises(SystemExit):
+        build.split(image, out)
+
+
 def test_a_changed_byte_or_size_is_reported(tmp_path, monkeypatch):
     tracks = [tmp_path / "1.bin", tmp_path / "2.bin"]
     tracks[0].write_bytes(bytes(build.SECTOR * 3))

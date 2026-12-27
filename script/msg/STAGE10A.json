@@ -474,10 +474,10 @@
  {
   "id": "STAGE10A-060",
   "jp": "はい！[n]みんな行きましょう[WK]",
-  "en": "Yes! Let's go, everyone!",
+  "en": "Right! Let's go, everybody!",
   "line": 628,
   "count": 2,
-  "speaker": "Prim"
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-061",
@@ -485,6 +485,6 @@
   "en": "Yes, Master!",
   "line": 641,
   "count": 1,
-  "speaker": "Gaia"
+  "speaker": "Prim"
  }
 ]

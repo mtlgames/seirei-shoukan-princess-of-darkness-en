@@ -106,7 +106,7 @@
  {
   "id": "STAGE1A-014",
   "jp": "[W9]え　[W6]フィット[W9]が[W4]私を呼んだのよ　[n][W4]『強くなりたい』って[WK]",
-  "en": "Hm? But you did call me, Fitt. \"I want to be stronger\"... That was your wish, wasn't it?",
+  "en": "Hm? But you called me yourself, Fitt. \"I want to be stronger\"... That was your wish, wasn't it?",
   "line": 289,
   "count": 2,
   "speaker": "Prim"
@@ -202,7 +202,7 @@
  {
   "id": "STAGE1A-026",
   "jp": "[W5]私の母[W9]は　[n][W4]フィットの実のお[W9]父様　[W4]光の一族の王[W9]様の[W5]精霊だったの[WK]",
-  "en": "My mother was the spirit of your birth father, Fitt, the king of the Clan of Light.",
+  "en": "My mother was the spirit in a pact with your birth father, Fitt, the king of the Clan of Light.",
   "line": 351,
   "count": 2,
   "speaker": "Prim"

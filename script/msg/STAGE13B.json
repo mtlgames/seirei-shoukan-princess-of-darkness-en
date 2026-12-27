@@ -370,10 +370,10 @@
  {
   "id": "STAGE13B-047",
   "jp": "みんな[WK]",
-  "en": "Everybody!",
+  "en": "Everyone!",
   "line": 640,
   "count": 1,
-  "speaker": "Rena"
+  "speaker": "Prim"
  },
  {
   "id": "STAGE13B-048",
@@ -381,15 +381,15 @@
   "en": "Darkness isn't gone just because we defeated the Demon King.",
   "line": 642,
   "count": 2,
-  "speaker": "Rena"
+  "speaker": "Prim"
  },
  {
   "id": "STAGE13B-049",
   "jp": "魔王も言ってたように[WK]",
-  "en": "It's like the Demon King said.",
+  "en": "It's just as the Demon King said.",
   "line": 645,
   "count": 1,
-  "speaker": "Rena"
+  "speaker": "Prim"
  },
  {
   "id": "STAGE13B-050",
@@ -397,7 +397,7 @@
   "en": "\"Where there is light, darkness is always born.\"",
   "line": 647,
   "count": 2,
-  "speaker": "Rena"
+  "speaker": "Prim"
  },
  {
   "id": "STAGE13B-051",
@@ -405,7 +405,7 @@
   "en": "But we must never allow someone like that Demon King to exist again.",
   "line": 650,
   "count": 3,
-  "speaker": "Rena"
+  "speaker": "Prim"
  },
  {
   "id": "STAGE13B-052",
@@ -458,10 +458,10 @@
  {
   "id": "STAGE13B-058",
   "jp": "そうですね[n]私達もこれから忙しくなりそうですね[WK]",
-  "en": "That's right. It looks like we'll be busy from now on, too.",
+  "en": "You're right. It looks like we'll be really busy from now on, too.",
   "line": 695,
   "count": 2,
-  "speaker": "Prim"
+  "speaker": "Silk"
  },
  {
   "id": "STAGE13B-059",

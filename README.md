@@ -1,7 +1,7 @@
 # Seirei Shoukan: Princess of Darkness English translation
 
 Unofficial English fan translation of **Seirei Shoukan: Princess of Darkness** (PS1, Shoeisha, 1998): the source text
-and tools that build the patch. Work in progress: nothing to play yet.
+and tools that build the patch.
 
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
 no game data you can play; you need your own dump of the Japanese game.
@@ -13,13 +13,15 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Story, spirit conversations, after-battle talk | Translated |
+| Menus, items, skills, battle and system messages | Translated |
+| Title cards, narration, attack plates, staff credits | Redrawn in English |
+| Game logo, publisher logo | Left as they are (there is no official English logo) |
+| Voices and songs | Japanese; the story's voiced lines have their English on screen |
+| Memory card save title | "Princess of Darkness" (the full title does not fit) |
 
-Known issues: <none known / see [Issues](../../issues)>.
+Tested in PCSX-Redux, not on real hardware. Turn its recompiler (Dynarec) off: it crashes in the opening movie, on the
+Japanese disc too. Known issues: see [Issues](../../issues).
 
 ## What's here
 
@@ -37,7 +39,7 @@ Known issues: <none known / see [Issues](../../issues)>.
 
 ## Build your own patched ROM
 
-Needs Python 3.12+ and your own dump of the Japanese game.
+Needs Python 3.12+ with Pillow, numpy and opencv-python, and your own dump of the Japanese game.
 
 ```sh
 git clone https://github.com/mtlgames/seirei-shoukan-princess-of-darkness-en

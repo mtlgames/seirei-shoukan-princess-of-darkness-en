@@ -21,7 +21,7 @@
   "en": "I didn't know a place like this was still around...",
   "line": 168,
   "count": 2,
-  "speaker": "Silk"
+  "speaker": "Prim"
  },
  {
   "id": "STAGE7A-004",
@@ -146,10 +146,10 @@
  {
   "id": "STAGE7A-019",
   "jp": "そういえば[n]シルクは妖精達と[n]仲が良さそうだな[WK]",
-  "en": "Come to think of it, Silk, you seem to get along well with fairies.",
+  "en": "Come to think of it, Silk, ya seem pretty friendly with the fairies.",
   "line": 255,
   "count": 3,
-  "speaker": "Fitt"
+  "speaker": "Shura"
  },
  {
   "id": "STAGE7A-020",
@@ -237,7 +237,7 @@
   "en": "S-So gloomy...",
   "line": 325,
   "count": 1,
-  "speaker": "Shura"
+  "speaker": "Marm"
  },
  {
   "id": "STAGE7A-031",
@@ -266,10 +266,10 @@
  {
   "id": "STAGE7A-034",
   "jp": "まあ　本当ですね[WK]",
-  "en": "Oh, you're right.",
+  "en": "Oh, you are right.",
   "line": 429,
   "count": 1,
-  "speaker": "Prim"
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE7A-035",
@@ -277,7 +277,7 @@
   "en": "I wonder what it could be?",
   "line": 431,
   "count": 1,
-  "speaker": "Prim"
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE7A-036",
@@ -290,10 +290,10 @@
  {
   "id": "STAGE7A-037",
   "jp": "お湯が湧き出ているようですね[WK]",
-  "en": "Hot water seems to be welling up there.",
+  "en": "It looks like there's hot water bubbling up...",
   "line": 442,
   "count": 1,
-  "speaker": "Gaia"
+  "speaker": "Silk"
  },
  {
   "id": "STAGE7A-038",
@@ -365,7 +365,7 @@
   "en": "Oooh, this feels so good, Master!",
   "line": 528,
   "count": 2,
-  "speaker": "Silk"
+  "speaker": "Prim"
  },
  {
   "id": "STAGE7A-047",

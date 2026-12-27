@@ -210,10 +210,10 @@
  {
   "id": "STAGE5A-027",
   "jp": "[W2]なんだって！[WK]",
-  "en": "What did you say!?",
+  "en": "What'd ya say!?",
   "line": 311,
   "count": 1,
-  "speaker": "Fitt"
+  "speaker": "Shura"
  },
  {
   "id": "STAGE5A-028",
@@ -237,12 +237,12 @@
   "en": "But...",
   "line": 325,
   "count": 1,
-  "speaker": "Silk"
+  "speaker": "Marm"
  },
  {
   "id": "STAGE5A-031",
   "jp": "彼女は　精霊の中でも[n]一番強い力を持っているのに[WK]",
-  "en": "But she's the most powerful of all the spirits.",
+  "en": "She is the most powerful of all the spirits, and yet...",
   "line": 327,
   "count": 2,
   "speaker": "Prim"
@@ -250,7 +250,7 @@
  {
   "id": "STAGE5A-032",
   "jp": "そんな筈はないんですが・・・[n]まさか魔族に・・・[WK]",
-  "en": "This shouldn't be possible, but... could the demons have...?",
+  "en": "This ought not to be possible... Could it be that the demons...?",
   "line": 330,
   "count": 2,
   "speaker": "Prim"
@@ -269,7 +269,7 @@
   "en": "Master...",
   "line": 342,
   "count": 1,
-  "speaker": "Silk"
+  "speaker": "Prim"
  },
  {
   "id": "STAGE5A-035",
@@ -301,7 +301,7 @@
   "en": "That's awful...",
   "line": 438,
   "count": 1,
-  "speaker": "Silk"
+  "speaker": "Prim"
  },
  {
   "id": "STAGE5A-039",

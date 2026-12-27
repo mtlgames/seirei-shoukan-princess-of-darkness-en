@@ -154,34 +154,34 @@
  {
   "id": "STAGE8A-020",
   "jp": "マスターは妹思いなんですね[WK]",
-  "en": "You're a really caring brother, Master!",
+  "en": "You care deeply for your sister, Master.",
   "line": 272,
   "count": 1,
-  "speaker": "Silk"
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE8A-021",
   "jp": "マスターの妹って事は[n]やはり王家の血を継ぐ・・・[WK]",
-  "en": "She's our Master's sister, so she must be of royal blood as well...",
+  "en": "If she is our Master's sister, she too must carry the royal blood...",
   "line": 274,
   "count": 2,
-  "speaker": "Prim"
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE8A-022",
   "jp": "私達精霊にも大きく関係が[n]あるかもしれません[WK]",
-  "en": "She may have a lot to do with us spirits, too.",
+  "en": "She may be of great importance to us spirits as well.",
   "line": 277,
   "count": 2,
-  "speaker": "Prim"
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE8A-023",
   "jp": "早く助け出してあげたいです[WK]",
-  "en": "I want to rescue her soon.",
+  "en": "I would like to rescue her soon.",
   "line": 280,
   "count": 1,
-  "speaker": "Prim"
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE8A-024",
@@ -293,7 +293,7 @@
   "en": "...",
   "line": 357,
   "count": 1,
-  "speaker": "Prim"
+  "speaker": "Shura"
  },
  {
   "id": "STAGE8A-038",
@@ -309,7 +309,7 @@
   "en": "Master, over there! It's a demon!",
   "line": 375,
   "count": 1,
-  "speaker": "Prim"
+  "speaker": "Silk"
  },
  {
   "id": "STAGE8A-040",
@@ -322,10 +322,10 @@
  {
   "id": "STAGE8A-041",
   "jp": "マスターあそこにも[n]魔族がいます[WK]",
-  "en": "Master, there is a demon over there as well.",
+  "en": "Master, there's a demon over there, too!",
   "line": 391,
   "count": 2,
-  "speaker": "Gaia"
+  "speaker": "Prim"
  },
  {
   "id": "STAGE8A-042",
