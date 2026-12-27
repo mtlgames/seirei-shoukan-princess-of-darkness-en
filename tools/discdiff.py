@@ -7,7 +7,8 @@ Unpacks the image with dumpsxiso. Same files, system area and CD audio; the file
 of the original) change and no other. MSG: the original's lines, byte for byte, with each entry's lines holding its
 English and the narration sprites holding their new rectangle. EXE: the original's bytes with only the engine patch,
 each entry's string in its slot or relocated with every pointer moved, and every changed byte in the build's write log.
-TIM: the reviewed pictures in gfx/out/. No Japanese the game can reach (only the Japanese save title's place holds
+TIM: the reviewed pictures in gfx/out/, byte for byte what tools/gfx.py makes, with the original's palettes except on
+the chapter cards. No Japanese the game can reach (only the Japanese save title's place holds
 full-width text: D11).
 """
 import re
@@ -237,14 +238,26 @@ def tim_shape(data):
     return len(data), flags, blocks
 
 
-def tim_problems(name, old, new):
+def tim_problems(name, old, new, made):
+    """made: tools/gfx.py's bytes for this picture. The preview shows palette 0's colours only, so the other palettes,
+    the sprites they draw and pixel values of one colour (transparent or black) need the bytes themselves."""
     if tim_shape(old) != tim_shape(new):
         return ["TIM size or block headers changed"]
+    out = []
+    # Only the chapter cards are redrawn with colours of their own.
+    if not name.startswith("VISUAL/TITLE/") and gfx.parts(old)[0] != gfx.parts(new)[0]:
+        out.append("palettes changed")
+    if name == "VISUAL/STAFF/NO02.TIM":  # the moon and the paw print, shown with the other two palettes
+        a, b = gfx.pixels(old), gfx.pixels(new)
+        if any(a[y][224:256] != b[y][224:256] for y in range(240, 256)):
+            out.append("the sprites at (224,240) and (240,240) changed")
+    if new != made:
+        out.append("isn't the picture tools/gfx.py makes")
     png = gfx.OUT / name.replace("/", "_").replace(".TIM", ".png")
     with Image.open(png) as want:
         if tim.decode(new)[0].convert("RGB").tobytes() != want.convert("RGB").tobytes():
-            return [f"doesn't show gfx/out/{png.name}"]
-    return []
+            out.append(f"doesn't show gfx/out/{png.name}")
+    return out
 
 
 def program_japanese(tree, title_slot):
@@ -285,6 +298,7 @@ def compare(cue):
     if survey != set(PICTURES) | KEPT:
         problems.append(f"pictures outside the survey: {sorted(survey ^ (set(PICTURES) | KEPT))}")
     want = set(PICTURES)
+    pictures = gfx.files()
     changed = checked = 0
     title_slot = range(0)
     for name in sorted(old.keys() & new.keys()):
@@ -314,7 +328,7 @@ def compare(cue):
             else:
                 found.append(f"the save title at {at:#x} isn't D11's {CARD_TITLE}")
         if name in PICTURES:
-            found = tim_problems(name, a, b)
+            found = tim_problems(name, a, b, pictures[name])
         changed += a != b
         if a != b and name not in want:
             found.append("changed, but holds no text")

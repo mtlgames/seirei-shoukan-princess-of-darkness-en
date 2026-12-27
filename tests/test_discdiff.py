@@ -117,6 +117,36 @@ def test_a_branch_into_patched_code_is_reported():
     assert discdiff.branches_into(bytes(data), [(0x814, 0x820)]) == []
 
 
+def credits_page():
+    """A 4bpp 256x256 TIM with NO02's three palettes: index 0 transparent, 1 opaque black, 2 white."""
+    palette = [0x0000, 0x8000, 0x7FFF] + [0] * 13
+    clut = struct.pack("<IHHHH48H", 12 + 96, 0, 480, 16, 3, *palette * 3)
+    return struct.pack("<II", 16, 8) + clut + struct.pack("<IHHHH", 12 + 32768, 832, 0, 64, 256) + bytes(32768)
+
+
+def tim_check(tmp_path, monkeypatch, new, made=None):
+    old = credits_page()
+    monkeypatch.setattr(discdiff.gfx, "OUT", tmp_path)
+    discdiff.tim.decode(old)[0].save(tmp_path / "VISUAL_STAFF_NO02.png")
+    return discdiff.tim_problems("VISUAL/STAFF/NO02.TIM", old, bytes(new), bytes(made or new))
+
+
+def test_tim_reports_a_changed_secondary_palette(tmp_path, monkeypatch):
+    assert tim_check(tmp_path, monkeypatch, credits_page()) == []
+    new = bytearray(credits_page())
+    new[0x34:0x74] = bytes(0x40)  # palettes 1 and 2; the preview draws palette 0
+    assert tim_check(tmp_path, monkeypatch, new) == ["palettes changed"]  # even if tools/gfx.py wrote it
+
+
+def test_tim_reports_a_changed_sprite_and_a_pixel_of_the_same_colour(tmp_path, monkeypatch):
+    new = bytearray(credits_page())
+    new[-1] = 0x10  # the paw print's last pixel: index 0 to 1, both black in the preview
+    assert tim_check(tmp_path, monkeypatch, new) == ["the sprites at (224,240) and (240,240) changed"]
+    new = bytearray(credits_page())
+    new[-32768] = 0x01  # outside the sprites, not what tools/gfx.py made
+    assert tim_check(tmp_path, monkeypatch, new, credits_page()) == ["isn't the picture tools/gfx.py makes"]
+
+
 def test_tim_shape_sees_a_moved_block():
     def tim(x):
         return struct.pack("<IIIHHHH", 16, 2, 16, x, 0, 2, 1) + bytes(4)
