@@ -1,7 +1,7 @@
-# <Game title> English translation
+# Seirei Shoukan: Princess of Darkness English translation
 
-Unofficial English fan translation of **<Game title>** (<platform>, <publisher>, <year>): the source text and tools
-that build the patch.
+Unofficial English fan translation of **Seirei Shoukan: Princess of Darkness** (PS1, Shoeisha, 1998): the source text
+and tools that build the patch. Work in progress: nothing to play yet.
 
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
 no game data you can play; you need your own dump of the Japanese game.
@@ -40,11 +40,14 @@ Known issues: <none known / see [Issues](../../issues)>.
 Needs Python 3.12+ and your own dump of the Japanese game.
 
 ```sh
-git clone https://github.com/minhnhattonthat/<repo>
-cd <repo>
-# copy your dump to: rom/<file>
-#   (<size> bytes, SHA-1 <sha1>; the build refuses any other dump, see rom.sha1)
-python -X utf8 tools/build.py                          # -> build/<game>_en.<ext>
+git clone https://github.com/mtlgames/seirei-shoukan-princess-of-darkness-en
+cd seirei-shoukan-princess-of-darkness-en
+# copy your dump (.cue and both .bin tracks) to rom/, named "Seirei Shoukan - Princess of Darkness (Japan)..."
+#   Track 1: 441096432 bytes, SHA-1 2e9bb4d2cfc17444ccdf65e88eaea288aae106c2
+#   Track 2: 49620144 bytes, SHA-1 edb477aebf12a3e5df279cea1c449809b23fb2bc
+#   (the build refuses any other dump, see rom.sha1)
+# unpack mkpsxiso v2.30 (Windows) into tools/mkpsxiso/
+python -X utf8 tools/build.py                          # -> build/seirei_en.bin + .cue
 python -X utf8 tools/check.py                          # tests + text lint
 ```
 
@@ -56,8 +59,8 @@ If you enjoy this translation, you can support my work on Ko-fi:
 
 ## Licence
 
-Tools and English translation: MIT. The original Japanese text in `script/` is <publisher>'s and is included only so
-the translation can be checked against it. <Game title> is (c) <publisher>; this project is not affiliated with them.
+Tools and English translation: MIT. The original Japanese text in `script/` is Shoeisha's and is included only so
+the translation can be checked against it. Seirei Shoukan: Princess of Darkness is (c) 1998 Shoeisha; this project is not affiliated with them.
 Do not share patched ROMs.
 
 The translation was made with extensive AI assistance (Claude by Anthropic). Corrections are very welcome.

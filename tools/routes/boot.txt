@@ -1,0 +1,8 @@
+# Cold boot -> title screen (PRESS START). SE logo ~f700, Start skips the opening movie, title from ~f1300.
+560 -
+6 start
+200 -
+6 start
+200 -
+6 start
+480 -
