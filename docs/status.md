@@ -4,8 +4,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator (not started). Phases 0 through 7 passed 2026-12-28.
 - **Done:** all 1,807 entries of `script/` are English and lint clean; codex line and story reviews done; all 27
-  pictures redrawn; `docs/polish.md` fully ticked. `tools/discdiff.py` reads the built image back: 62 of 562 files
-  differ, all inside the allowed places. `tools/phase7_check.py` is the phase 7 check.
+  pictures redrawn; `docs/polish.md` fully ticked. `tools/discdiff.py` judges the built image against the original disc
+  and `script/`: every entry's English, every EXE write logged (`build/writes/`, `tools/romdiff.py`), no reachable
+  Japanese, 62 of 562 files changed. `tools/phase7_check.py` is the phase 7 check; its review's three Important findings
+  are fixed. A patch change in `tools/latin.asm` that covers new code needs new `HOOK_SHA1` values in `tools/latin.py`.
+- **Open from the phase 7 review (Minor):** the pre-commit check runs neither `boxes.py` nor the disc check; lint misses
+  short last lines (73 story or reply entries end with 1-5 characters on their own row).
 - **Seen in the game** (warps `prologue`, `intro_3`, `talk_2`, `battle_skill`, `credits`): NA1's five paragraphs, a
   chapter card, dialogue, the battle command menu, the last ending paragraph, STAFF and the first credits page.
 - **Next:** phase 8. Set up `work/qa/manifest.tsv`, remake the scene states on the English build, tour every scene,

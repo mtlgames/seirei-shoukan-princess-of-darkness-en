@@ -24,6 +24,7 @@ NAME = "Seirei Shoukan - Princess of Darkness (Japan)"
 CUE = ROOT / f"rom/{NAME}.cue"
 TRACKS = [ROOT / f"rom/{NAME} (Track {n}).bin" for n in (1, 2)]
 OUT = ROOT / "build/seirei_en.bin"
+WRITES = ROOT / "build/writes"
 MKPSXISO = ROOT / "tools/mkpsxiso/mkpsxiso-2.30-win64"
 SECTOR = 2352
 
@@ -93,8 +94,9 @@ def differences(image):
     return bad
 
 
-def edits():
-    """{disc path: new bytes} for the translation: the scripts, the EXE strings and the pictures."""
+def edits(writes=None):
+    """{disc path: new bytes} for the translation: the scripts, the EXE strings and the pictures.
+    writes: a dict that gets {EXE name: every write into it} (latin.overlay)."""
     import extract  # these import this module
     import gfx
     import latin
@@ -106,7 +108,8 @@ def edits():
         if disc.endswith(".MSG"):
             out[disc] = gfx.show(disc, latin.script(data, entries))
         else:
-            out[disc] = latin.overlay(path.stem, data, entries)
+            log = None if writes is None else writes.setdefault(path.stem, [])
+            out[disc] = latin.overlay(path.stem, data, entries, log)
     return out
 
 
@@ -164,7 +167,12 @@ def main():
         if not problems:
             print("identity: byte-identical to the dump")
         return 1 if problems else 0
-    pack(edits(), OUT)
+    writes = {}
+    pack(edits(writes), OUT)
+    WRITES.mkdir(parents=True, exist_ok=True)
+    for name, rows in writes.items():  # romdiff.py --writes format, checked by discdiff.py
+        (WRITES / f"{name}.txt").write_text("".join(f"{off:X} {old.hex()} {new.hex()} {by}\n"
+                                                    for off, old, new, by in rows), encoding="utf-8")
     print(f"built {OUT.relative_to(ROOT).as_posix()}")
     return 0
 
