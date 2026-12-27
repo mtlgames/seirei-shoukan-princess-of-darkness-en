@@ -1,7 +1,8 @@
 -- Debug warp: a cold boot lands on one scene by name (tools/debug/scenes.tsv lists them). Needs exec hooks:
 --   python -X utf8 tools/emu_run.py build/seirei_en.cue --out work/qa/warp --debugger --frames 1800 \
 --     --script tools/debug/warp.lua --var "SCENE='intro_3'" --sheet --shot-every 120
--- Options: --var VIEW='C:/abs/script.bin' replaces the script VISUAL.EXE has just loaded (tools/debug/view.py).
+-- Options: --var VIEW='C:/abs/script.bin' replaces the script VISUAL.EXE has just loaded (tools/debug/view.py);
+--   --var STOP_AT_SCRIPT=1 ends the run there (with --state-out: the start of the scene as a state).
 --
 -- How it works (docs/re/flow.md): SLPS_012.71 stays resident and runs one program at a time; the stage number and
 -- the flow flags sit at 0x80010000. Before the opening, the warp fills that block and then either jumps into the
@@ -142,6 +143,8 @@ L.on_exec(SCRIPT_LOADED, function()
   script = cstr(reg("sp") + 0x18)
   L.log("SCRIPT " .. L.frame .. " " .. script)
   gp = reg("gp")
+  L.log(string.format("GP %08X", gp))
+  if STOP_AT_SCRIPT then L.stop() end -- tools/tour.py plays on from this state on the recompiler
   if scene and scene.past then
     local at = ffi.string(mem + off(SCRIPT_BUF), 0x10000):find(scene.past, 1, true)
     past_at = at and SCRIPT_BUF + at - 1

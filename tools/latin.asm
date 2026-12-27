@@ -129,6 +129,12 @@ copy_line:
     nop
 .org 0x80030120
     sltiu v0,v0,64
+; After a command on a line of its own (a voice clip between two lines of one
+; window) the reader steps back a row and fakes a full line, so its CR LF adds no
+; LF. A full line was 16 columns, now 64: with the old 15 each such line left a
+; blank row, and the last row of the next text fell out of the window.
+.org 0x80030380
+    addiu v0,zero,63
 .org 0x80030150
     sll a0,a0,6
 .org 0x800303a0
