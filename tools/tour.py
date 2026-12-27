@@ -71,6 +71,33 @@ def pages(rom, path, disc):
     return stops, last if last > 0 else len(data) - 2
 
 
+def passing(path, disc):
+    """{offset: shot name} for the English rows that have left the three-row window when the message's button wait
+    comes: the end of rows 3, 5, 7 .. of a longer page (the last letter of the lowest row shows only once the window
+    scrolls, so the shots overlap by a row), and the end of a page that a [cls] wipes.
+    Also the end of a message without a button wait."""
+    data, at, out = disc_file("en", disc), 0, {}
+    for e in extract.load(path):
+        raw = latin.encode(layout.final(e))
+        spot = data.find(raw, at)
+        at, row, part, after_cls = spot + len(raw), 0, 0, False
+        text = re.sub(r"(?<=\[WK\])\[cls\]$", "", layout.final(e))
+        for i, token in enumerate(latin.CONTROL.split(text)):
+            code = i % 2 == 1
+            if code and token == "n" and not after_cls:
+                row += 1
+            if code and (token == "cls" or token == "n" and not after_cls and row % 2 and row > 1):
+                part += 1
+                out[spot] = f"{e['id']}_part{part}"
+            if code and token == "cls":
+                row = 0
+            after_cls = token == "cls" if code or token else after_cls
+            spot += 2 if code and token == "n" else len(token)
+        if "[WK]" not in text:  # no button at all: the script goes on by itself
+            out[spot] = e["id"]
+    return out
+
+
 def key(rom, name, path, disc):
     h = hashlib.sha1()
     files = [disc, "BIN/VISUAL.EXE"]
@@ -80,6 +107,8 @@ def key(rom, name, path, disc):
         h.update(disc_file(rom, f))
     for f in LUA:
         h.update(f.read_bytes())
+    if rom == "en" and (parts := passing(path, disc)):
+        h.update(repr(parts).encode())
     return h.hexdigest()
 
 
@@ -98,16 +127,18 @@ def play(job, table):
     if not gp:
         return rc or 1
     stops, last = pages(rom, *table[name])
+    parts = passing(*table[name]) if rom == "en" else {}
     marks = out / "stops.lua"
     marks.write_text("STOPS = {" + ", ".join(f'[{o}] = "{s}"' for o, s in stops.items()) +
+                     "}\nPASSING = {" + ", ".join(f'[{o}] = "{s}"' for o, s in parts.items()) +
                      f"}}\nLAST = {last}\nREADER_GP = 0x{gp[1]}\n", encoding="utf-8")
     skill_emu = [sys.executable, "-X", "utf8", str(Path(SCRIPTS) / "emu.py"), str(ROMS[rom])]
     rc = run_cmd([*skill_emu, "--out", str(out), "--state-in", str(state), "--frames", "60000", "--stall", "120",
                   "--script", str(marks), "--script", str(LUA[1])], out / "play.txt", 900)
     state.unlink(missing_ok=True)
-    missed = [s for s in stops.values() if not (out / f"{s}.png").is_file()]
+    missed = [s for s in [*stops.values(), *parts.values()] if not (out / f"{s}.png").is_file()]
     if missed:
-        print(f"{job}: {len(missed)} of {len(stops)} pages not reached, first {missed[0]}", flush=True)
+        print(f"{job}: {len(missed)} of {len(stops) + len(parts)} pages not reached, first {missed[0]}", flush=True)
     return rc or int(bool(missed))
 
 

@@ -93,7 +93,11 @@ def final(e):
     jp, en = parts(e["jp"]), e["en"].split("[cls]")
     if len(jp) != len(en):
         raise ValueError(f"{len(en) - 1} [cls], the Japanese has {len(jp) - 1}")
-    done = ["[n]".join(place(wrap(b), waits(a))) for a, b in zip(jp, en)]
+    codes = [waits(a) for a in jp]
+    for page in codes[:-1]:  # wiped without a button: the last wait has to come after the last word, or nobody reads it
+        if page:
+            page[-1] = (page[-1][0], 1, page[-1][2])
+    done = ["[n]".join(place(wrap(b), c)) for c, b in zip(codes, en)]
     return "[cls][n]".join(done) + ("[cls]" if e["jp"].endswith("[cls]") else "")
 
 

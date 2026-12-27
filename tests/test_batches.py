@@ -42,6 +42,11 @@ def test_window_clears_must_match_the_japanese():
         layout.final({**e, "en": "Rena... Here I come!"})
 
 
+def test_a_page_wiped_without_a_button_waits_after_its_last_word():
+    e = {**LINE, "jp": "レナ・・・[W9]行くぞ！[cls][n]プリム[W3]！[WK]", "en": "Rena... Here I come![cls]Prim!"}
+    assert layout.final(e) == "Rena... Here I come![W9][cls][n]Prim![W3][WK]"
+
+
 @pytest.mark.parametrize("en, words", [
     ("Rena... Here I come!", None),
     ("Lena... Here I come!", "glossary: レナ"),

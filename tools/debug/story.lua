@@ -3,11 +3,13 @@
 -- and runs on the recompiler. Globals from tour.py:
 --   READER_GP  the gp of VISUAL.EXE
 --   STOPS      {[offset just past a WK] = shot name}: the reader waits there for a button with the page complete
+--   PASSING    {[offset] = shot name}: rows that scroll away or are wiped before the button wait, shot in passing
 --   LAST       offset where the script ends
 -- Pictures and cards have no WK: a reader held elsewhere for HOLD frames is shot too (hold_<offset>_<n>.png).
 local mem = PCSX.getMemPtr()
 local BUF, SETTLE, HOLD, HOLD_EVERY = 0x80101000, 10, 45, 180
 local at = (READER_GP + 0xC4) % 0x200000
+local LAG, passing = 2, {} -- a letter shows two frames after the pointer has passed it
 local last, held, done, ended, stuck = -1, 0, {}, nil, 0
 
 L.on_frame(function(n)
@@ -22,6 +24,15 @@ L.on_frame(function(n)
     ended = n
     L.log("END " .. n)
     return
+  end
+  if PASSING[o] and not done[o] then
+    done[o] = true
+    passing[#passing + 1] = { n + LAG, PASSING[o] }
+  end
+  if passing[1] and n >= passing[1][1] then
+    L.shot(passing[1][2])
+    L.log("PART " .. n .. " " .. passing[1][2])
+    table.remove(passing, 1)
   end
   local name = STOPS[o]
   if name then

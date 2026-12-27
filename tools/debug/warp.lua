@@ -32,7 +32,8 @@ end
 local function reg(n) return tonumber(PCSX.getRegisters().GPR.n[n]) % 4294967296 end
 
 -- ---- scenes ----
--- flow: stage (1-13), skip (1 = the intro was seen, go to the battle), camp (>= 2 shows the camp first)
+-- flow: stage (1-13), skip (1 = the intro was seen, go to the battle), camp (the party's size, 1-7:
+-- >= 2 shows the camp first; above 7 both discs crash as soon as a camp menu lists the party)
 -- exec: VISUAL.EXE arguments "number kind b0 b1 b2 b3 b4": kind 0 = script A, 1 = script B, 2 = after-battle talk
 local SCENES = {}
 local function visual(num, kind, party, msg)
@@ -47,7 +48,7 @@ for n = 1, 13 do
   SCENES["intro_" .. n] = { stage = n, skip = 0, camp = 1, want = "VISUAL", msg = dir .. "A.MSG" }
   SCENES["after_" .. n] = visual(n, 1, nil, dir .. "B.MSG")
   SCENES["battle_" .. n] = { stage = n, skip = 1, camp = 1, want = "MAIN" }
-  SCENES["camp_" .. n] = { stage = n, skip = 1, camp = math.max(2, n), want = "CAMP" }
+  SCENES["camp_" .. n] = { stage = n, skip = 1, camp = math.min(7, math.max(2, n)), want = "CAMP" }
 end
 for i, name in ipairs({ "PRIM", "SHURA", "MARM", "SILUC", "GAIA" }) do
   SCENES["element_" .. name:lower()] = visual(29 + i, 0, nil, name .. "_A.MSG")

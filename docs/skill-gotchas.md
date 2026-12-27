@@ -3,6 +3,10 @@
 One line each: the reference file it belongs in, then the fact.
 
 - `references/platform-ps1.md` / Text. VISUAL copied the previous page with sprintf(dst, src). A literal percent in the ASCII test stopped the line at the dollar sign. Replace these plain copies too, keeping the actual format calls.
+- `references/emulator-qa.md` §Debug tool: a string viewer that clears the window before each line hides scroll bugs. Ours did: a voice command between two lines of one window pushed the last row of nearly every voiced line out of the box, and only a tour that played whole scripts showed it. Play at least one script untouched before trusting the viewer.
+- `references/platform-ps1.md` §Emulator: a tour needs no exec hooks when it polls the text reader's pointer each frame (`PCSX.getMemPtr`), so it runs on the recompiler: boot once on the interpreter, save a state at the script's load, play on from it. All 32 scripts of both discs, every page shot, in about 10 minutes.
+- `references/emulator-qa.md` §Visual QA: a message longer than the window scrolls before its button wait, so a shot at the wait never shows its first rows, and a window wiped by a clear command is never shot at all. Shoot in passing at the row ends too.
+- `references/emulator-qa.md` §Text coverage: for text drawn at random or on errors, poke the call site or the whole string table from a savestate, and log the drawn string's bytes at the text function: the log proves what was shown, also for strings put together with printf.
 - `references/platform-ps1.md` / EXE. On Windows with Python 3.14, Unicorn's initial mem_map can trigger pytest's fault handler even when emulation completes and returns to the exact expected PC. Suspend faulthandler just for that mapping.
 - `references/pipeline.md` / Width gate. Prefix the header of both input TSVs with #. boxes.py treats a bare header as a real group, and skips width checks for px rows, so run the project's pixel check alongside it.
 
