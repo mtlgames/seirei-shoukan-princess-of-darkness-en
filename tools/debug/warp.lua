@@ -76,6 +76,14 @@ SCENES.camp_equip = after_keys("camp_2", "circle circle")
 SCENES.camp_items = after_keys("camp_2", "down circle circle")
 SCENES.camp_save = after_keys("camp_2", "down down circle")
 SCENES.camp_load = after_keys("camp_2", "down down down circle")
+SCENES.measure_start = after_keys("camp_2", "down down down down circle")
+SCENES.measure_slot = after_keys("camp_2", "down down circle")
+SCENES.measure_target = after_keys("camp_2", "down circle")
+SCENES.measure_choice = after_keys("talk_1", "wait wait circle wait")
+SCENES.measure_cost = after_keys("battle_2", "right right circle circle")
+SCENES.measure_item = after_keys("battle_2", "right right right circle circle")
+SCENES.measure_reward = after_keys("battle_2", "right right right right circle")
+SCENES.measure_notice = after_keys("battle_2", "right right right right circle")
 -- battle icons, left to right from the first: move, attack, special, items, end turn, guard, retreat
 SCENES.battle_move = after_keys("battle_2", "circle circle")
 SCENES.battle_attack = after_keys("battle_2", "right circle")
@@ -145,6 +153,41 @@ L.on_exec(SCRIPT_LOADED, function()
     ffi.copy(mem + off(SCRIPT_BUF), data .. "\0")
   end
 end)
+
+-- Width probes only. Exercise the real slot formatter without writing a card,
+-- or call the reward / notice window instead of the end-turn confirmation.
+if SCENE == "measure_cost" then
+  L.on_exec(0x80031db0, function()
+    if program ~= "MAIN" then return end
+    w32(reg("a0") + 0xc, 30)
+    w32(reg("a0") + 0x18, 99)
+  end)
+elseif SCENE == "measure_slot" then
+  L.on_exec(0x80025a90, function()
+    if program ~= "CAMP" or reg("s2") ~= 1 then return end
+    w32(reg("s4"), 0)
+    w32(reg("s3") + 0x10, 13)
+    w32(reg("s3") + 0x1c, 99)
+  end)
+elseif SCENE == "measure_reward" or SCENE == "measure_notice" then
+  L.on_exec(0x80032610, function()
+    if program ~= "MAIN" then return end
+    if SCENE == "measure_reward" then
+      w32(0x80032620, 0x0c00c502) -- jal 80031408
+      w32(0x80032624, 0x240403e7) -- 999 exp
+    else
+      w32(0x80032614, 0x24050064)
+      w32(0x80032618, 0x24060028)
+      w32(0x80032624, 0x24e70b38)
+    end
+  end)
+  L.on_exec(0x80031408, function()
+    if program ~= "MAIN" then return end
+    local r = PCSX.getRegisters().GPR.n
+    r.a0, r.a1, r.a2 = 999, 1, 0x80011180
+    w32(0x80011180, 1)
+  end)
+end
 
 if scene and scene.result then
   -- the win check's return (jr $ra): 1 = no enemy left, 2 = no friend left

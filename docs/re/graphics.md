@@ -34,7 +34,7 @@ embedded in `CAMP.EXE` at 0x1240 is a 16x48 icon).
 
 `FIELD/FONT.TIM`: ASCII and half-width katakana. It draws the unit names (half-width kana strings in `MAIN.EXE`
 0x56C20-0x56D00 and `CAMP.EXE` 0x22670-0x22690: ﾌｨｯﾄ, ﾚﾅ, ﾌﾟﾘﾑ, the enemies), so those translate to ASCII with no
-new font (guess: confirm on the status screen in phase 5).
+new font (verified on the camp and battle status screens, see the name rows of `docs/boxes.tsv`).
 
 ## Not text
 

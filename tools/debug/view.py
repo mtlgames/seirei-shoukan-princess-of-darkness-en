@@ -6,8 +6,8 @@
 An id is FILE:LINE (1-based line of the .MSG file) or FILE:FIRST-LAST; FILE alone means all of its dialogue lines.
 The file's own setup (every line before its first dialogue line: background, window, sound) is kept, then each
 asked line gets a box of its own; tools/debug/warp.lua puts this script in place of the one the game loaded.
-The files come from work/disc/tree (--tree for another build's unpacked tree). --raw FILE:TEXT draws TEXT itself
-with FILE's setup. One shot per box lands in --out, with a sheet. Phase 5 adds the English reader to this.
+For built discs prefer the matching work/disc/patched/<stem> tree (--tree overrides it).
+--raw FILE:TEXT draws TEXT itself with FILE's setup. Use [n] for an English line break.
 """
 import argparse
 import subprocess
@@ -45,7 +45,7 @@ def is_text(line):
     return line[:1] >= b"\x80"
 
 
-def build(tree, ids, raw):
+def build(tree, ids, raw, english=False):
     """(scene, script bytes, one label per box)."""
     want, stem, setup, boxes = [], None, b"", []
     for spec in ids:
@@ -68,9 +68,13 @@ def build(tree, ids, raw):
     if raw:
         name, _, text = raw.partition(":")
         if stem is None:
-            _, data, _ = build(tree, [name], None)
+            _, data, _ = build(tree, [name], None, english)
             stem, setup = script_path(tree, name).stem, data.split(b"\r\ncls\r\n")[0]
-        want.append(text.encode("cp932"))
+        if english:
+            import latin
+            want.append(latin.encode(text))
+        else:
+            want.append(text.encode("cp932"))
         boxes.append("raw")
     if not want:
         sys.exit("view.py: no dialogue line in " + " ".join(ids))
@@ -83,7 +87,7 @@ def main(argv=None):
     ap.add_argument("ids", nargs="*")
     ap.add_argument("--raw", help="FILE:TEXT")
     ap.add_argument("--rom", default=str(ROM))
-    ap.add_argument("--tree", default=str(REPO / "work" / "disc" / "tree"))
+    ap.add_argument("--tree")
     ap.add_argument("--out", default=str(REPO / "work" / "qa" / "view"))
     a = ap.parse_args(argv)
     if not a.ids and not a.raw:
@@ -92,11 +96,15 @@ def main(argv=None):
     out.mkdir(parents=True, exist_ok=True)
     for old in out.glob("f*.png"):
         old.unlink()
-    scene, data, boxes = build(Path(a.tree), a.ids, a.raw)
+    patched = REPO / "work/disc/patched" / Path(a.rom).stem
+    english = (patched / "MSG").is_dir() and Path(a.rom).stem in ("marker", "seirei_en")
+    tree = Path(a.tree) if a.tree else patched if english else REPO / "work/disc/tree"
+    scene, data, boxes = build(tree, a.ids, a.raw, english)
     script = out / "view.bin"
     script.write_bytes(data)
-    shots = [FIRST_BOX + PER_BOX * i for i in range(len(boxes))]
-    route = f"{FIRST_BOX + 2} -;" + ";".join(f"6 circle;{PER_BOX - 6} -" for _ in boxes[1:])
+    first, interval = (2000, 480) if english else (FIRST_BOX, PER_BOX)
+    shots = [first + interval * i for i in range(len(boxes))]
+    route = f"{first + 2} -;" + ";".join(f"6 circle;{interval - 6} -" for _ in boxes[1:])
     run = [sys.executable, "-X", "utf8", str(REPO / "tools" / "emu_run.py"), a.rom, "--out", str(out),
            "--debugger", "--script", str(REPO / "tools" / "debug" / "warp.lua"), "--var", f"SCENE='{scene}'",
            "--var", f"VIEW='{script.as_posix()}'", "--route-str", route.rstrip(";"),

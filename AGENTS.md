@@ -6,6 +6,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 tools/build.py`        -> build/seirei_en.bin + .cue, both tracks in one .bin (checks the dump against `rom.sha1` first; edits go in its `edits()`; `--identity`: byte-identical repack)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint, run side by side; the pre-commit hook runs this)
 - Script:   `python -X utf8 tools/extract.py dump|check`  (writes `script/`, keeping the English; check: matches the disc, nothing missed)
+- Markers:  `python -X utf8 tools/marker.py check` builds `build/marker.cue`, tours it and checks widths. English engine, limits and proof shots in `docs/re/latin.md` and `docs/boxes.tsv`.
 - Smoke:    `python -X utf8 tools/emu_run.py build/seirei_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on the title screen; original disc: `rom/Seirei Shoukan - Princess of Darkness (Japan).cue`)
 - Warp (any scene from a cold boot, use it instead of asking the user for saves): `python -X utf8 tools/emu_run.py build/seirei_en.cue --out work/qa/warp --debugger --frames 1800 --script tools/debug/warp.lua --var "SCENE='battle_3'" --shot-every 200 --sheet`; scene names in `tools/debug/scenes.tsv`, states of all of them: the phase-2 check in `docs/status.json`
 - String viewer: `python -X utf8 tools/debug/view.py STAGE1B:34-40 --rom build/seirei_en.cue` (script lines in the game's own box)

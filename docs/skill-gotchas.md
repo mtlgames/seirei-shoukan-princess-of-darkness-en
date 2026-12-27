@@ -2,6 +2,10 @@
 
 One line each: the reference file it belongs in, then the fact.
 
+- `references/platform-ps1.md` / Text. VISUAL copied the previous page with sprintf(dst, src). A literal percent in the ASCII test stopped the line at the dollar sign. Replace these plain copies too, keeping the actual format calls.
+- `references/platform-ps1.md` / EXE. On Windows with Python 3.14, Unicorn's initial mem_map can trigger pytest's fault handler even when emulation completes and returns to the exact expected PC. Suspend faulthandler just for that mapping.
+- `references/pipeline.md` / Width gate. Prefix the header of both input TSVs with #. boxes.py treats a bare header as a real group, and skips width checks for px rows, so run the project's pixel check alongside it.
+
 - `references/platform-ps1.md` §Emulator / `emu.py`: PCSX-Redux's dynarec (QA forks qa-2 and qa-3, with and without `-headless`) crashes with 0xC0000005 or 0xC0000374 in this game's opening movie on the original disc; `-interpreter` plays it. `emu.py --debugger` doesn't help on the fork, because it still passes `-dynarec` there: `emu.py` could use an `--interpreter` switch. Workaround: `tools/emu_run.py`.
 - `references/emulator-qa.md` §Debug tool: `scene_states.py` starts `emu.py` as a child process, so a wrapper that patches the emulator command (our interpreter swap) has to rewrite that child command too.
 - `references/platform-ps1.md` §Emulator: with `emu.py --debugger` and the interpreter, `L.on_exec` works from the first boot frame and writes to registers and code take effect (a cold-boot warp needs no savestate).

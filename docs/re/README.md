@@ -12,6 +12,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| `text.md` | where the text is, script format, renderer, free space | read from files and disassembly; not yet hooked in the emulator |
+| `text.md` | original text, script format, renderer, free space | read from files and disassembly |
+| `latin.md` | English engine, marker build and width measurements | tested in PCSX-Redux, including a pixel comparison of all printable glyphs |
 | `graphics.md` | pictures with text, what gets redrawn | surveyed from all TIMs and the opening movie |
 | `flow.md` | which program runs when, shared data, the debug warp | driven in the emulator by `tools/debug/warp.lua` |

@@ -1,0 +1,24 @@
+#group	wrap	line_max	shot	note
+story	px	220	work/qa/shots/marker/element_prim/f002000.png	3 scrolling rows at x65. Frame ends at x305, reserve x289 onward for wait sprite. 62 bytes per row.
+choice	px	220	work/qa/shots/marker/measure_choice/f002400.png	1 row per option including 32px cursor indent. Two options at y192 and y208.
+question	px	220	work/qa/shots/marker/measure_choice/f002400.png	1 row at y176 then the two %s choices. The typed intro reads just 18 bytes.
+reply	px	220	work/qa/shots/marker/measure_choice/f001800.png	3 rows in the same x65 window, no automatic word wrapping. Slot of 64 or 128 bytes including NUL.
+camp-menu	px	52	work/qa/shots/marker/camp_items/f001200.png	5 rows plus final LF. Selection panel x30..85, text starts x34.
+target	px	200	work/qa/shots/marker/camp_items/f001350.png	1 row plus final LF. Centred pop-up above the party at y62.
+camp-item	px	136	work/qa/shots/marker/camp_items/f001800.png	2 rows at x92 under six inventory columns. Right edge x232.
+camp-equip	px	112	work/qa/shots/marker/camp_equip/f001800.png	2 rows at x104 under five columns. Right edge x220.
+camp-name	none	10	work/qa/shots/marker/camp_items/f001800.png	8px fixed font at x116. Second column starts x204.
+camp-prompt	px	240	work/qa/shots/marker/measure_start/f001950.png	1 to 4 rows. Dynamically sized panel at x50. Keep the original breaks and colour codes.
+slot-heading	px	224	work/qa/shots/marker/measure_slot/f001800.png	Centred file list. 1 row followed by a blank and three slot rows.
+slot	px	224	work/qa/shots/marker/measure_slot/f001800.png	1 row plus LF. Size includes file number, stage string and two-digit level. Selection band follows widest row.
+chapter	px	60	work/qa/shots/marker/measure_slot/f001800.png	Inline %-6s on populated slot row. Count its width in slot too.
+command	px	80	work/qa/shots/marker/battle_endturn/f001200.png	1 row. Longest icon strip puts label at x225. Window rounds to 16px.
+battle-name	none	10	work/qa/shots/marker/battle_endturn/f001200.png	8px fixed font in the same x116..203 status column.
+battle-item	px	136	work/qa/shots/marker/measure_item/f002100.png	2 rows, x92 to panel edge x232. Shared with equipment.
+cost	px	144	work/qa/shots/marker/measure_cost/f002100.png	1 row plus LF at x161. Leave the last 15px at screen right.
+notice	px	208	work/qa/shots/marker/measure_notice/f001800.png	1 row. Dynamic window at x100. Preserve LF where present.
+battle-prompt	px	224	work/qa/shots/marker/battle_endturn/f001800.png	2 rows. Dynamic window at x70, including coloured buttons.
+reward	px	272	work/qa/shots/marker/measure_reward/f001800.png	1 row per message plus LF. Combined reward list starts x16. Item substitution counts toward this.
+spoils	px	100	work/qa/shots/marker/battle_clear/f002000.png	1 row inline after reward label. Include this allowance in both result and reward.
+result	px	288	work/qa/shots/marker/battle_clear/f002000.png	Centred block at y72. Preserve initial blank rows, blank separator and final LF. Include item width.
+level	px	288	work/qa/shots/marker/battle_levelup/f002500.png	5 rows plus LF, centred at x160. Include both numeric fields before measuring.
