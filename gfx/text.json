@@ -31,7 +31,7 @@
   ["因縁", "Ties of Fate"],
   ["妖精の森", "The Fairy Forest"],
   ["魔王", "The Demon King"],
-  ["兄妹再会", "Brother and Sister"],
+  ["兄妹再会", "The Twins Reunite"],
   ["覚醒", "Awakening"],
   ["絆", "Bonds"],
   ["結束", "United"],
@@ -39,18 +39,18 @@
  ],
  "narration": {
   "NA1": [
-   ["人と魔法が共に有る頃……それは……聖なる『光の一族』と、魔なる『闇の一族』とが共に有る時でもあった……", "In the age when humans lived with magic... it was also an age when the holy Clan of Light and the evil Clan of Darkness lived side by side..."],
-   ["聖と魔、すなわち『光』と『闇』は、互い無しでは存在できない。", "Holy and evil, that is, light and darkness, cannot exist without each other."],
+   ["人と魔法が共に有る頃……それは……聖なる『光の一族』と、魔なる『闇の一族』とが共に有る時でもあった……", "In the age when humans lived with magic... it was also an age when the holy Clan of Light and the demonic Clan of Darkness lived side by side..."],
+   ["聖と魔、すなわち『光』と『闇』は、互い無しでは存在できない。", "The holy and the demonic, that is, light and darkness, cannot exist without each other."],
    ["それ故に調和があり、その関係は保たれていた。", "And so there was harmony, and the bond between them was kept."],
-   ["人は、魔を受け入れることによって『魔の法則』＝\"魔法\"を使い、魔は、人が作り出す魔法によってその力を得ていた。", "By accepting evil, humans could use its laws, which they called \"magic\", and evil drew its power from the magic that humans made."],
-   ["そんなある時、長い間続いてきた『聖』と『魔』の均衡が崩れ去ろうとしていた……", "But one day, the long-lasting balance of holy and evil began to crumble..."]
+   ["人は、魔を受け入れることによって『魔の法則』＝\"魔法\"を使い、魔は、人が作り出す魔法によってその力を得ていた。", "By accepting the demonic, humans could use its laws, which they called \"magic\", and the demonic drew its power from the magic that humans made."],
+   ["そんなある時、長い間続いてきた『聖』と『魔』の均衡が崩れ去ろうとしていた……", "But one day, the long-lasting balance of the holy and the demonic began to crumble..."]
   ],
   "NA2": [
    ["町は閑散としている。時折、うめき声が聞こえ殺伐とした町を更に深いものにしていた。", "The town is deserted. Now and then a groan is heard, making the bleak town feel bleaker still."],
    ["15年前の魔族の襲撃によって、あるものは倒れ、あるものは精神を支配されてしまった。", "When the demons attacked fifteen years ago, some people fell, and others had their minds taken over."],
    ["精神を支配された人間……それはもう人ではなかった。姿を獣に変え、その残虐な容姿や行動から魔獣と呼ばれていた。", "Those whose minds were taken over... were no longer human. They turned into beasts, and for their cruel looks and deeds, they were called demon beasts."],
    ["各地に散らばった魔族が、主要な人のからだに乗り移りその魔力によってそのエリアの人々を従えていた。", "The demons spread across the land, possessed the bodies of its leaders, and with their magic made the people of each area obey."],
-   ["それでも魔族の支配をのがれた一部の人間は、散り散りになって魔の影に脅えながら、ひっそりと暮らしていた。", "Yet a few humans escaped the demons' rule. Scattered, and in fear of evil's shadow, they lived on in hiding."]
+   ["それでも魔族の支配をのがれた一部の人間は、散り散りになって魔の影に脅えながら、ひっそりと暮らしていた。", "Yet a few humans escaped the demons' rule. Scattered, and in fear of the demonic shadow, they lived on in hiding."]
   ],
   "ENDING": [
    ["魔王は破れ、世界に平和が戻った。失われたものは決して少なくはなかったが、得たものはそれ以上に大きかった。", "The Demon King was defeated, and peace returned to the world. Much had been lost, but what was gained was greater still."],

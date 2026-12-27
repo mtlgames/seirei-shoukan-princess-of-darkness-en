@@ -2,12 +2,15 @@
 
     python -X utf8 tools/phase6_check.py
 
-Runs `batches.py lint`, `gfx.py check` and the story-pass gate (qa_gate.py), encodes every script and EXE the way the
-build does, and compares the redrawn files with the "To redraw" table of docs/re/graphics.md.
+Makes the story-pass chapters anew and compares them with the reviewed ones, runs `batches.py lint`, `gfx.py check` and
+the story-pass gate (qa_gate.py), encodes every script and EXE the way the build does, and compares the redrawn files
+with the "To redraw" table of docs/re/graphics.md.
 """
+import hashlib
 import re
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -28,9 +31,26 @@ def survey():
     return out
 
 
+def stale_chapters(manifest):
+    """Chapters whose text, made from script/ and gfx/text.json now, isn't the text the manifest lists (added and
+    dropped chapters too). The gate alone only hashes the chapter files saved at the last story pass."""
+    import batches
+
+    rows = [line.split("\t") for line in manifest.read_text("utf8").splitlines() if line]
+    reviewed = {r[0]: r[2] for r in rows}
+    with tempfile.TemporaryDirectory() as tmp:
+        if batches.chapters(ROOT / "docs/synopsis.md", Path(tmp)):
+            return ["entries in no chapter"]
+        now = {p.stem: hashlib.sha1(p.read_bytes()).hexdigest() for p in Path(tmp).glob("*.txt")}
+    return sorted(k for k in now.keys() | reviewed.keys() if now.get(k) != reviewed.get(k))
+
+
 def main():
     failed = []
     story = "work/qa/story"
+    print("== story pass covers the text as it is now")
+    if stale := stale_chapters(ROOT / story / "manifest.tsv"):
+        failed.append(f"story pass is out of date (tools/review.py story): {stale}")
     for args in (["tools/batches.py", "lint"], ["tools/gfx.py", "check"],
                  ["tools/skill.py", "qa_gate.py", "check", f"{story}/manifest.tsv", f"{story}/verdicts"]):
         print("==", *args, flush=True)

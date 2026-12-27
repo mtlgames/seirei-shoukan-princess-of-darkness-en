@@ -25,6 +25,7 @@ Batch TSV: id, speaker, form, limit, JP. Output: work/tl/bNNN.out.tsv, id<TAB>En
 (or bNNN.out.json, one {"id": "English"} object in the same order).
 """
 import csv
+import functools
 import hashlib
 import json
 import re
@@ -42,6 +43,7 @@ import marker
 TL = ROOT / "work/tl"
 SCRIPT = ROOT / "script"
 GLOSSARY = ROOT / "glossary.md"
+GFX = ROOT / "gfx/text.json"
 MAX_ENTRIES = 150
 JAPANESE = re.compile(r"[぀-ヿ一-鿿]")
 BLANK = " 　"
@@ -148,17 +150,36 @@ def width(line, entry):
     return latin.pixels(line)
 
 
-WIDEST = {"slot": "13", "reward": "Healing Potion", "result": "Healing Potion"}  # what a %s shows at its widest
+@functools.cache
+def widest():
+    """{group: what its %s shows at its widest}: a reward or result line names one of the spoils."""
+    spoils = [e["en"] for _, _, entries in docs() for e in entries if marker.group(e) == "spoils" and e.get("en")]
+    item = max(spoils, key=latin.pixels, default="")
+    return {"slot": "13", "reward": item, "result": item}
 
 
 def width_problems(entry, en):
     """Rows, pixels, bytes and waits of the text as the build lays it out."""
-    return layout.problems({**entry, "en": en}, WIDEST)
+    return layout.problems({**entry, "en": en}, widest())
+
+
+PICTURES = {"PROLOGUE": [(20, "NA1"), (869, "NA2")], "STAGE13B": [(212, "ENDING")]}  # MSG line that shows a narration
+
+
+def pictures(stem):
+    """The text drawn as pictures in one script (gfx/text.json) as entries, so the story pass reads it in its place."""
+    text = json.loads(GFX.read_text(encoding="utf-8"))
+    out = [{"id": f"{name}-{n}", "speaker": "narration", "line": line, "jp": jp, "en": en}
+           for line, name in PICTURES.get(stem, ()) for n, (jp, en) in enumerate(text["narration"][name], 1)]
+    if card := re.fullmatch(r"STAGE(\d+)A", stem):
+        jp, en = text["titles"][int(card[1]) - 1]
+        out.append({"id": f"TITLE{int(card[1]):02}", "speaker": "chapter card", "line": 0, "jp": jp, "en": en})
+    return out
 
 
 def story(synopsis):
     """[(chapter, [entries in story order])]: each `## heading` of the synopsis with a `scripts: GLOB ..` line (globs
-    under script/, in story order). Replace when chapters split inside one script file or follow a route table."""
+    under script/, in story order), with the narration and chapter cards where the script shows them."""
     out, heading = [], None
     for line in synopsis.read_text(encoding="utf-8").splitlines():
         if line.startswith("## "):
@@ -168,7 +189,9 @@ def story(synopsis):
             for g in line.split(":", 1)[1].split():
                 for path in sorted(SCRIPT.glob(g)):
                     doc = json.loads(path.read_text(encoding="utf-8"))
-                    out[-1][1].extend(doc[ENTRIES] if isinstance(doc, dict) else doc)
+                    entries = doc[ENTRIES] if isinstance(doc, dict) else doc
+                    drawn = pictures(path.stem)
+                    out[-1][1].extend(sorted(drawn + entries, key=lambda e: e["line"]) if drawn else entries)
     return out
 
 

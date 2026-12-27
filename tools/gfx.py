@@ -97,11 +97,13 @@ def plates(data):
         if width > 74:
             raise ValueError(f"plate {name!r}: {width}px in 74")
         pen.text(((80 - width) // 2, 0), name, font=font, fill=1)
-        # Twice the height: the Japanese letters fill the plate, and 5 rows are hard to read on a TV.
-        dots = {(i, 2 * j + k - 1) for j in range(1, 9) for i in range(80) if mask.getpixel((i, j)) for k in (0, 1)}
+        # Twice the height: the Japanese letters fill the plate, and 5 rows are hard to read on a TV. The font's
+        # first and last row (a dot, a descender) stay single, so the ink keeps to the field and off the gold frame.
+        dots = {(i, 2 * j + k - 1) for j in range(1, 8) for i in range(80) if mask.getpixel((i, j)) for k in (0, 1)
+                if 2 <= 2 * j + k - 1 < 14}
         cell = [list(r) for r in clean]
         for i, j in sorted(dots):
-            if (i + 1, j) not in dots and i < 77 and 2 <= j < 14:
+            if (i + 1, j) not in dots and i < 77:
                 cell[j][i + 1] = dark
         for i, j in dots:
             cell[j][i] = ink

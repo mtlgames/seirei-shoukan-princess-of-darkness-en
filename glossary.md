@@ -59,6 +59,7 @@ katakana, checked against the disc's own file names (RENA, PRIM, SHURA, MARM, SI
 | セカンド・マスター | Second Master | | Rena | |
 | 目覚めの日 | Day of Awakening | | 15th birthday, coming of age | |
 | 結界 | barrier | | | |
+| 魔 | demonic / darkness / our own power | | the force opposed to 聖 (the holy); moral evil is 悪, 邪悪, and the script keeps them apart | evil |
 | 魔王 | Demon King / he / him / his / your | | | Devil |
 | 魔王様 | Demon King / he / him / his / your | | a title: no -sama | |
 | 魔族 | demon | | | |
@@ -92,8 +93,27 @@ katakana, checked against the disc's own file names (RENA, PRIM, SHURA, MARM, SI
 | 真珠の指輪 | Pearl Ring | | | |
 | 特殊技 | Special Skill | | battle command | |
 
-Enemy unit names (8px font, at most 10): Gel, Eil, Polevi, Goguri, Damos, Golem, Desmo, Zombie, Evil, Raps, Baeba,
-Dodon, Nefres, Riot, Gedos, Duag.
+## Enemy unit names
+8px font, at most 10 letters. The demons who also speak are under Characters.
+
+| JP | EN | max | notes | Avoid |
+|---|---|---|---|---|
+| ｹﾞﾙ | Gel | 10 | | |
+| ｴｲﾙ | Eil | 10 | | |
+| ﾎﾟﾚｳﾞｨ | Polevi | 10 | | |
+| ｺﾞｸﾞﾘ | Goguri | 10 | | |
+| ﾀﾞﾓｽ | Damos | 10 | | |
+| ｺﾞｰﾚﾑ | Golem | 10 | | |
+| ﾃﾞｽﾓ | Desmo | 10 | | |
+| ｿﾞﾝﾋﾞ | Zombie | 10 | | |
+| ｴﾋﾞﾙ | Evil | 10 | | |
+| ﾗﾌﾟｽ | Raps | 10 | | |
+| ﾊﾞｴﾊﾞ | Baeba | 10 | | |
+| ﾄﾞﾄﾞﾝ | Dodon | 10 | | |
+| ﾈﾌﾚｽ | Nefres | 10 | | |
+| ﾗｲｵｯﾄ | Riot | 10 | | |
+| ｹﾞﾄﾞｽ | Gedos | 10 | | |
+| ﾃﾞｭｱｸﾞ | Duag | 10 | | |
 
 ## Graphics text
 Chapter cards and attack names: `gfx/text.json`, the one source for the redraws.

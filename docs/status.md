@@ -12,9 +12,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Next:** phase 7. `python -X utf8 tools/check.py` runs tests, dump hash, lint and picture check. Still to add:
   `romdiff.py` (or a file-level compare: only the files of `build.edits()` may differ from the original disc) and a
   one-command check for `docs/status.json`. Clear what is open in `docs/polish.md`. A text change makes its
-  chapter's story verdict stale: `python -X utf8 tools/review.py story` re-runs only those (about 2 minutes).
+  chapter's story verdict stale: `python -X utf8 tools/review.py story` re-runs only those (about 2 minutes). The
+  chapters include the narration and the chapter cards (ids `NA1-1`, `TITLE09`: edit those in `gfx/text.json`), and the
+  phase-6 check compares them with the script as it is now, so it fails until the pass is renewed. The newest story
+  passes repeat some findings already in `docs/polish.md` (same id twice): settle each id once.
+- **Phase 6 review (2026-12-28):** both Important and all six Minor findings are fixed. 魔 is "demonic", never "evil"
+  (D14); plate lettering keeps off the gold frame; `docs/translator-brief.md` exists.
 - **Not seen in the game yet (phase 8):** the 21 attack plates in a fight, NA2, the first two ending paragraphs, credits
-  pages NO01-NO08 (`credits` needs about 25,000 frames), the other 12 chapter cards.
+  pages NO01-NO08 (`credits` needs about 25,000 frames), the chapter cards other than 3 and 9, NA1's paragraphs 2-5
+  since their rewording.
 - **Warp notes:** the scenes run at about real time on the interpreter; the whole list takes 20-40 minutes with 6 jobs
   on a shared machine. States land in `work/states/scenes/` (gitignored); from them the skill's `emu.py` works without
   `--debugger` and is much faster. Those there now are of the original disc: remake them on the English build.
