@@ -26,8 +26,29 @@ Addresses are RAM addresses for the dump in `rom.sha1` (PS-X EXE: RAM = file off
   indexing code is changed.
 
 No Japanese text in `SLPS_012.71`, `OPENING.EXE`, `TITLE.EXE` (their scan hits are code bytes) or `REFER/*.TXT`
-(voice clip ids and lengths). The EXE ranges come from a zero-terminated Shift-JIS scan of each EXE's data;
-phase 4 must prove them complete (every string referenced by code).
+(voice clip ids and lengths).
+
+**Completeness (verified, `python -X utf8 tools/extract.py check`):** in `CAMP`, `MAIN` and `VISUAL` every
+zero-terminated Japanese string in the ranges of `tools/extract.py` (`RANGES`) is the target of a pointer word or a
+`lui` pair, except the after-battle talk records; no kana run lies outside them except one code word (`VISUAL`
+0x13B3E).
+
+- `VISUAL` 0xA74-0x35F4: 99 talk records in fixed slots of 0x40 (choices and Fitt's lines) or 0x80 bytes (the five
+  spirits' replies), indexed from 13 bases. A line can't outgrow its slot without a code patch.
+- `CAMP` 0x1400: the memory card save title, 42 bytes of full-width text in a 44-byte slot (the card header takes
+  64), copied by the `lui` pair at file 0x7610.
+- Codes inside EXE strings: `~cRGB` colour, `\n`, `printf` conversions.
+
+## script/ format
+
+`python -X utf8 tools/extract.py dump` writes `script/msg/<SCRIPT>.json` and `script/exe/<EXE>.json` (1,524 messages
+and 283 EXE strings), keeping the English already there.
+
+- MSG entry: consecutive dialogue lines, cut after a line ending in `WK`; `line`/`count` are the script lines it
+  replaces (0-based). `jp` joins them with `[n]`; `W0`-`W9`, `WK` and `cls` are written `[W6]`, `[WK]`, `[cls]`.
+- EXE entry: `off` is the file offset, `room` the bytes up to the next data; `[n]` is byte 0x0A, `[~c832]` the colour
+  code. `dup` names the first entry with the same Japanese.
+- The `W` codes are waits timed to the Japanese voice clip, often mid-sentence.
 
 Encoding: Shift-JIS everywhere (cp932 decodes every MSG file). No compression on any text file.
 
