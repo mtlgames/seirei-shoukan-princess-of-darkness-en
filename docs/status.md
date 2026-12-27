@@ -16,8 +16,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   chapters include the narration and the chapter cards (ids `NA1-1`, `TITLE09`: edit those in `gfx/text.json`), and the
   phase-6 check compares them with the script as it is now, so it fails until the pass is renewed. The newest story
   passes repeat some findings already in `docs/polish.md` (same id twice): settle each id once.
-- **Phase 6 review (2026-12-28):** both Important and all six Minor findings are fixed. 魔 is "demonic", never "evil"
-  (D14); plate lettering keeps off the gold frame; `docs/translator-brief.md` exists.
+- **Phase 6 reviews (2026-12-28, two rounds):** every finding is fixed. 魔 is "demonic", never "evil" (D14). The story
+  chapters leave out a repeated string only while its Japanese, English and speaker equal the reviewed original
+  (`is_repeat` in `tools/batches.py`), so an edit to one copy alone makes its chapter stale. `VISUAL-01bf4` is Shura's.
+  Battle messages say "experience", not "EXP" (D15; seen in the game).
 - **Not seen in the game yet (phase 8):** the 21 attack plates in a fight, NA2, the first two ending paragraphs, credits
   pages NO01-NO08 (`credits` needs about 25,000 frames), the chapter cards other than 3 and 9, NA1's paragraphs 2-5
   since their rewording.

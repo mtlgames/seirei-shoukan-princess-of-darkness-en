@@ -1,6 +1,7 @@
 """tools/layout.py and this game's part of tools/batches.py: wrapping, voice waits, and that the lint can fail."""
 import hashlib
 import json
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -70,7 +71,12 @@ def test_spoils_lines_are_measured_with_the_widest_item():
     assert latin.pixels(batches.widest()["reward"]) == latin.pixels(batches.widest()["result"]) == widest
 
 
-def test_an_edit_after_the_story_pass_makes_its_chapter_stale(tmp_path, monkeypatch):
+MENUS = "09_menus_and_after_battle_talk"
+
+
+@pytest.fixture
+def story(tmp_path, monkeypatch):
+    """A copy of the script to edit, and the manifest of a story pass over it."""
     script = tmp_path / "script"
     shutil.copytree(batches.SCRIPT, script)
     monkeypatch.setattr(batches, "SCRIPT", script)
@@ -80,14 +86,46 @@ def test_an_edit_after_the_story_pass_makes_its_chapter_stale(tmp_path, monkeypa
     manifest = tmp_path / "manifest.tsv"
     manifest.write_text("\n".join(rows) + "\n", "utf8")
     assert phase6_check.stale_chapters(manifest) == []
+    return script, manifest
 
-    path = script / "msg/PROLOGUE.json"
+
+def edit(path, key, **fields):
     doc = json.loads(path.read_text("utf8"))
-    entry = next(e for e in doc if e["id"] == "PROLOGUE-001")
-    entry["en"] = "You have no heir!"
+    entry = next(e for e in doc if e["id"] == key)
+    assert any(entry.get(k) != v for k, v in fields.items())
+    entry.update(fields)
     assert batches.problems(entry, entry["en"], batches.glossary()) == []  # valid and fitting: only the pass is old
     batches.write_doc(path, doc)
-    assert phase6_check.stale_chapters(manifest) == ["01_prologue"]
 
-    manifest.write_text("\n".join(rows[:-1]) + "\n", "utf8")  # a chapter the pass never saw
-    assert phase6_check.stale_chapters(manifest) == ["01_prologue", rows[-1].split("\t")[0]]
+
+@pytest.mark.parametrize("file, key, fields, chapter", [
+    ("msg/PROLOGUE", "PROLOGUE-001", {"en": "You have no heir!"}, "01_prologue"),
+    ("exe/VISUAL", "VISUAL-01bf4", {"en": "Thank you, Master, for killing me..."}, MENUS),  # Shura's, Prim's Japanese
+    ("exe/MAIN", "MAIN-01120", {"en": "Healing Herb[n]Restores 90 HP"}, MENUS),  # left out while it equals CAMP-00a64
+    ("exe/MAIN", "MAIN-01120", {"speaker": "Shura"}, MENUS),
+])
+def test_an_edit_after_the_story_pass_makes_its_chapter_stale(story, file, key, fields, chapter):
+    script, manifest = story
+    edit(script / f"{file}.json", key, **fields)
+    assert phase6_check.stale_chapters(manifest) == [chapter]
+
+
+def test_a_chapter_the_story_pass_never_saw_is_stale(story):
+    _, manifest = story
+    rows = manifest.read_text("utf8").splitlines()
+    manifest.write_text("\n".join(rows[:-1]) + "\n", "utf8")
+    assert phase6_check.stale_chapters(manifest) == [rows[-1].split("\t")[0]]
+
+
+def test_the_story_pass_leaves_out_only_exact_repeats(story, tmp_path):
+    shown = set(re.findall(r"^>> (\S+)", "".join(p.read_text("utf8") for p in (tmp_path / "chapters").glob("*.txt")), re.M))
+    entries = batches.index()
+    out = [e for k, e in entries.items() if k not in shown]
+    assert out and all(e["dup"] in shown for e in out)
+    assert all(e.get(k) == entries[e["dup"]].get(k) for e in out for k in ("jp", "en", "speaker"))
+
+
+def test_each_spirit_speaks_a_block_of_15_replies():
+    entries = batches.index()
+    said = [entries[f"VISUAL-{0x1074 + 128 * n:05x}"]["speaker"] for n in range(75)]
+    assert said == [s for s in ("Prim", "Shura", "Marm", "Silk", "Gaia") for _ in range(15)]

@@ -370,7 +370,7 @@
  {
   "id": "MAIN-01470",
   "jp": "経験値%dポイント獲得[n]",
-  "en": "Gained %d EXP![n]",
+  "en": "Gained %d experience![n]",
   "off": 5232,
   "room": 24,
   "dup": "MAIN-01470"
@@ -538,7 +538,7 @@
  {
   "id": "MAIN-015fc",
   "jp": "[n][n]ボーナスＥｘｐ　%dポイント[n][n]戦利品　%s[n]",
-  "en": "[n][n]Bonus EXP: %d[n][n]Spoils: %s[n]",
+  "en": "[n][n]Bonus Experience: %d[n][n]Spoils: %s[n]",
   "off": 5628,
   "room": 44,
   "dup": "MAIN-015fc"

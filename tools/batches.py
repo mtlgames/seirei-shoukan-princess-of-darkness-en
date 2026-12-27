@@ -502,19 +502,28 @@ def pairs(names, out, lang2=None):
     return 0
 
 
+def is_repeat(entry, entries):
+    """Whether the story pass may leave the entry out: the original its `dup` names is reviewed and has the same
+    Japanese, English and speaker. The build encodes each copy from its own English, so any difference is reviewed."""
+    first = entries.get(entry.get("dup"))
+    return bool(first and first["id"] != entry["id"] and first.get("dup") == first["id"]
+                and all(entry.get(k) == first.get(k) for k in ("jp", "en", "speaker")))
+
+
 def chapters(synopsis, out):
-    """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them)."""
+    """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them), without
+    the exact repeats (is_repeat)."""
     out.mkdir(parents=True, exist_ok=True)
-    placed, written = set(), set()
+    placed, written, known = set(), set(), index()
     for n, (name, entries) in enumerate(story(synopsis), 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
         rows = [f">> {entry_key(e)} | {e.get('speaker', '')} | {WAIT.sub('', e['jp'])}\n   {e.get('en', '')}\n"
-                for e in entries if e.get("jp") and e.get("dup", e["id"]) == e["id"]]
+                for e in entries if e.get("jp") and not is_repeat(e, known)]
         path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
         placed |= {entry_key(e) for e in entries}
         written.add(path.name)
-    lost = [k for k, e in index().items() if e.get("jp") and k not in placed]
+    lost = [k for k, e in known.items() if e.get("jp") and k not in placed]
     stray = sorted(p.name for p in out.glob("*.txt") if p.name not in written)
     print(f"{len(written)} chapters in {out}")
     if stray:
