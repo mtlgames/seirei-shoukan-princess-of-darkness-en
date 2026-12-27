@@ -29,7 +29,7 @@
  {
   "id": "VISUAL-00b34",
   "jp": "　　次に期待してるよ",
-  "en": "        Get 'em next time.",
+  "en": "        I'm counting on you next time.",
   "off": 2868,
   "room": 64,
   "dup": "VISUAL-00b34",
@@ -137,7 +137,7 @@
  {
   "id": "VISUAL-00e34",
   "jp": "まあ　次に期待してるよ",
-  "en": "Well, I'm counting on you to get 'em next time.",
+  "en": "Well, I'm counting on you next time.",
   "off": 3636,
   "room": 64,
   "dup": "VISUAL-00e34",
@@ -236,7 +236,7 @@
  {
   "id": "VISUAL-01174",
   "jp": "私ったら情けないわね　　　　　あんな奴らにやられちゃうなんて…",
-  "en": "I'm so pathetic... To think I was beaten by the likes of them...",
+  "en": "I'm so pathetic... I can't believe I let them beat me...",
   "off": 4468,
   "room": 128,
   "dup": "VISUAL-01174",
@@ -623,7 +623,7 @@
  {
   "id": "VISUAL-026f4",
   "jp": "私ってダメな精霊ですよね　　　全然いいとこなくって…",
-  "en": "I'm a really bad spirit, aren't I... I'm no good at anything...",
+  "en": "I'm really no good as a spirit, am I... I can't do anything right...",
   "off": 9972,
   "room": 128,
   "dup": "VISUAL-026f4",
@@ -632,7 +632,7 @@
  {
   "id": "VISUAL-02774",
   "jp": "私　情けないですよね…　　　　あんなに簡単に弱音を吐くなんて…",
-  "en": "I'm so pathetic, aren't I... I started complaining right away...",
+  "en": "I'm so pathetic, aren't I... I lost heart so easily...",
   "off": 10100,
   "room": 128,
   "dup": "VISUAL-02774",
@@ -740,7 +740,7 @@
  {
   "id": "VISUAL-02d74",
   "jp": "すみませんマスター　　　　　　次はがんばりますから",
-  "en": "I'm sorry, Master. I'll do my best next time!",
+  "en": "I'm sorry, Master... I'll do my best next time, I promise...",
   "off": 11636,
   "room": 128,
   "dup": "VISUAL-02d74",
@@ -749,7 +749,7 @@
  {
   "id": "VISUAL-02df4",
   "jp": "分かりました　　　　　　　　　今度は気をつけますから",
-  "en": "Okay. I'll be more careful from now on.",
+  "en": "Okay... I'll be more careful from now on...",
   "off": 11764,
   "room": 128,
   "dup": "VISUAL-02df4",
@@ -821,7 +821,7 @@
  {
   "id": "VISUAL-031f4",
   "jp": "もう少しで危ない所でした　　　ありがとうございます",
-  "en": "That was very nearly the end of me. Thank you.",
+  "en": "That was a very close call. Thank you.",
   "off": 12788,
   "room": 128,
   "dup": "VISUAL-031f4",
@@ -839,7 +839,7 @@
  {
   "id": "VISUAL-032f4",
   "jp": "マスターにはお世話になってばかりで　申し訳有りません",
-  "en": "I am always in your care, Master. My deepest apologies.",
+  "en": "I am forever relying on you, Master. My deepest apologies.",
   "off": 13044,
   "room": 128,
   "dup": "VISUAL-032f4",
@@ -866,7 +866,7 @@
  {
   "id": "VISUAL-03474",
   "jp": "そう　気を使わないで下さい…　ですが…ありがとうございます",
-  "en": "Please, do not trouble yourself over me... However... thank you.",
+  "en": "Please do not trouble yourself over me... Even so... thank you.",
   "off": 13428,
   "room": 128,
   "dup": "VISUAL-03474",
@@ -893,7 +893,7 @@
  {
   "id": "VISUAL-039f8",
   "jp": "何て言おう？　　　　",
-  "en": "What to say?",
+  "en": "What now?",
   "off": 14840,
   "room": 24,
   "dup": "VISUAL-039f8",
@@ -902,7 +902,7 @@
  {
   "id": "VISUAL-03a10",
   "jp": "何て言おう？[n]%s[n]%s",
-  "en": "What to say?[n]%s[n]%s",
+  "en": "What now?[n]%s[n]%s",
   "off": 14864,
   "room": 20,
   "dup": "VISUAL-03a10",

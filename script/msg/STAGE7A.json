@@ -122,7 +122,7 @@
  {
   "id": "STAGE7A-016",
   "jp": "ガイアもマスターのことが[n]心配なのよ[WK]",
-  "en": "Gaia is just worried about our Master.",
+  "en": "Gaia's just worried about our Master.",
   "line": 241,
   "count": 2,
   "speaker": "Prim"
@@ -170,7 +170,7 @@
  {
   "id": "STAGE7A-022",
   "jp": "く・・・・・[n]暗いわよ　シルク[WK]",
-  "en": "Th-That's... so gloomy, Silk!",
+  "en": "S-So gloomy... Come on, Silk!",
   "line": 277,
   "count": 2,
   "speaker": "Shura"
@@ -186,7 +186,7 @@
  {
   "id": "STAGE7A-024",
   "jp": "私がみっちり教えてあげる！[WK]",
-  "en": "I'll teach you everything you need to know!",
+  "en": "I'll whip ya into shape!",
   "line": 284,
   "count": 1,
   "speaker": "Shura"
@@ -242,7 +242,7 @@
  {
   "id": "STAGE7A-031",
   "jp": "わ・・・ね・・[WK]",
-  "en": "...ain't... she...",
+  "en": "...isn't... she...",
   "line": 333,
   "count": 1,
   "speaker": "Shura"
@@ -514,7 +514,7 @@
  {
   "id": "STAGE7A-065",
   "jp": "近くには見慣れない[n]妖精がいるようだな[WK]",
-  "en": "There is a fairy nearby. One I have never seen before.",
+  "en": "There seems to be a fairy nearby. One I have never seen before.",
   "line": 715,
   "count": 2,
   "speaker": "Gaia"

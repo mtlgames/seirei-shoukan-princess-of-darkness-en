@@ -90,7 +90,7 @@
  {
   "id": "STAGE8A-012",
   "jp": "マスターはレナ王女の事[n]どう思っているんですか？[WK]",
-  "en": "What do you think of Princess Rena, Master?",
+  "en": "How do you feel about Princess Rena, Master?",
   "line": 235,
   "count": 2,
   "speaker": "Silk"
@@ -98,7 +98,7 @@
  {
   "id": "STAGE8A-013",
   "jp": "どうって・・・・・[n]まだ一度も会った事ないし[WK]",
-  "en": "What do I think...? I've never even met her...",
+  "en": "How do I feel...? I've never even met her...",
   "line": 244,
   "count": 2,
   "speaker": "Fitt"
@@ -114,7 +114,7 @@
  {
   "id": "STAGE8A-015",
   "jp": "よく夢に見るんだ[WK]",
-  "en": "I see her in my dreams a lot.",
+  "en": "I keep having this dream...",
   "line": 249,
   "count": 1,
   "speaker": "Fitt"

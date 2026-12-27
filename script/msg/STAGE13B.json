@@ -82,7 +82,7 @@
  {
   "id": "STAGE13B-011",
   "jp": "それに闇を束ねる[n]お前の考えも分かった[WK]",
-  "en": "And I get how you see things, too. You rule the darkness, after all.",
+  "en": "And now I get how you see things, too, as the one who rules over darkness.",
   "line": 102,
   "count": 2,
   "speaker": "Fitt"
@@ -90,7 +90,7 @@
  {
   "id": "STAGE13B-012",
   "jp": "しかし[n]『止められない破滅に[n]　向かってあがきつづける人間』[n]お前は愚かだと言うが[n]オレはそんな人間が好きだ[WK]",
-  "en": "But humans struggle on and on against a ruin that can't be stopped... You call them fools, but that's what I love about them!",
+  "en": "But people keep struggling even when they can't stop the world from falling apart... You call them fools, but I love people like that!",
   "line": 105,
   "count": 5,
   "speaker": "Fitt"
@@ -138,7 +138,7 @@
  {
   "id": "STAGE13B-018",
   "jp": "私がまだ光と共にあるころ・・・[WK]",
-  "en": "Long ago, when I was still one with the light...",
+  "en": "Long ago, when I was still with the light...",
   "line": 136,
   "count": 1,
   "speaker": "Zazan"
@@ -266,7 +266,7 @@
  {
   "id": "STAGE13B-034",
   "jp": "オレを育ててくれた[n]父さんのお墓参りもしたいしね[WK]",
-  "en": "And I want to visit Dad's grave, too... He raised me, after all.",
+  "en": "And Dad... After all he did to raise me, I'd like to visit his grave, too.",
   "line": 391,
   "count": 2,
   "speaker": "Fitt"

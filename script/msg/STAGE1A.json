@@ -98,7 +98,7 @@
  {
   "id": "STAGE1A-013",
   "jp": "[W4]そ　それ[W9]に　[W3]何で召喚もしてないの[W2]に精霊が出てくるんだ？[WK]",
-  "en": "And how can a spirit just show up when I haven't even summoned one?",
+  "en": "A-And how can a s-spirit just show up when I haven't even summoned one?",
   "line": 281,
   "count": 1,
   "speaker": "Fitt"
@@ -202,7 +202,7 @@
  {
   "id": "STAGE1A-026",
   "jp": "[W5]私の母[W9]は　[n][W4]フィットの実のお[W9]父様　[W4]光の一族の王[W9]様の[W5]精霊だったの[WK]",
-  "en": "My mother was the spirit of the king of the Clan of Light. He was your real father, Fitt.",
+  "en": "My mother was the spirit of your birth father, Fitt, the king of the Clan of Light.",
   "line": 351,
   "count": 2,
   "speaker": "Prim"

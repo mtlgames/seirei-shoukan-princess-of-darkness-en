@@ -5,6 +5,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py`        -> build/seirei_en.bin + .cue, both tracks in one .bin (checks the dump against `rom.sha1` first; edits go in its `edits()`; `--identity`: byte-identical repack)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint, run side by side; the pre-commit hook runs this)
+- Disc:     `python -X utf8 tools/discdiff.py` (after a build: only allowed writes); `tools/phase7_check.py` runs check, build and this
 - Script:   `python -X utf8 tools/extract.py dump|check`  (writes `script/`, keeping the English; check: matches the disc, nothing missed)
 - English:  written as plain prose in `script/` (`tools/layout.py` adds line breaks and voice waits at build). Change lines with `python -X utf8 tools/batches.py fix FILE --since none` (`id<TAB>English` rows; `--dry` checks only), then `lint`. Reviews by codex: `python -X utf8 tools/review.py lines|story [NN]`.
 - Pictures: texts in `gfx/text.json`; `python -X utf8 tools/gfx.py` redraws `gfx/out/` (needs Pillow, numpy, opencv-python).

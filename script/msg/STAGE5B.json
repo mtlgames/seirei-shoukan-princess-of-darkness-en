@@ -26,7 +26,7 @@
  {
   "id": "STAGE5B-004",
   "jp": "ゴホゴホッ・・・ゴフォ[n]助けてくれたのか？[WK]",
-  "en": "*cough* *cough*... ...saved me?",
+  "en": "*cough* *cough*... *cough*... saved me?",
   "line": 46,
   "count": 2,
   "speaker": "Gaia"
@@ -242,7 +242,7 @@
  {
   "id": "STAGE5B-031",
   "jp": "マスターは私の『風の結界』の[n]中でも平気で入って[n]来れたんだから[WK]",
-  "en": "Master got inside my wind barrier without so much as a scratch!",
+  "en": "Master got inside my wind barrier like it was nothing!",
   "line": 190,
   "count": 3,
   "speaker": "Silk"

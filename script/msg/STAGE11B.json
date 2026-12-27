@@ -114,7 +114,7 @@
  {
   "id": "STAGE11B-015",
   "jp": "私も魔王がどれほどの力を[n]持っているかわかりませんし[WK]",
-  "en": "I don't know how much power the Demon King has, either.",
+  "en": "I don't know just how powerful the Demon King is.",
   "line": 385,
   "count": 2,
   "speaker": "Prim"
@@ -378,7 +378,7 @@
  {
   "id": "STAGE11B-048",
   "jp": "それまでの辛さに比べたら[WK]",
-  "en": "Compared to how hard it was until then...",
+  "en": "After everything I went through before we met...",
   "line": 541,
   "count": 1,
   "speaker": "Fitt"
