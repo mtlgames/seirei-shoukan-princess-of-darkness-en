@@ -16,6 +16,19 @@ embedded in `CAMP.EXE` at 0x1240 is a 16x48 icon).
 | `VISUAL/STAFF/NO00-NO08.TIM` | staff and cast roll | credits in English (D3) |
 | `VISUAL/STAFF/STAFF.TIM` | 精霊召喚 STAFF | heading (logo art stays, see below) |
 
+All redrawn 2026-12-28: `tools/gfx.py` draws `gfx/text.json` onto the disc's own TIMs, `gfx/out/` shows the results,
+`build.edits()` puts them on the disc. Same size, VRAM place and CLUT count as the originals. **Verified** in the
+emulator (warps `intro_3`, `prologue`, `credits`): a chapter card, the first narration page, the last ending paragraph,
+STAFF and NO00. The other pages and the attack plates are not seen in game yet (phase 8).
+
+- Narration: PROLOGUE.MSG and STAGE13B.MSG show one paragraph at a time, `ISPRITE (layer, clut)-(clut x, y)-(screen x, y)
+  -(width, height)-(source x, y)-...`. The English takes other rows, so `gfx.show()` rewrites height and source y.
+- Credits: each page is one 256x256 sprite at x 30, y 40-60 on a 240-line screen: rows after 178 are never seen.
+  NO02's moon and paw print (its corner, CLUTs 481 and 482) are sprites of their own at page rows 22 and 111, beside
+  Nakajima's and Chiba's names, so those two names keep their rows.
+- Chapter cards: the clean parchment is the median of the 13 cards with the shared heading painted over. The logo
+  covers the card's first rows, so the heading stays at the Japanese one's height.
+
 ## Stays as it is
 
 | File | Text | Why |

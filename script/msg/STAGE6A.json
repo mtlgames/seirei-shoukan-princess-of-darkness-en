@@ -2,267 +2,305 @@
  {
   "id": "STAGE6A-001",
   "jp": "ここがかつて[n]光の一族が栄えていた町か・・・[WK]",
-  "en": "",
+  "en": "So this is the town where the Clan of Light once flourished...",
   "line": 81,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE6A-002",
   "jp": "随分な荒れようだな[WK]",
-  "en": "",
+  "en": "It's in terrible shape.",
   "line": 84,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE6A-003",
   "jp": "はい・・・[n]もう人影もありません[WK]",
-  "en": "",
+  "en": "Yes... There's not a soul left.",
   "line": 92,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE6A-004",
   "jp": "居るのは人が変化した魔獣と[n]その魔獣を操る魔族だけです[WK]",
-  "en": "",
+  "en": "Only demon beasts, who used to be human, and the demons that control them.",
   "line": 95,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE6A-005",
   "jp": "気をつけて下さい　マスター[WK]",
-  "en": "",
+  "en": "Please be careful, Master.",
   "line": 98,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE6A-006",
   "jp": "ここにはまだ　強力な魔族が[n]たくさん残っています[WK]",
-  "en": "",
+  "en": "There are still many powerful demons here.",
   "line": 100,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE6A-007",
   "jp": "魔族って嫌ね[WK]",
-  "en": "",
+  "en": "Demons are so horrid.",
   "line": 109,
-  "count": 1
+  "count": 1,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE6A-008",
   "jp": "美しさのかけらも[n]無いんですもの・・・[WK]",
-  "en": "",
+  "en": "They have not a single shred of beauty...",
   "line": 111,
-  "count": 2
+  "count": 2,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE6A-009",
   "jp": "そうですね・・・[WK]",
-  "en": "",
+  "en": "You're right...",
   "line": 120,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE6A-010",
   "jp": "こんなに町が荒んでいたなんて[WK]",
-  "en": "",
+  "en": "I didn't know the town had gotten this bad.",
   "line": 122,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE6A-011",
   "jp": "こんな魔族しかいない町[n]奴等と一緒に[n]焼き払ってしまおうぜ[WK]",
-  "en": "",
+  "en": "This town's got nothin' but demons in it. Let's just burn it down, and them with it!",
   "line": 130,
-  "count": 3
+  "count": 3,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE6A-012",
   "jp": "無駄だよ　シュラ[WK]",
-  "en": "",
+  "en": "It would be no use, Shura.",
   "line": 141,
-  "count": 1
+  "count": 1,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE6A-013",
   "jp": "魔王を倒さない限り[n]何度やっても同じ事さ[WK]",
-  "en": "",
+  "en": "Until the Demon King is defeated, it will be the same no matter how many times we do it.",
   "line": 143,
-  "count": 2
+  "count": 2,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE6A-014",
   "jp": "そうね・・・[n]確かにガイアの言う通りね[WK]",
-  "en": "",
+  "en": "That's right... It's just as Gaia says.",
   "line": 152,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE6A-015",
   "jp": "マスター　どうしますか？[WK]",
-  "en": "",
+  "en": "What shall we do, Master?",
   "line": 155,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE6A-016",
   "jp": "そうだな・・・[WK]",
-  "en": "",
+  "en": "Let me think...",
   "line": 163,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE6A-017",
   "jp": "取り敢えず魔王の居場所を[n]つきとめないことには・・・[WK]",
-  "en": "",
+  "en": "First of all, we have to find out where the Demon King is...",
   "line": 165,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE6A-018",
   "jp": "ゲゲゲッ[n]魔王様の居場所を知って[n]どうすると言うのだお前達[WK]",
-  "en": "",
+  "en": "Geh-heh-heh! And what'll you do once you know where the Demon King is?",
   "line": 191,
-  "count": 3
+  "count": 3,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE6A-019",
   "jp": "！　魔族か！！[WK]",
-  "en": "",
+  "en": "A demon!!",
   "line": 219,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE6A-020",
   "jp": "全然気配が感じられなかったわ[WK]",
-  "en": "",
+  "en": "I didn't sense him at all!",
   "line": 238,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE6A-021",
   "jp": "私達　精霊に気配を[n]感じさせないでこんなに[n]近づいてくるなんて[WK]",
-  "en": "",
+  "en": "To get this close without letting us spirits sense him...",
   "line": 240,
-  "count": 3
+  "count": 3,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE6A-022",
   "jp": "マスター　かなり強力な魔族です[WK]",
-  "en": "",
+  "en": "Master, this demon is quite powerful.",
   "line": 244,
-  "count": 1
+  "count": 1,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE6A-023",
   "jp": "ん？[WK]",
-  "en": "",
+  "en": "Hm?",
   "line": 252,
-  "count": 1
+  "count": 1,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE6A-024",
   "jp": "人間・・・[n]お前は覚えのある匂いがするな[WK]",
-  "en": "",
+  "en": "Human... You've got a smell I remember.",
   "line": 254,
-  "count": 2
+  "count": 2,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE6A-025",
   "jp": "うーむ・・・確か[WK]",
-  "en": "",
+  "en": "Hmmm... Let me see...",
   "line": 257,
-  "count": 1
+  "count": 1,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE6A-026",
   "jp": "そうだ！！[n]１５年前連れ去った子供！[WK]",
-  "en": "",
+  "en": "That's it!! The child we carried off fifteen years ago!",
   "line": 259,
-  "count": 2
+  "count": 2,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE6A-027",
   "jp": "今や魔王様の片腕と言われる[n]『レナ』と同じ匂いだ[WK]",
-  "en": "",
+  "en": "You smell the same as Rena, the one they now call the Demon King's right hand!",
   "line": 262,
-  "count": 2
+  "count": 2,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE6A-028",
   "jp": "ゲゲゲッ[WK]",
-  "en": "",
+  "en": "Geh-heh-heh!",
   "line": 265,
-  "count": 1
+  "count": 1,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE6A-029",
   "jp": "何だって！！[WK]",
-  "en": "",
+  "en": "What did you say!?",
   "line": 273,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE6A-030",
   "jp": "レナが生きてる？[WK]",
-  "en": "",
+  "en": "Rena's alive?",
   "line": 275,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE6A-031",
   "jp": "それに『魔王の片腕』だって[WK]",
-  "en": "",
+  "en": "And she's the \"Demon King's right hand\"?",
   "line": 277,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE6A-032",
   "jp": "どういう事だ！！[WK]",
-  "en": "",
+  "en": "What's that supposed to mean!?",
   "line": 279,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE6A-033",
   "jp": "ゲゲゲッ[WK]",
-  "en": "",
+  "en": "Geh-heh-heh!",
   "line": 287,
-  "count": 1
+  "count": 1,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE6A-034",
   "jp": "そんなに知りたいか[WK]",
-  "en": "",
+  "en": "You want to know that badly?",
   "line": 289,
-  "count": 1
+  "count": 1,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE6A-035",
   "jp": "ならば　俺様を倒す事ができたら教えてやろう[WK]",
-  "en": "",
+  "en": "Then beat me, and I'll tell you.",
   "line": 291,
-  "count": 1
+  "count": 1,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE6A-036",
   "jp": "まあ　無理だろうがな[WK]",
-  "en": "",
+  "en": "Not that you ever could.",
   "line": 293,
-  "count": 1
+  "count": 1,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE6A-037",
   "jp": "よーし　行くぞ[WK]",
-  "en": "",
+  "en": "All right, let's do this!",
   "line": 301,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE6A-038",
   "jp": "プリム！！[n]シュラ！！　　[n]マーム！！[n]シルク！！[n]ガイア！！[WK]",
-  "en": "",
+  "en": "Prim!! Shura!! Marm!! Silk!! Gaia!!",
   "line": 303,
-  "count": 5
+  "count": 5,
+  "speaker": "Fitt"
  }
 ]

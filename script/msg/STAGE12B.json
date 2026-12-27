@@ -2,204 +2,233 @@
  {
   "id": "STAGE12B-001",
   "jp": "まさか・・・[n]人間に・・・[n]ここまでの力が有るとは・・・[WK]",
-  "en": "",
+  "en": "Impossible... That a human... could have this much power...",
   "line": 58,
-  "count": 3
+  "count": 3,
+  "speaker": "Gelg"
  },
  {
   "id": "STAGE12B-002",
   "jp": "このゲルグ様を倒したくらいで[n]いい気になるなよ[n]人間ッ！！[WK]",
-  "en": "",
+  "en": "Don't get cocky just because you beat Gelg-sama, humans!!",
   "line": 62,
-  "count": 3
+  "count": 3,
+  "speaker": "Gelg"
  },
  {
   "id": "STAGE12B-003",
   "jp": "魔王様がいる限り[n]魔族は何度でも蘇る事が[n]出来るんだからな[WK]",
-  "en": "",
+  "en": "As long as the Demon King lives, we demons can rise again as many times as we like...",
   "line": 66,
-  "count": 3
+  "count": 3,
+  "speaker": "Gelg"
  },
  {
   "id": "STAGE12B-004",
   "jp": "ぐわっはっは・・・[WK]",
-  "en": "",
+  "en": "Gwah hah hah...",
   "line": 70,
-  "count": 1
+  "count": 1,
+  "speaker": "Gelg"
  },
  {
   "id": "STAGE12B-005",
   "jp": "お前達が蘇る事はもうない！！[WK]",
-  "en": "",
+  "en": "You'll never rise again!!",
   "line": 78,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12B-006",
   "jp": "オレ達は[n]これからその魔王を[n]倒しに行くのだからなッ！！[WK]",
-  "en": "",
+  "en": "Because we're on our way to defeat that Demon King of yours right now!!",
   "line": 80,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12B-007",
   "jp": "ふん・・・[n]無駄だ[WK]",
-  "en": "",
+  "en": "Hmph... It is useless...",
   "line": 90,
-  "count": 2
+  "count": 2,
+  "speaker": "Gelg"
  },
  {
   "id": "STAGE12B-008",
   "jp": "人間ごときに・・・[n]魔王様が敗れる筈はない[WK]",
-  "en": "",
+  "en": "Mere humans... could never defeat the Demon King.",
   "line": 93,
-  "count": 2
+  "count": 2,
+  "speaker": "Gelg"
  },
  {
   "id": "STAGE12B-009",
   "jp": "まあ　せいぜい[n]あがいて見る事だな[WK]",
-  "en": "",
+  "en": "Well, go on, struggle all you like.",
   "line": 96,
-  "count": 2
+  "count": 2,
+  "speaker": "Gelg"
  },
  {
   "id": "STAGE12B-010",
   "jp": "わっはっは・・・[WK]",
-  "en": "",
+  "en": "Wah hah hah...",
   "line": 99,
-  "count": 1
+  "count": 1,
+  "speaker": "Gelg"
  },
  {
   "id": "STAGE12B-011",
   "jp": "魔王の副官の最後ね・・・[WK]",
-  "en": "",
+  "en": "So that's the end of the Demon King's second-in-command...",
   "line": 110,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE12B-012",
   "jp": "よし！！[n]いよいよ魔王の城に乗り込むぞ[WK]",
-  "en": "",
+  "en": "All right!! It's time to storm the Demon King's castle!",
   "line": 245,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12B-013",
   "jp": "これが最後の戦いだッ！！[WK]",
-  "en": "",
+  "en": "This is the final battle!!",
   "line": 248,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12B-014",
   "jp": "もう後戻りは許されないッ！！[WK]",
-  "en": "",
+  "en": "There's no turning back now!!",
   "line": 250,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12B-015",
   "jp": "みんな　準備はいいかッ！！[WK]",
-  "en": "",
+  "en": "Is everyone ready!?",
   "line": 252,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12B-016",
   "jp": "ええ　いつでもいいわ[n]フィット！[WK]",
-  "en": "",
+  "en": "Yes! Whenever you are, Fitt!",
   "line": 260,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE12B-017",
   "jp": "みんなはどう？[WK]",
-  "en": "",
+  "en": "How about the rest of you?",
   "line": 263,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE12B-018",
   "jp": "はいッ　いつでも結構です！！[WK]",
-  "en": "",
+  "en": "Yes! I'm ready whenever you are!!",
   "line": 271,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE12B-019",
   "jp": "マスター　レナ[n]指示をお願いします！！[WK]",
-  "en": "",
+  "en": "Master! Rena! Give us your orders!!",
   "line": 273,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE12B-020",
   "jp": "ああ　いいぜ！！[WK]",
-  "en": "",
+  "en": "Yeah, I'm good to go!!",
   "line": 282,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE12B-021",
   "jp": "この気力の高まり・・・[WK]",
-  "en": "",
+  "en": "I can feel my spirit risin'...",
   "line": 284,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE12B-022",
   "jp": "マスター　絶好調だよ！！[WK]",
-  "en": "",
+  "en": "I'm in top form, Master!!",
   "line": 286,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE12B-023",
   "jp": "いいですわ！！[WK]",
-  "en": "",
+  "en": "I am ready!!",
   "line": 295,
-  "count": 1
+  "count": 1,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE12B-024",
   "jp": "魔王を倒しに参りましょう！[WK]",
-  "en": "",
+  "en": "Let us go and defeat the Demon King!",
   "line": 297,
-  "count": 1
+  "count": 1,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE12B-025",
   "jp": "私も大丈夫です[WK]",
-  "en": "",
+  "en": "I'm all set, too!",
   "line": 305,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE12B-026",
   "jp": "いつでもどうぞ！！[WK]",
-  "en": "",
+  "en": "Whenever you wish!!",
   "line": 307,
-  "count": 1
+  "count": 1,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE12B-027",
   "jp": "みんな気を引き締めて行こう！[WK]",
-  "en": "",
+  "en": "Everybody, stay sharp out there!",
   "line": 315,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12B-028",
   "jp": "ミュー　ミュー[WK]",
-  "en": "",
+  "en": "Meww! Meww!",
   "line": 323,
-  "count": 1
+  "count": 1,
+  "speaker": "Mew"
  },
  {
   "id": "STAGE12B-029",
   "jp": "よしッ　　　[n]行くぞッ！！[WK]",
-  "en": "",
+  "en": "All right! Let's go!!",
   "line": 331,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  }
 ]

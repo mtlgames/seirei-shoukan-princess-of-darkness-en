@@ -2,134 +2,153 @@
  {
   "id": "MARM_A-001",
   "jp": "[W3]どうしたんだ　マーム[W9]　[n][W4]眠れないのかい？[WK]",
-  "en": "",
+  "en": "What's wrong, Marm? Can't sleep?",
   "line": 41,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "MARM_A-002",
   "jp": "[W9]ええ[n][W5]ちょっと考え事してまし[W9]た・・[n][W5]マスターこそどうしたんですか？[n]睡眠不足は体に障りますわよ？[WK]",
-  "en": "",
+  "en": "No, I was just thinking a little... And what about you, Master? Lack of sleep is bad for you, you know.",
   "line": 48,
-  "count": 4
+  "count": 4,
+  "speaker": "Marm"
  },
  {
   "id": "MARM_A-003",
   "jp": "[W3]分かってるよマーム[W9]・・・[n][W4]オレも考え事なん[W9]だ・・・　　[n][W4]そう言えば　　　　[n]マームと初めて出会ったのって[n]ここだったよな・・・[WK]",
-  "en": "",
+  "en": "I know, Marm... I was doing some thinking, too... Come to think of it, this is where you and I first met, isn't it...",
   "line": 57,
-  "count": 5
+  "count": 5,
+  "speaker": "Fitt"
  },
  {
   "id": "MARM_A-004",
   "jp": "ええ・・・そうですわ[W9]ね　　[n][W6]今でも昨日の事のように思いだします[W9]・・・[n][W6]魔族に襲われてた私をさっそうと救ってくださったマスターの事[W9]を・・・[W6]あの時私　[n]感じたんで[W9]す・・・[n][W6]私のマスターになる方は　この人しかいないって[W9]・・・[n][W6]私の生涯をかけて愛すべき方はこの人だって・・・[WK]",
-  "en": "",
+  "en": "Yes... So it is... I remember it as if it were yesterday... How gallantly you came to my rescue, Master, when the demons had set upon me... I felt it then... that no one but you could ever be my Master... that you were the one I should spend my whole life loving...",
   "line": 67,
-  "count": 6
+  "count": 6,
+  "speaker": "Marm"
  },
  {
   "id": "MARM_A-005",
   "jp": "[W4]へー・・・愛すべき人ねー・・・[n]ええっ　愛すべき人[W9]？　　[n][W4]でも　マームがそんな風に[n]オレの事想ってた様には全然・・[WK]",
-  "en": "",
+  "en": "Huh... The one you should love... Wait, what!? LOVE!? But Marm, you never seemed like you felt that way about me...",
   "line": 78,
-  "count": 4
+  "count": 4,
+  "speaker": "Fitt"
  },
  {
   "id": "MARM_A-006",
   "jp": "[W4]見えなかったと思いますわ・・[W9]・[n]私　み[W4]んなには悟られないように努力してましたも[W9]の・・・　　　[n][W3]戦いが終わるまでは[W9]・・・[n][W3]マスターにも隠していようっ[W6]て[n]・・・それが・・・[n][W3]私にとっての契約だったんですわ[WK]",
-  "en": "",
+  "en": "I imagine it did not show... I took great care not to let the others notice... Until the battle was over... I would hide it from you, too, Master... That... was what the pact meant to me...",
   "line": 87,
-  "count": 6
+  "count": 6,
+  "speaker": "Marm"
  },
  {
   "id": "MARM_A-007",
   "jp": "[W4]そ　そうか[W9]・・・　　[n][W4]それじゃマーム・・・[WK]",
-  "en": "",
+  "en": "O-Oh... Then, Marm...",
   "line": 98,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "MARM_A-008",
   "jp": "[W4]マスターが私の事　好きじゃないのは良く分かってますわ・・・[n][W4]ですけ[W9]ど・・・[W4]私のこの気持ちは誰にも止められませ[W9]ん　　　[n][W4]好きなんで[W9]す　　　[n][W4]マスター大好きなんです！[n]マスターに私の事　好きになって欲しいとは申しません[n]だけど・・・この想いだけは[n]伝えておきたかった・・・[WK]",
-  "en": "",
+  "en": "I know very well that you do not love me, Master... But... no one can stop this feeling of mine... I love you. I love you so much, Master! I do not ask that you come to love me... But... if nothing else, I wanted you to know how I feel...",
   "line": 105,
-  "count": 7
+  "count": 7,
+  "speaker": "Marm"
  },
  {
   "id": "MARM_A-009",
   "jp": "[W4]あ・・・マーム　あの・・・[WK]",
-  "en": "",
+  "en": "Uh... Marm, um...",
   "line": 117,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "MARM_A-010",
   "jp": "[W4]お別れですわ　マスター[W9]・・・[n][W8]大好きでした・・・[n][W6]契約を解除して下さい・・・[n]私は水に帰りま[W9]す・・・　　[n]さようなら・・・愛しい人・・・[n][W7]最後まで一緒にいられて[n][W9]私・・・　[n][W6]とても嬉しかったですわ・・・[n]もう　会う事も無いですわね・・[n]本当[W9]に・・・　[n][W6]本当に好きでした・・・[WK]",
-  "en": "",
+  "en": "This is goodbye, Master... I truly loved you... Please, dissolve our pact... I shall return to the water... Farewell... my beloved... I was so very happy... that I could be with you until the end... We shall never meet again, shall we... I truly... truly did love you...",
   "line": 123,
-  "count": 11
+  "count": 11,
+  "speaker": "Marm"
  },
  {
   "id": "MARM_A-011",
   "jp": "[W4]マーム！！[n]いつオレがマームの事　[W3]嫌いって言ったんだよ！[WK]",
-  "en": "",
+  "en": "Marm!! When did I ever say that I hated you!?",
   "line": 139,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "MARM_A-012",
   "jp": "[W3]嫌いとは言われてませんわ[n]マスター・・・[n][W9]でも　[W4]好きとも言われてません[n][W9]・・[W4]それならシュラや　他のみんなだって同じですわ[W9]・・・[n][W6]それともマスターは　私の事[n]好きだって言えるのですか？[WK]",
-  "en": "",
+  "en": "You have never said that you hate me, Master... But you have never said that you love me, either... If that is all, then it is no different for Shura and the others... Or can you say it, Master? That you love me?",
   "line": 146,
-  "count": 6
+  "count": 6,
+  "speaker": "Marm"
  },
  {
   "id": "MARM_A-013",
   "jp": "[W2]いや　好きには好きだけど・・・[n]その・・・[WK]",
-  "en": "",
+  "en": "Well, I do love you, I guess, but... I mean...",
   "line": 157,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "MARM_A-014",
   "jp": "[W4]本当ですか[W9]？　[n][W4]本当に私の事好きなんですか[n]マスター？[WK]",
-  "en": "",
+  "en": "Truly? Do you truly love me, Master?",
   "line": 164,
-  "count": 3
+  "count": 3,
+  "speaker": "Marm"
  },
  {
   "id": "MARM_A-015",
   "jp": "[W9]あ　ああ・[W7]・・[n][W6]好き[W1]・・・だよ[WK]",
-  "en": "",
+  "en": "Y-Yeah... I... love you...",
   "line": 172,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "MARM_A-016",
   "jp": "[W8]あああぁ・・・[n]こんな事って・・・[n][W5]こんな事って本当にあるんですね[n]なんだか夢を[n]見てるみたいですわ[W9]　　　[n][W4]私達って[n]相思相愛だったんですね！！[n][W5]マスター・・・嬉しい・・・[n]私すごく嬉し[W9]い・・・[n][W7]好きですわマスター[n][W5]誰よりも好き　大好き！[n]私　マスターが大好き！！[WK]",
-  "en": "",
+  "en": "Ohhh... Can this be...? Can such a thing truly happen...? I feel as if I am dreaming... So we were in love with each other all along!! Master... I am so happy... I am so very happy... I love you, Master! More than anyone! I love you, I adore you! Oh, Master, I love you so!!",
   "line": 179,
-  "count": 12
+  "count": 12,
+  "speaker": "Marm"
  },
  {
   "id": "MARM_A-017",
   "jp": "[W3]（なんだかマームの勢いに[n]　流されてしまったけ[W9]ど・・・）",
-  "en": "",
+  "en": "(I kinda got swept up in Marm's excitement...)",
   "line": 196,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "MARM_A-018",
   "jp": "[W5]（オレは心のどこかで[n]　こうなる事を望んでた[n]　のかもな・・・・・・）[WK]",
-  "en": "",
+  "en": "(But maybe somewhere in my heart, I was hoping it would turn out like this...)",
   "line": 200,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "MARM_A-019",
   "jp": "大好きですわマスター[WK]",
-  "en": "",
+  "en": "I love you so much, Master!",
   "line": 208,
-  "count": 1
+  "count": 1,
+  "speaker": "Marm"
  }
 ]

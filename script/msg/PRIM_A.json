@@ -2,106 +2,121 @@
  {
   "id": "PRIM_A-001",
   "jp": "[W3]フィッ[W9]ト[W9]・・・あの・・・[n][W4]話したい事があるんだけ[W9]ど　[n][W4]聞いてくれる？[WK]",
-  "en": "",
+  "en": "Fitt... Um... There's something I want to talk to you about. Will you listen?",
   "line": 57,
-  "count": 3
+  "count": 3,
+  "speaker": "Prim"
  },
  {
   "id": "PRIM_A-002",
   "jp": "いいよ[W9]　　　　[n][W4]オレもプリムに話があった[W9]んだ[n][W4]でも久しぶりだなぁ[W9]・・・[n][W2]プリムに『フィット』って[n]呼ばれるの[WK]",
-  "en": "",
+  "en": "Sure. I wanted to talk to you, too, Prim. But wow, it's been a long time... since you called me \"Fitt\".",
   "line": 66,
-  "count": 5
+  "count": 5,
+  "speaker": "Fitt"
  },
  {
   "id": "PRIM_A-003",
   "jp": "ご・・・ごめんなさいマスタ[W9]ー[n][W3]私ったらつい・・・[WK]",
-  "en": "",
+  "en": "I-I'm sorry, Master... It just slipped out...",
   "line": 76,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "PRIM_A-004",
   "jp": "[W2]いいよ　フィッ[W9]トで・・・　[n][W6]そういえば　[n][W4]初めてプリムと出会ったのも[W5]この村だった[W8]・・・[n][W4]なんか　[W3]あっと言う間な[n]気がするよな[W7]・・・[n][W9]で　[W3]話って？[WK]",
-  "en": "",
+  "en": "It's okay. \"Fitt\" is fine... Come to think of it, this village is where we first met, too, Prim... It feels like it all went by in a flash... So, what did you want to talk about?",
   "line": 83,
-  "count": 6
+  "count": 6,
+  "speaker": "Fitt"
  },
  {
   "id": "PRIM_A-005",
   "jp": "[W7]マスター・・・[n][W6]ううん　フィ[W9]ット・・・[n][W6]私ね[W9]　　　[n]ずっとあなたの事[W4]見てたの・・・[n][W6]それこそ生まれる前からずーっとね・・・だから私フィットの事弟みたいな感じに思ってた・・・[n]私が守ってやらなくちゃ・・・[n]ってね・・・けど[n]フィットが他の精霊と契約して色々な敵と戦ってくうちに　フィットはどんどん強くなっていって[n]いつのまにか　私の方がフィットに守られてた・・・[n]他の精霊と同じようにね・・・[WK]",
-  "en": "",
+  "en": "Master... No... Fitt... You know, I've been watching you all this time... Ever since before you were born... So you always felt like a little brother to me... I have to protect him, I'd tell myself... But while you made pacts with the other spirits and fought all those enemies, you grew stronger and stronger, Fitt... And before I knew it, you were the one protecting me... just like you protected the other spirits...",
   "line": 94,
-  "count": 10
+  "count": 10,
+  "speaker": "Prim"
  },
  {
   "id": "PRIM_A-006",
   "jp": "[W3]プリム・・・[WK]",
-  "en": "",
+  "en": "Prim...",
   "line": 110,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "PRIM_A-007",
   "jp": "[W9]私・・・[W4]長い間フィットの事[n]見てたから[W9]・・・[W4]他の精霊よりもずっと特別なんだって[n]思ってたの[W9]・・・　　[cls][n][W5]単なる精霊とマスターの[n]関係じゃなく[n][W3]血はつながって無いけど[n]『姉弟みたいなものなんだ[W9]』[n]ってね・・・　[cls][n]でも　[W5]レナ王女と出会って[n]分かったの[W8]・・・[n][W6]自分の本当の気持ち[W9]・・・[WK]",
-  "en": "",
+  "en": "I'd been watching you... for such a long time, Fitt... So I thought I was much more special than the other spirits...[cls]Not just a spirit and her Master. We aren't related by blood, but \"I'm like his big sister,\" I told myself...[cls]But when we met Princess Rena, I realized... how I really feel...",
   "line": 116,
-  "count": 11
+  "count": 11,
+  "speaker": "Prim"
  },
  {
   "id": "PRIM_A-008",
   "jp": "・・・・・[WK]",
-  "en": "",
+  "en": "...",
   "line": 132,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "PRIM_A-009",
   "jp": "[W9]私ね・・・[n][W4]フィットの事が好きだったの[W9]・・[n][W6]私　他の精霊より　特別な存在に[W3]なりたかったの[W6]・・・[cls][n][W6]レナ王女より　兄妹より[n][W4]他の誰よりも特別な存在になりたかったの・・・[n][W7]あなたにとって[W8]　[W5]かけがえの無い本当の意味での[n]特別な存在[W9]に・・・　　[n][W3]フィットが好きなの！[W7]　[n][W3]大好きなの！！[W7]　[n][W5]どうしようも[W3]ないのよ[W9]・・・[n][W6]押さえられないんだもの[n][W9]・・・ううん・・・[n][W3]押さえちゃいけなかったのよ[W9]！[n][W6]だって・・・[n]だって[W7]・・・[n][W6]好きなんだもん・・・[WK]",
-  "en": "",
+  "en": "You see... I've been in love with you, Fitt... I wanted to be someone more special than the other spirits...[cls]I wanted to mean more to you than Princess Rena, more than a sister, more than anyone else... Someone you could never replace, someone special in the truest sense... I love you, Fitt! I love you so much!! I can't help it... I can't hold it back... No... I should never have held it back! Because... because... I love you...",
   "line": 138,
-  "count": 16
+  "count": 16,
+  "speaker": "Prim"
  },
  {
   "id": "PRIM_A-010",
   "jp": "[W3]プリム・・・[WK]",
-  "en": "",
+  "en": "Prim...",
   "line": 160,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "PRIM_A-011",
   "jp": "[W5]好きなの　好き[W4]だったの[W5]・・・[n][W6]ずっと・・・[n][W6]ずっと[W3]好きだったのよ[W9]・・・[WK]",
-  "en": "",
+  "en": "I love you... I've loved you all along... All this time... I've loved you all this time...",
   "line": 166,
-  "count": 3
+  "count": 3,
+  "speaker": "Prim"
  },
  {
   "id": "PRIM_A-012",
   "jp": "[W9]・・・ち[W6]ぇっ[W9]　[n][W5]本当はオレが[n][W3]先に言いたかったのにな[W9]・・・[cls][n][W3]これじゃあ[n]サマになんないよ[W9]・・・[WK]",
-  "en": "",
+  "en": "...Aw, man. And I wanted to be the one to say it first...[cls]Now I just look uncool...",
   "line": 174,
-  "count": 5
+  "count": 5,
+  "speaker": "Fitt"
  },
  {
   "id": "PRIM_A-013",
   "jp": "[W3]え・・・？！[WK]",
-  "en": "",
+  "en": "Huh...?!",
   "line": 185,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "PRIM_A-014",
   "jp": "[W9]でも　言うよ　　　[n][W4]言わなきゃもっとサマになんないから[W9]・・・[n][W4]きみが好きだプリム[n][W4]大好きだ[W9]・・・[n][W4]誰よりも[W9]・・・[n][W4]誰よりもずっと[W9]・・・[n][W4]プリ[W9]ム・・・[n][W4]君が好きだ[W9]・・・[WK]",
-  "en": "",
+  "en": "But I'll say it. If I don't, I'll look even more uncool... I love you, Prim. I love you so much... More than anyone... So much more than anyone... Prim... I love you...",
   "line": 191,
-  "count": 8
+  "count": 8,
+  "speaker": "Fitt"
  },
  {
   "id": "PRIM_A-015",
   "jp": "[W9]フィット・・・　[n]大好き・・・[WK]",
-  "en": "",
+  "en": "Fitt... I love you so much...",
   "line": 204,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  }
 ]

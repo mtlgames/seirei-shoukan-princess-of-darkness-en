@@ -2,393 +2,449 @@
  {
   "id": "STAGE8A-001",
   "jp": "ミュー・・・[n]ミュー[WK]",
-  "en": "",
+  "en": "Meww... Meww!",
   "line": 171,
-  "count": 2
+  "count": 2,
+  "speaker": "Mew"
  },
  {
   "id": "STAGE8A-002",
   "jp": "ああ　今日もいい天気だな[WK]",
-  "en": "",
+  "en": "Ahh, another beautiful day.",
   "line": 179,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8A-003",
   "jp": "この空を見ている限り・・・[WK]",
-  "en": "",
+  "en": "When you look at this sky...",
   "line": 181,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8A-004",
   "jp": "本当にこの世界が魔王に[n]支配されているなんて[n]思えないな・・・[WK]",
-  "en": "",
+  "en": "...it's hard to believe the world is really ruled by the Demon King...",
   "line": 183,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8A-005",
   "jp": "ええ・・・[n]でも地上はひどいありさまです[WK]",
-  "en": "",
+  "en": "Yes... But on the ground, things are in a terrible state.",
   "line": 193,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE8A-006",
   "jp": "早く魔王からこの世界を[n]取り戻さなければ[WK]",
-  "en": "",
+  "en": "We must take this world back from him soon.",
   "line": 196,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE8A-007",
   "jp": "そうだな[WK]",
-  "en": "",
+  "en": "Yeah.",
   "line": 205,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8A-008",
   "jp": "レナのことも心配だ[WK]",
-  "en": "",
+  "en": "I'm worried about Rena, too.",
   "line": 207,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8A-009",
   "jp": "この世でたった一人の[n]オレの肉親・・・・[WK]",
-  "en": "",
+  "en": "The only family I have in this whole world...",
   "line": 209,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8A-010",
   "jp": "マスター　聞いてもいいですか？[WK]",
-  "en": "",
+  "en": "Master, can I ask you something?",
   "line": 218,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE8A-011",
   "jp": "ああ　　[n]シルク　なんだい？[WK]",
-  "en": "",
+  "en": "Sure. What is it, Silk?",
   "line": 226,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8A-012",
   "jp": "マスターはレナ王女の事[n]どう思っているんですか？[WK]",
-  "en": "",
+  "en": "What do you think of Princess Rena, Master?",
   "line": 235,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE8A-013",
   "jp": "どうって・・・・・[n]まだ一度も会った事ないし[WK]",
-  "en": "",
+  "en": "What do I think...? I've never even met her...",
   "line": 244,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8A-014",
   "jp": "よくわからないけど[WK]",
-  "en": "",
+  "en": "So I don't really know, but...",
   "line": 247,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8A-015",
   "jp": "よく夢に見るんだ[WK]",
-  "en": "",
+  "en": "I see her in my dreams a lot.",
   "line": 249,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8A-016",
   "jp": "オレと同じ瞳で『助けてー』って叫んでる女の子・・・・・・[WK]",
-  "en": "",
+  "en": "A girl with the same eyes as me, crying, \"Help me!\"...",
   "line": 251,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8A-017",
   "jp": "・・・何とかしてあげたいって　[n]そう思ってる[WK]",
-  "en": "",
+  "en": "...I want to do something for her. That's how I feel.",
   "line": 253,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8A-018",
   "jp": "そうなんですか・・・・[WK]",
-  "en": "",
+  "en": "Oh... I see...",
   "line": 262,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE8A-019",
   "jp": "わかりましたっ！[WK]",
-  "en": "",
+  "en": "Okay, I get it!",
   "line": 264,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE8A-020",
   "jp": "マスターは妹思いなんですね[WK]",
-  "en": "",
+  "en": "You're a really caring brother, Master!",
   "line": 272,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE8A-021",
   "jp": "マスターの妹って事は[n]やはり王家の血を継ぐ・・・[WK]",
-  "en": "",
+  "en": "She's our Master's sister, so she must be of royal blood as well...",
   "line": 274,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE8A-022",
   "jp": "私達精霊にも大きく関係が[n]あるかもしれません[WK]",
-  "en": "",
+  "en": "She may have a lot to do with us spirits, too.",
   "line": 277,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE8A-023",
   "jp": "早く助け出してあげたいです[WK]",
-  "en": "",
+  "en": "I want to rescue her soon.",
   "line": 280,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE8A-024",
   "jp": "あぁあ　妹とはいえ[n]マスターがひかれる女性か・・・[WK]",
-  "en": "",
+  "en": "Ahh... So Master's drawn to her, even if she is his sister...",
   "line": 288,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE8A-025",
   "jp": "うらやましいなぁ[WK]",
-  "en": "",
+  "en": "I'm jealous...",
   "line": 291,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE8A-026",
   "jp": "私も頑張らなくっちゃ[WK]",
-  "en": "",
+  "en": "I'll have to try harder!",
   "line": 293,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE8A-027",
   "jp": "私は　レナ王女とシルクが[n]出会ったときの事が心配ですわ[WK]",
-  "en": "",
+  "en": "I dread to think what will happen when Princess Rena and Silk meet.",
   "line": 301,
-  "count": 2
+  "count": 2,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE8A-028",
   "jp": "シルクって思い込みの[n]激しい方だから・・・[WK]",
-  "en": "",
+  "en": "Once Silk gets an idea into her head, you know...",
   "line": 304,
-  "count": 2
+  "count": 2,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE8A-029",
   "jp": "そうだなー[WK]",
-  "en": "",
+  "en": "Yeah, true...",
   "line": 313,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE8A-030",
   "jp": "ガイア　それとなくシルクに[n]言ってやってくれよ[WK]",
-  "en": "",
+  "en": "Gaia, drop Silk a hint or somethin', will ya?",
   "line": 315,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE8A-031",
   "jp": "わ　私が？[WK]",
-  "en": "",
+  "en": "M-Me?",
   "line": 325,
-  "count": 1
+  "count": 1,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE8A-032",
   "jp": "私はあまり口がうまくないので[n]そういう事は[WK]",
-  "en": "",
+  "en": "I am not very good with words. That sort of thing is...",
   "line": 327,
-  "count": 2
+  "count": 2,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE8A-033",
   "jp": "シルクを[n]傷つけてしまう恐れが・・・[WK]",
-  "en": "",
+  "en": "I am afraid I would end up hurting Silk...",
   "line": 330,
-  "count": 2
+  "count": 2,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE8A-034",
   "jp": "プリムの方が適任なのでは？[WK]",
-  "en": "",
+  "en": "Would Prim not be better suited to it?",
   "line": 333,
-  "count": 1
+  "count": 1,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE8A-035",
   "jp": "うーん・・・[WK]",
-  "en": "",
+  "en": "Hmmm...",
   "line": 342,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE8A-036",
   "jp": "そーですわねー・・・[WK]",
-  "en": "",
+  "en": "Well... I suppose you are right...",
   "line": 350,
-  "count": 1
+  "count": 1,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE8A-037",
   "jp": "・・・・[WK]",
-  "en": "",
+  "en": "...",
   "line": 357,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE8A-038",
   "jp": "ミューーーッ[WK]",
-  "en": "",
+  "en": "Mewwww!",
   "line": 365,
-  "count": 1
+  "count": 1,
+  "speaker": "Mew"
  },
  {
   "id": "STAGE8A-039",
   "jp": "マスターあそこ！　魔族です[WK]",
-  "en": "",
+  "en": "Master, over there! It's a demon!",
   "line": 375,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE8A-040",
   "jp": "なに！[WK]",
-  "en": "",
+  "en": "What!",
   "line": 383,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8A-041",
   "jp": "マスターあそこにも[n]魔族がいます[WK]",
-  "en": "",
+  "en": "Master, there is a demon over there as well.",
   "line": 391,
-  "count": 2
+  "count": 2,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE8A-042",
   "jp": "魔族が二体・・・か・・・[WK]",
-  "en": "",
+  "en": "Two demons... huh...",
   "line": 536,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8A-043",
   "jp": "うーん[WK]",
-  "en": "",
+  "en": "Hmm...",
   "line": 538,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8A-044",
   "jp": "悩んでいる暇はなさそうだな[WK]",
-  "en": "",
+  "en": "Looks like there's no time to worry about it.",
   "line": 540,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8A-045",
   "jp": "来るぞ！[WK]",
-  "en": "",
+  "en": "Here they come!",
   "line": 542,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8A-046",
   "jp": "ん　人間か？[n]精霊もいるようだな[WK]",
-  "en": "",
+  "en": "Hm? A human? And spirits, too, it seems.",
   "line": 550,
-  "count": 2
+  "count": 2,
+  "speaker": "Saou"
  },
  {
   "id": "STAGE8A-047",
   "jp": "どうする　ウオウ？[WK]",
-  "en": "",
+  "en": "What'll we do, Uou?",
   "line": 553,
-  "count": 1
+  "count": 1,
+  "speaker": "Saou"
  },
  {
   "id": "STAGE8A-048",
   "jp": "なんだと　サオウ[WK]",
-  "en": "",
+  "en": "What's that, Saou?",
   "line": 561,
-  "count": 1
+  "count": 1,
+  "speaker": "Uou"
  },
  {
   "id": "STAGE8A-049",
   "jp": "精霊を連れた人間だと[WK]",
-  "en": "",
+  "en": "A human with spirits, you say?",
   "line": 563,
-  "count": 1
+  "count": 1,
+  "speaker": "Uou"
  },
  {
   "id": "STAGE8A-050",
   "jp": "ああそうだ　どうする[WK]",
-  "en": "",
+  "en": "Yeah, that's right. What'll we do?",
   "line": 571,
-  "count": 1
+  "count": 1,
+  "speaker": "Saou"
  },
  {
   "id": "STAGE8A-051",
   "jp": "俺に聞くまでもない[WK]",
-  "en": "",
+  "en": "You don't even need to ask me.",
   "line": 579,
-  "count": 1
+  "count": 1,
+  "speaker": "Uou"
  },
  {
   "id": "STAGE8A-052",
   "jp": "人間は身体をのっとり魔獣に変え[WK]",
-  "en": "",
+  "en": "Take over the human's body and turn it into a demon beast.",
   "line": 581,
-  "count": 1
+  "count": 1,
+  "speaker": "Uou"
  },
  {
   "id": "STAGE8A-053",
   "jp": "精霊は殺して魔王様の元へ・・・[WK]",
-  "en": "",
+  "en": "Kill the spirits and take them to the Demon King...",
   "line": 583,
-  "count": 1
+  "count": 1,
+  "speaker": "Uou"
  },
  {
   "id": "STAGE8A-054",
   "jp": "そうだな[WK]",
-  "en": "",
+  "en": "Right.",
   "line": 592,
-  "count": 1
+  "count": 1,
+  "speaker": "Saou"
  },
  {
   "id": "STAGE8A-055",
   "jp": "そうするか・・・行くぞ　ウオウ[WK]",
-  "en": "",
+  "en": "That's what we'll do... Let's go, Uou!",
   "line": 594,
-  "count": 1
+  "count": 1,
+  "speaker": "Saou"
  },
  {
   "id": "STAGE8A-056",
   "jp": "よし　サオウ[WK]",
-  "en": "",
+  "en": "Right, Saou!",
   "line": 602,
-  "count": 1
+  "count": 1,
+  "speaker": "Uou"
  }
 ]

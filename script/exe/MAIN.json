@@ -2,7 +2,7 @@
  {
   "id": "MAIN-00ebc",
   "jp": "アイテム",
-  "en": "",
+  "en": "Items",
   "off": 3772,
   "room": 12,
   "dup": "MAIN-00ebc"
@@ -10,7 +10,7 @@
  {
   "id": "MAIN-00f6c",
   "jp": "消費ＭＰ　%d[n]",
-  "en": "",
+  "en": "MP Cost: %d[n]",
   "off": 3948,
   "room": 16,
   "dup": "MAIN-00f6c"
@@ -18,7 +18,7 @@
  {
   "id": "MAIN-00fc8",
   "jp": "消費ＭＰ　%d[n]",
-  "en": "",
+  "en": "MP Cost: %d[n]",
   "off": 4040,
   "room": 16,
   "dup": "MAIN-00f6c"
@@ -26,7 +26,7 @@
  {
   "id": "MAIN-01000",
   "jp": "パープルプルーン[n]ＭＰ　ＭＡＸ＋３",
-  "en": "",
+  "en": "Purple Prune[n]Max MP +3",
   "off": 4096,
   "room": 36,
   "dup": "CAMP-00944"
@@ -34,7 +34,7 @@
  {
   "id": "MAIN-01024",
   "jp": "ブルーグレープ[n]ＨＰ　ＭＡＸ＋３",
-  "en": "",
+  "en": "Blue Grape[n]Max HP +3",
   "off": 4132,
   "room": 32,
   "dup": "CAMP-00968"
@@ -42,7 +42,7 @@
  {
   "id": "MAIN-01044",
   "jp": "イエローレモン[n]ＬＵＫ＋３",
-  "en": "",
+  "en": "Yellow Lemon[n]LUK +3",
   "off": 4164,
   "room": 28,
   "dup": "CAMP-00988"
@@ -50,7 +50,7 @@
  {
   "id": "MAIN-01060",
   "jp": "グリーンアップル[n]ＩＮＴ＋３",
-  "en": "",
+  "en": "Green Apple[n]INT +3",
   "off": 4192,
   "room": 28,
   "dup": "CAMP-009a4"
@@ -58,7 +58,7 @@
  {
   "id": "MAIN-0107c",
   "jp": "ホワイトピーチ[n]ＡＧＩ＋３",
-  "en": "",
+  "en": "White Peach[n]AGI +3",
   "off": 4220,
   "room": 28,
   "dup": "CAMP-009c0"
@@ -66,7 +66,7 @@
  {
   "id": "MAIN-01098",
   "jp": "ブラウンチェリー[n]ＤＥＦ＋３",
-  "en": "",
+  "en": "Brown Cherry[n]DEF +3",
   "off": 4248,
   "room": 28,
   "dup": "CAMP-009dc"
@@ -74,7 +74,7 @@
  {
   "id": "MAIN-010b4",
   "jp": "レッドベリー[n]ＳＴＲ＋３",
-  "en": "",
+  "en": "Red Berry[n]STR +3",
   "off": 4276,
   "room": 24,
   "dup": "CAMP-009f8"
@@ -82,7 +82,7 @@
  {
   "id": "MAIN-010cc",
   "jp": "聖なる水[n]ＭＰ全回復",
-  "en": "",
+  "en": "Holy Water[n]Restores all MP",
   "off": 4300,
   "room": 20,
   "dup": "CAMP-00a10"
@@ -90,7 +90,7 @@
  {
   "id": "MAIN-010e0",
   "jp": "魔法薬[n]ＭＰ２０回復",
-  "en": "",
+  "en": "Magic Potion[n]Restores 20 MP",
   "off": 4320,
   "room": 20,
   "dup": "CAMP-00a24"
@@ -98,7 +98,7 @@
  {
   "id": "MAIN-010f4",
   "jp": "いやしの水[n]ＨＰ全回復",
-  "en": "",
+  "en": "Healing Water[n]Restores all HP",
   "off": 4340,
   "room": 24,
   "dup": "CAMP-00a38"
@@ -106,7 +106,7 @@
  {
   "id": "MAIN-0110c",
   "jp": "回復薬[n]ＨＰ５０回復",
-  "en": "",
+  "en": "Healing Potion[n]Restores 50 HP",
   "off": 4364,
   "room": 20,
   "dup": "CAMP-00a50"
@@ -114,7 +114,7 @@
  {
   "id": "MAIN-01120",
   "jp": "薬草[n]ＨＰ１０回復",
-  "en": "",
+  "en": "Healing Herb[n]Restores 10 HP",
   "off": 4384,
   "room": 20,
   "dup": "CAMP-00a64"
@@ -122,7 +122,7 @@
  {
   "id": "MAIN-0118c",
   "jp": "竜燐のブローチ[n]ＤＥＦ＋５",
-  "en": "",
+  "en": "Dragon Brooch[n]DEF +5",
   "off": 4492,
   "room": 28,
   "dup": "CAMP-00ad0"
@@ -130,7 +130,7 @@
  {
   "id": "MAIN-011a8",
   "jp": "魔法のブローチ[n]ＩＮＴ＋５",
-  "en": "",
+  "en": "Magic Brooch[n]INT +5",
   "off": 4520,
   "room": 28,
   "dup": "CAMP-00aec"
@@ -138,7 +138,7 @@
  {
   "id": "MAIN-011c4",
   "jp": "幸運のブローチ[n]ＬＵＫ＋５",
-  "en": "",
+  "en": "Lucky Brooch[n]LUK +5",
   "off": 4548,
   "room": 28,
   "dup": "CAMP-00b08"
@@ -146,7 +146,7 @@
  {
   "id": "MAIN-011e0",
   "jp": "瞬速のブローチ[n]ＡＧＩ＋５",
-  "en": "",
+  "en": "Swift Brooch[n]AGI +5",
   "off": 4576,
   "room": 28,
   "dup": "CAMP-00b24"
@@ -154,7 +154,7 @@
  {
   "id": "MAIN-011fc",
   "jp": "力のブローチ[n]ＳＴＲ＋５",
-  "en": "",
+  "en": "Power Brooch[n]STR +5",
   "off": 4604,
   "room": 24,
   "dup": "CAMP-00b40"
@@ -162,7 +162,7 @@
  {
   "id": "MAIN-01214",
   "jp": "ダイヤの指輪[n]ＳＴＲ＋１０",
-  "en": "",
+  "en": "Diamond Ring[n]STR +10",
   "off": 4628,
   "room": 28,
   "dup": "CAMP-00b58"
@@ -170,7 +170,7 @@
  {
   "id": "MAIN-01230",
   "jp": "ルビーの指輪[n]ＳＴＲ＋８",
-  "en": "",
+  "en": "Ruby Ring[n]STR +8",
   "off": 4656,
   "room": 24,
   "dup": "CAMP-00b74"
@@ -178,7 +178,7 @@
  {
   "id": "MAIN-01248",
   "jp": "金の指輪[n]ＳＴＲ＋６",
-  "en": "",
+  "en": "Gold Ring[n]STR +6",
   "off": 4680,
   "room": 20,
   "dup": "CAMP-00b8c"
@@ -186,7 +186,7 @@
  {
   "id": "MAIN-0125c",
   "jp": "銀の指輪[n]ＳＴＲ＋４",
-  "en": "",
+  "en": "Silver Ring[n]STR +4",
   "off": 4700,
   "room": 20,
   "dup": "CAMP-00ba0"
@@ -194,7 +194,7 @@
  {
   "id": "MAIN-01270",
   "jp": "真珠の指輪[n]ＳＴＲ＋２",
-  "en": "",
+  "en": "Pearl Ring[n]STR +2",
   "off": 4720,
   "room": 24,
   "dup": "CAMP-00bb4"
@@ -202,7 +202,7 @@
  {
   "id": "MAIN-012f0",
   "jp": "もう指定済みです。[n]",
-  "en": "",
+  "en": "Already selected.[n]",
   "off": 4848,
   "room": 20,
   "dup": "MAIN-012f0"
@@ -210,7 +210,7 @@
  {
   "id": "MAIN-01338",
   "jp": "ＡＣＴＩＶＥ！",
-  "en": "",
+  "en": "ACTIVE!",
   "off": 4920,
   "room": 16,
   "dup": "MAIN-01338"
@@ -218,7 +218,7 @@
  {
   "id": "MAIN-01348",
   "jp": "パープルプルーン",
-  "en": "",
+  "en": "Purple Prune",
   "off": 4936,
   "room": 20,
   "dup": "MAIN-01348"
@@ -226,7 +226,7 @@
  {
   "id": "MAIN-0135c",
   "jp": "ブルーグレープ",
-  "en": "",
+  "en": "Blue Grape",
   "off": 4956,
   "room": 16,
   "dup": "MAIN-0135c"
@@ -234,7 +234,7 @@
  {
   "id": "MAIN-0136c",
   "jp": "イエローレモン",
-  "en": "",
+  "en": "Yellow Lemon",
   "off": 4972,
   "room": 16,
   "dup": "MAIN-0136c"
@@ -242,7 +242,7 @@
  {
   "id": "MAIN-0137c",
   "jp": "グリーンアップル",
-  "en": "",
+  "en": "Green Apple",
   "off": 4988,
   "room": 20,
   "dup": "MAIN-0137c"
@@ -250,7 +250,7 @@
  {
   "id": "MAIN-01390",
   "jp": "ホワイトピーチ",
-  "en": "",
+  "en": "White Peach",
   "off": 5008,
   "room": 16,
   "dup": "MAIN-01390"
@@ -258,7 +258,7 @@
  {
   "id": "MAIN-013a0",
   "jp": "ブラウンチェリー",
-  "en": "",
+  "en": "Brown Cherry",
   "off": 5024,
   "room": 20,
   "dup": "MAIN-013a0"
@@ -266,7 +266,7 @@
  {
   "id": "MAIN-013b4",
   "jp": "レッドベリー",
-  "en": "",
+  "en": "Red Berry",
   "off": 5044,
   "room": 16,
   "dup": "MAIN-013b4"
@@ -274,7 +274,7 @@
  {
   "id": "MAIN-013c4",
   "jp": "聖なる水",
-  "en": "",
+  "en": "Holy Water",
   "off": 5060,
   "room": 12,
   "dup": "MAIN-013c4"
@@ -282,7 +282,7 @@
  {
   "id": "MAIN-013d0",
   "jp": "いやしの水",
-  "en": "",
+  "en": "Healing Water",
   "off": 5072,
   "room": 12,
   "dup": "MAIN-013d0"
@@ -290,7 +290,7 @@
  {
   "id": "MAIN-013dc",
   "jp": "竜燐のブローチ",
-  "en": "",
+  "en": "Dragon Brooch",
   "off": 5084,
   "room": 16,
   "dup": "MAIN-013dc"
@@ -298,7 +298,7 @@
  {
   "id": "MAIN-013ec",
   "jp": "魔法のブローチ",
-  "en": "",
+  "en": "Magic Brooch",
   "off": 5100,
   "room": 16,
   "dup": "MAIN-013ec"
@@ -306,7 +306,7 @@
  {
   "id": "MAIN-013fc",
   "jp": "幸運のブローチ",
-  "en": "",
+  "en": "Lucky Brooch",
   "off": 5116,
   "room": 16,
   "dup": "MAIN-013fc"
@@ -314,7 +314,7 @@
  {
   "id": "MAIN-0140c",
   "jp": "瞬速のブローチ",
-  "en": "",
+  "en": "Swift Brooch",
   "off": 5132,
   "room": 16,
   "dup": "MAIN-0140c"
@@ -322,7 +322,7 @@
  {
   "id": "MAIN-0141c",
   "jp": "力のブローチ",
-  "en": "",
+  "en": "Power Brooch",
   "off": 5148,
   "room": 16,
   "dup": "MAIN-0141c"
@@ -330,7 +330,7 @@
  {
   "id": "MAIN-0142c",
   "jp": "ダイヤの指輪",
-  "en": "",
+  "en": "Diamond Ring",
   "off": 5164,
   "room": 16,
   "dup": "MAIN-0142c"
@@ -338,7 +338,7 @@
  {
   "id": "MAIN-0143c",
   "jp": "ルビーの指輪",
-  "en": "",
+  "en": "Ruby Ring",
   "off": 5180,
   "room": 16,
   "dup": "MAIN-0143c"
@@ -346,7 +346,7 @@
  {
   "id": "MAIN-0144c",
   "jp": "金の指輪",
-  "en": "",
+  "en": "Gold Ring",
   "off": 5196,
   "room": 12,
   "dup": "MAIN-0144c"
@@ -354,7 +354,7 @@
  {
   "id": "MAIN-01458",
   "jp": "銀の指輪",
-  "en": "",
+  "en": "Silver Ring",
   "off": 5208,
   "room": 12,
   "dup": "MAIN-01458"
@@ -362,7 +362,7 @@
  {
   "id": "MAIN-01464",
   "jp": "真珠の指輪",
-  "en": "",
+  "en": "Pearl Ring",
   "off": 5220,
   "room": 12,
   "dup": "MAIN-01464"
@@ -370,7 +370,7 @@
  {
   "id": "MAIN-01470",
   "jp": "経験値%dポイント獲得[n]",
-  "en": "",
+  "en": "Gained %d EXP![n]",
   "off": 5232,
   "room": 24,
   "dup": "MAIN-01470"
@@ -378,7 +378,7 @@
  {
   "id": "MAIN-01488",
   "jp": "%sを獲得[n]",
-  "en": "",
+  "en": "Got %s![n]",
   "off": 5256,
   "room": 12,
   "dup": "MAIN-01488"
@@ -386,7 +386,7 @@
  {
   "id": "MAIN-01494",
   "jp": "パープルプルーン",
-  "en": "",
+  "en": "Purple Prune",
   "off": 5268,
   "room": 20,
   "dup": "MAIN-01348"
@@ -394,7 +394,7 @@
  {
   "id": "MAIN-014a8",
   "jp": "ブルーグレープ",
-  "en": "",
+  "en": "Blue Grape",
   "off": 5288,
   "room": 16,
   "dup": "MAIN-0135c"
@@ -402,7 +402,7 @@
  {
   "id": "MAIN-014b8",
   "jp": "イエローレモン",
-  "en": "",
+  "en": "Yellow Lemon",
   "off": 5304,
   "room": 16,
   "dup": "MAIN-0136c"
@@ -410,7 +410,7 @@
  {
   "id": "MAIN-014c8",
   "jp": "グリーンアップル",
-  "en": "",
+  "en": "Green Apple",
   "off": 5320,
   "room": 20,
   "dup": "MAIN-0137c"
@@ -418,7 +418,7 @@
  {
   "id": "MAIN-014dc",
   "jp": "ホワイトピーチ",
-  "en": "",
+  "en": "White Peach",
   "off": 5340,
   "room": 16,
   "dup": "MAIN-01390"
@@ -426,7 +426,7 @@
  {
   "id": "MAIN-014ec",
   "jp": "ブラウンチェリー",
-  "en": "",
+  "en": "Brown Cherry",
   "off": 5356,
   "room": 20,
   "dup": "MAIN-013a0"
@@ -434,7 +434,7 @@
  {
   "id": "MAIN-01500",
   "jp": "レッドベリー",
-  "en": "",
+  "en": "Red Berry",
   "off": 5376,
   "room": 16,
   "dup": "MAIN-013b4"
@@ -442,7 +442,7 @@
  {
   "id": "MAIN-01510",
   "jp": "聖なる水",
-  "en": "",
+  "en": "Holy Water",
   "off": 5392,
   "room": 12,
   "dup": "MAIN-013c4"
@@ -450,7 +450,7 @@
  {
   "id": "MAIN-0151c",
   "jp": "いやしの水",
-  "en": "",
+  "en": "Healing Water",
   "off": 5404,
   "room": 12,
   "dup": "MAIN-013d0"
@@ -458,7 +458,7 @@
  {
   "id": "MAIN-01528",
   "jp": "竜燐のブローチ",
-  "en": "",
+  "en": "Dragon Brooch",
   "off": 5416,
   "room": 16,
   "dup": "MAIN-013dc"
@@ -466,7 +466,7 @@
  {
   "id": "MAIN-01538",
   "jp": "魔法のブローチ",
-  "en": "",
+  "en": "Magic Brooch",
   "off": 5432,
   "room": 16,
   "dup": "MAIN-013ec"
@@ -474,7 +474,7 @@
  {
   "id": "MAIN-01548",
   "jp": "幸運のブローチ",
-  "en": "",
+  "en": "Lucky Brooch",
   "off": 5448,
   "room": 16,
   "dup": "MAIN-013fc"
@@ -482,7 +482,7 @@
  {
   "id": "MAIN-01558",
   "jp": "瞬速のブローチ",
-  "en": "",
+  "en": "Swift Brooch",
   "off": 5464,
   "room": 16,
   "dup": "MAIN-0140c"
@@ -490,7 +490,7 @@
  {
   "id": "MAIN-01568",
   "jp": "力のブローチ",
-  "en": "",
+  "en": "Power Brooch",
   "off": 5480,
   "room": 16,
   "dup": "MAIN-0141c"
@@ -498,7 +498,7 @@
  {
   "id": "MAIN-01578",
   "jp": "ダイヤの指輪",
-  "en": "",
+  "en": "Diamond Ring",
   "off": 5496,
   "room": 16,
   "dup": "MAIN-0142c"
@@ -506,7 +506,7 @@
  {
   "id": "MAIN-01588",
   "jp": "ルビーの指輪",
-  "en": "",
+  "en": "Ruby Ring",
   "off": 5512,
   "room": 16,
   "dup": "MAIN-0143c"
@@ -514,7 +514,7 @@
  {
   "id": "MAIN-01598",
   "jp": "金の指輪",
-  "en": "",
+  "en": "Gold Ring",
   "off": 5528,
   "room": 12,
   "dup": "MAIN-0144c"
@@ -522,7 +522,7 @@
  {
   "id": "MAIN-015a4",
   "jp": "銀の指輪",
-  "en": "",
+  "en": "Silver Ring",
   "off": 5540,
   "room": 12,
   "dup": "MAIN-01458"
@@ -530,7 +530,7 @@
  {
   "id": "MAIN-015b0",
   "jp": "真珠の指輪",
-  "en": "",
+  "en": "Pearl Ring",
   "off": 5552,
   "room": 16,
   "dup": "MAIN-01464"
@@ -538,7 +538,7 @@
  {
   "id": "MAIN-015fc",
   "jp": "[n][n]ボーナスＥｘｐ　%dポイント[n][n]戦利品　%s[n]",
-  "en": "",
+  "en": "[n][n]Bonus EXP: %d[n][n]Spoils: %s[n]",
   "off": 5628,
   "room": 44,
   "dup": "MAIN-015fc"
@@ -546,7 +546,7 @@
  {
   "id": "MAIN-01628",
   "jp": "[n][n]作戦失敗！[n]",
-  "en": "",
+  "en": "[n][n]Battle Lost![n]",
   "off": 5672,
   "room": 16,
   "dup": "MAIN-01628"
@@ -554,7 +554,7 @@
  {
   "id": "MAIN-01638",
   "jp": "　　　レベルアップ！　　[n]ＨＰ　＋%-2d　ＭＰ　＋%d[n]ＳＴＲ＋%-2d　ＤＥＦ＋%d[n]ＡＧＩ＋%-2d　ＩＮＴ＋%d[n]ＬＵＫ＋%-2d[n]",
-  "en": "",
+  "en": "           Level Up![n]HP +%-2d   MP +%d[n]STR +%-2d   DEF +%d[n]AGI +%-2d   INT +%d[n]LUK +%-2d[n]",
   "off": 5688,
   "room": 116,
   "dup": "MAIN-01638"
@@ -562,7 +562,7 @@
  {
   "id": "MAIN-0170c",
   "jp": "ターンを終了しますか？[n]はい…[~c832]○[~c888]　　いいえ…[~c558]×[~c888]",
-  "en": "",
+  "en": "End your turn?[n]Yes: [~c832]O[~c888]    No: [~c558]X[~c888]",
   "off": 5900,
   "room": 68,
   "dup": "MAIN-0170c"
@@ -570,7 +570,7 @@
  {
   "id": "MAIN-01750",
   "jp": "　　撤退しますか？[n]はい…[~c832]○[~c888]　　いいえ…[~c558]×[~c888]",
-  "en": "",
+  "en": "    Retreat?[n]Yes: [~c832]O[~c888]    No: [~c558]X[~c888]",
   "off": 5968,
   "room": 64,
   "dup": "MAIN-01750"
@@ -578,7 +578,7 @@
  {
   "id": "MAIN-56b48",
   "jp": "撤退",
-  "en": "",
+  "en": "Retreat",
   "off": 355144,
   "room": 8,
   "dup": "MAIN-56b48"
@@ -586,7 +586,7 @@
  {
   "id": "MAIN-56b50",
   "jp": "かばう",
-  "en": "",
+  "en": "Protect",
   "off": 355152,
   "room": 8,
   "dup": "MAIN-56b50"
@@ -594,7 +594,7 @@
  {
   "id": "MAIN-56b58",
   "jp": "装備",
-  "en": "",
+  "en": "Equip",
   "off": 355160,
   "room": 8,
   "dup": "MAIN-56b58"
@@ -602,7 +602,7 @@
  {
   "id": "MAIN-56b60",
   "jp": "使う",
-  "en": "",
+  "en": "Use",
   "off": 355168,
   "room": 12,
   "dup": "MAIN-56b60"
@@ -610,7 +610,7 @@
  {
   "id": "MAIN-56b6c",
   "jp": "レベル3",
-  "en": "",
+  "en": "Level 3",
   "off": 355180,
   "room": 8,
   "dup": "MAIN-56b6c"
@@ -618,7 +618,7 @@
  {
   "id": "MAIN-56b74",
   "jp": "レベル2",
-  "en": "",
+  "en": "Level 2",
   "off": 355188,
   "room": 8,
   "dup": "MAIN-56b74"
@@ -626,7 +626,7 @@
  {
   "id": "MAIN-56b7c",
   "jp": "レベル1",
-  "en": "",
+  "en": "Level 1",
   "off": 355196,
   "room": 8,
   "dup": "MAIN-56b7c"
@@ -634,7 +634,7 @@
  {
   "id": "MAIN-56b84",
   "jp": "防御",
-  "en": "",
+  "en": "Defend",
   "off": 355204,
   "room": 8,
   "dup": "MAIN-56b84"
@@ -642,7 +642,7 @@
  {
   "id": "MAIN-56b8c",
   "jp": "特殊技",
-  "en": "",
+  "en": "Special Skill",
   "off": 355212,
   "room": 8,
   "dup": "MAIN-56b8c"
@@ -650,7 +650,7 @@
  {
   "id": "MAIN-56b94",
   "jp": "攻撃",
-  "en": "",
+  "en": "Attack",
   "off": 355220,
   "room": 8,
   "dup": "MAIN-56b94"
@@ -658,7 +658,7 @@
  {
   "id": "MAIN-56b9c",
   "jp": "移動",
-  "en": "",
+  "en": "Move",
   "off": 355228,
   "room": 8,
   "dup": "MAIN-56b9c"
@@ -666,7 +666,7 @@
  {
   "id": "MAIN-56bcc",
   "jp": "魔法薬",
-  "en": "",
+  "en": "Magic Potion",
   "off": 355276,
   "room": 8,
   "dup": "MAIN-56bcc"
@@ -674,7 +674,7 @@
  {
   "id": "MAIN-56bd4",
   "jp": "回復薬",
-  "en": "",
+  "en": "Healing Potion",
   "off": 355284,
   "room": 8,
   "dup": "MAIN-56bd4"
@@ -682,7 +682,7 @@
  {
   "id": "MAIN-56bdc",
   "jp": "薬草",
-  "en": "",
+  "en": "Healing Herb",
   "off": 355292,
   "room": 8,
   "dup": "MAIN-56bdc"
@@ -690,7 +690,7 @@
  {
   "id": "MAIN-56bec",
   "jp": "魔法薬",
-  "en": "",
+  "en": "Magic Potion",
   "off": 355308,
   "room": 8,
   "dup": "MAIN-56bcc"
@@ -698,7 +698,7 @@
  {
   "id": "MAIN-56bf4",
   "jp": "回復薬",
-  "en": "",
+  "en": "Healing Potion",
   "off": 355316,
   "room": 8,
   "dup": "MAIN-56bd4"
@@ -706,7 +706,7 @@
  {
   "id": "MAIN-56bfc",
   "jp": "薬草",
-  "en": "",
+  "en": "Healing Herb",
   "off": 355324,
   "room": 8,
   "dup": "MAIN-56bdc"
@@ -714,7 +714,7 @@
  {
   "id": "MAIN-56c04",
   "jp": "なし",
-  "en": "",
+  "en": "None",
   "off": 355332,
   "room": 8,
   "dup": "MAIN-56c04"
@@ -722,7 +722,7 @@
  {
   "id": "MAIN-56c18",
   "jp": "ｹﾞﾙ",
-  "en": "",
+  "en": "Gel",
   "off": 355352,
   "room": 4,
   "dup": "MAIN-56c18"
@@ -730,7 +730,7 @@
  {
   "id": "MAIN-56c1c",
   "jp": "ﾀﾞｯﾊﾟ",
-  "en": "",
+  "en": "Dappa",
   "off": 355356,
   "room": 8,
   "dup": "MAIN-56c1c"
@@ -738,7 +738,7 @@
  {
   "id": "MAIN-56c24",
   "jp": "ｴｲﾙ",
-  "en": "",
+  "en": "Eil",
   "off": 355364,
   "room": 4,
   "dup": "MAIN-56c24"
@@ -746,7 +746,7 @@
  {
   "id": "MAIN-56c28",
   "jp": "ﾀﾞﾎﾞｽ",
-  "en": "",
+  "en": "Dabos",
   "off": 355368,
   "room": 8,
   "dup": "MAIN-56c28"
@@ -754,7 +754,7 @@
  {
   "id": "MAIN-56c30",
   "jp": "ﾎﾟﾚｳﾞｨ",
-  "en": "",
+  "en": "Polevi",
   "off": 355376,
   "room": 8,
   "dup": "MAIN-56c30"
@@ -762,7 +762,7 @@
  {
   "id": "MAIN-56c38",
   "jp": "ｺﾞｸﾞﾘ",
-  "en": "",
+  "en": "Goguri",
   "off": 355384,
   "room": 8,
   "dup": "MAIN-56c38"
@@ -770,7 +770,7 @@
  {
   "id": "MAIN-56c40",
   "jp": "ﾀﾞﾓｽ",
-  "en": "",
+  "en": "Damos",
   "off": 355392,
   "room": 8,
   "dup": "MAIN-56c40"
@@ -778,7 +778,7 @@
  {
   "id": "MAIN-56c48",
   "jp": "ｺﾞｰﾚﾑ",
-  "en": "",
+  "en": "Golem",
   "off": 355400,
   "room": 8,
   "dup": "MAIN-56c48"
@@ -786,7 +786,7 @@
  {
   "id": "MAIN-56c50",
   "jp": "ﾃﾞｽﾓ",
-  "en": "",
+  "en": "Desmo",
   "off": 355408,
   "room": 8,
   "dup": "MAIN-56c50"
@@ -794,7 +794,7 @@
  {
   "id": "MAIN-56c58",
   "jp": "ｿﾞﾝﾋﾞ",
-  "en": "",
+  "en": "Zombie",
   "off": 355416,
   "room": 8,
   "dup": "MAIN-56c58"
@@ -802,7 +802,7 @@
  {
   "id": "MAIN-56c60",
   "jp": "ｴﾋﾞﾙ",
-  "en": "",
+  "en": "Evil",
   "off": 355424,
   "room": 8,
   "dup": "MAIN-56c60"
@@ -810,7 +810,7 @@
  {
   "id": "MAIN-56c68",
   "jp": "ﾗﾌﾟｽ",
-  "en": "",
+  "en": "Raps",
   "off": 355432,
   "room": 8,
   "dup": "MAIN-56c68"
@@ -818,7 +818,7 @@
  {
   "id": "MAIN-56c70",
   "jp": "ﾊﾞｴﾊﾞ",
-  "en": "",
+  "en": "Baeba",
   "off": 355440,
   "room": 8,
   "dup": "MAIN-56c70"
@@ -826,7 +826,7 @@
  {
   "id": "MAIN-56c78",
   "jp": "ﾄﾞﾄﾞﾝ",
-  "en": "",
+  "en": "Dodon",
   "off": 355448,
   "room": 8,
   "dup": "MAIN-56c78"
@@ -834,7 +834,7 @@
  {
   "id": "MAIN-56c80",
   "jp": "ｻｵｳ",
-  "en": "",
+  "en": "Saou",
   "off": 355456,
   "room": 4,
   "dup": "MAIN-56c80"
@@ -842,7 +842,7 @@
  {
   "id": "MAIN-56c84",
   "jp": "ｳｵｳ",
-  "en": "",
+  "en": "Uou",
   "off": 355460,
   "room": 4,
   "dup": "MAIN-56c84"
@@ -850,7 +850,7 @@
  {
   "id": "MAIN-56c88",
   "jp": "ﾈﾌﾚｽ",
-  "en": "",
+  "en": "Nefres",
   "off": 355464,
   "room": 8,
   "dup": "MAIN-56c88"
@@ -858,7 +858,7 @@
  {
   "id": "MAIN-56c90",
   "jp": "ﾗｲｵｯﾄ",
-  "en": "",
+  "en": "Riot",
   "off": 355472,
   "room": 8,
   "dup": "MAIN-56c90"
@@ -866,7 +866,7 @@
  {
   "id": "MAIN-56c98",
   "jp": "ﾚﾅ",
-  "en": "",
+  "en": "Rena",
   "off": 355480,
   "room": 4,
   "dup": "CAMP-2266c"
@@ -874,7 +874,7 @@
  {
   "id": "MAIN-56c9c",
   "jp": "ﾊﾞﾗﾝ",
-  "en": "",
+  "en": "Baran",
   "off": 355484,
   "room": 8,
   "dup": "MAIN-56c9c"
@@ -882,7 +882,7 @@
  {
   "id": "MAIN-56ca4",
   "jp": "ｹﾞﾄﾞｽ",
-  "en": "",
+  "en": "Gedos",
   "off": 355492,
   "room": 8,
   "dup": "MAIN-56ca4"
@@ -890,7 +890,7 @@
  {
   "id": "MAIN-56cac",
   "jp": "ﾃﾞｭｱｸﾞ",
-  "en": "",
+  "en": "Duag",
   "off": 355500,
   "room": 8,
   "dup": "MAIN-56cac"
@@ -898,7 +898,7 @@
  {
   "id": "MAIN-56cb4",
   "jp": "ｹﾞﾙｸﾞ",
-  "en": "",
+  "en": "Gelg",
   "off": 355508,
   "room": 8,
   "dup": "MAIN-56cb4"
@@ -906,7 +906,7 @@
  {
   "id": "MAIN-56cbc",
   "jp": "ｻﾞｻﾞﾝ",
-  "en": "",
+  "en": "Zazan",
   "off": 355516,
   "room": 8,
   "dup": "MAIN-56cbc"
@@ -914,7 +914,7 @@
  {
   "id": "MAIN-56cc4",
   "jp": "ｶﾞｲｱ",
-  "en": "",
+  "en": "Gaia",
   "off": 355524,
   "room": 8,
   "dup": "CAMP-22670"
@@ -922,7 +922,7 @@
  {
   "id": "MAIN-56ccc",
   "jp": "ｼﾙｸ",
-  "en": "",
+  "en": "Silk",
   "off": 355532,
   "room": 4,
   "dup": "CAMP-22678"
@@ -930,7 +930,7 @@
  {
   "id": "MAIN-56cd0",
   "jp": "ﾏｰﾑ",
-  "en": "",
+  "en": "Marm",
   "off": 355536,
   "room": 4,
   "dup": "CAMP-2267c"
@@ -938,7 +938,7 @@
  {
   "id": "MAIN-56cd4",
   "jp": "ｼｭﾗ",
-  "en": "",
+  "en": "Shura",
   "off": 355540,
   "room": 4,
   "dup": "CAMP-22680"
@@ -946,7 +946,7 @@
  {
   "id": "MAIN-56cd8",
   "jp": "ﾌﾟﾘﾑ",
-  "en": "",
+  "en": "Prim",
   "off": 355544,
   "room": 8,
   "dup": "CAMP-22684"
@@ -954,7 +954,7 @@
  {
   "id": "MAIN-56ce0",
   "jp": "ﾌｨｯﾄ",
-  "en": "",
+  "en": "Fitt",
   "off": 355552,
   "room": 10,
   "dup": "CAMP-2268c"

@@ -2,386 +2,441 @@
  {
   "id": "STAGE2A-001",
   "jp": "やけに熱いな・・・[WK]",
-  "en": "",
+  "en": "It's awfully hot here...",
   "line": 96,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE2A-002",
   "jp": "プリム[n]ここはどんなところなんだい？[WK]",
-  "en": "",
+  "en": "Prim, what kind of place is this?",
   "line": 98,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE2A-003",
   "jp": "近くに火山があるようですね[n]火の気が活発です[WK]",
-  "en": "",
+  "en": "There seems to be a volcano nearby. I can feel strong fire energy here.",
   "line": 105,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE2A-004",
   "jp": "ん？　誰かきます[WK]",
-  "en": "",
+  "en": "Hm? Someone's coming.",
   "line": 108,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE2A-005",
   "jp": "誰だ？[WK]",
-  "en": "",
+  "en": "Who's there?",
   "line": 160,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE2A-006",
   "jp": "何度きたって無駄だよ[n]この地は絶対に渡さない[WK]",
-  "en": "",
+  "en": "Come as many times as ya like, it won't do you any good! I'm never givin' up this land!",
   "line": 162,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2A-007",
   "jp": "さっさと帰りな[n]消し炭になりたいのか？[WK]",
-  "en": "",
+  "en": "Now beat it! Or d'ya wanna get burned to a cinder?",
   "line": 167,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2A-008",
   "jp": "な　なんだ？[WK]",
-  "en": "",
+  "en": "Wh-What's going on?",
   "line": 174,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE2A-009",
   "jp": "シュラ・・・？[n]シュラじゃない！[WK]",
-  "en": "",
+  "en": "Shura...? It's you, Shura!",
   "line": 180,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE2A-010",
   "jp": "プ　プリムか？[WK]",
-  "en": "",
+  "en": "P-Prim? Is that you?",
   "line": 187,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2A-011",
   "jp": "久しぶりだな[n]何の用だこんなところまで[WK]",
-  "en": "",
+  "en": "Long time no see. What brings ya all the way out here?",
   "line": 189,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2A-012",
   "jp": "それはこっちのいう台詞よ[WK]",
-  "en": "",
+  "en": "That's my line.",
   "line": 196,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE2A-013",
   "jp": "こんな所で何やってるの？[WK]",
-  "en": "",
+  "en": "What are you doing in a place like this?",
   "line": 198,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE2A-014",
   "jp": "プリム　知り合いか？[WK]",
-  "en": "",
+  "en": "Prim, do you know her?",
   "line": 204,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE2A-015",
   "jp": "ええ　彼女は『火の精霊』シュラ[WK]",
-  "en": "",
+  "en": "Yes. She's Shura, the Spirit of Fire.",
   "line": 210,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE2A-016",
   "jp": "全ての火をつかさどる者・・・[WK]",
-  "en": "",
+  "en": "The one who governs all fire...",
   "line": 212,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE2A-017",
   "jp": "ん　何だお前は？[n]人間か・・・[WK]",
-  "en": "",
+  "en": "Hm? And who're you? A human...?",
   "line": 249,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2A-018",
   "jp": "プリム　何で人間なんかと[n]一緒にいるんだ？[WK]",
-  "en": "",
+  "en": "Prim, what are ya doing with a human, of all things?",
   "line": 252,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2A-019",
   "jp": "彼は私のマスターなの[WK]",
-  "en": "",
+  "en": "He is my Master.",
   "line": 259,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE2A-020",
   "jp": "そして光の一族の王子よ[WK]",
-  "en": "",
+  "en": "And the prince of the Clan of Light.",
   "line": 261,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE2A-021",
   "jp": "何！　プリム[n]お前契約したのか？[WK]",
-  "en": "",
+  "en": "What!? Prim, you made a pact?",
   "line": 267,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2A-022",
   "jp": "ええ[WK]",
-  "en": "",
+  "en": "I did.",
   "line": 275,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE2A-023",
   "jp": "かぁぁぁ・・・[WK]",
-  "en": "",
+  "en": "Aw, maaan...",
   "line": 282,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2A-024",
   "jp": "どうしたんだい？[n]契約って[n]そんなに大切な事なのかい？[WK]",
-  "en": "",
+  "en": "What's the matter? Is a pact really that big a deal?",
   "line": 289,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE2A-025",
   "jp": "あたりまえだ！[WK]",
-  "en": "",
+  "en": "'Course it is!",
   "line": 298,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2A-026",
   "jp": "契約するという事は　マスターに自分の全てを預ける事[WK]",
-  "en": "",
+  "en": "Makin' a pact means putting everything you've got in your Master's hands.",
   "line": 300,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2A-027",
   "jp": "それに　もしマスターが死ねば　精霊も死ぬ[WK]",
-  "en": "",
+  "en": "And if the Master dies, the spirit dies, too.",
   "line": 302,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2A-028",
   "jp": "契約した精霊とマスターは[n]一蓮托生・・・[WK]",
-  "en": "",
+  "en": "Once they're bound by a pact, spirit and Master share one fate...",
   "line": 304,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2A-029",
   "jp": "そうなのか？　プリム[WK]",
-  "en": "",
+  "en": "Is that true, Prim?",
   "line": 312,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE2A-030",
   "jp": "そんなこと全然[n]言ってなかったじゃないか[WK]",
-  "en": "",
+  "en": "You never said a word about any of that...",
   "line": 314,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE2A-031",
   "jp": "プリム・・・オレなんかの[n]精霊になってしまって・・・[WK]",
-  "en": "",
+  "en": "Prim... You became the spirit of someone like me...",
   "line": 317,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE2A-032",
   "jp": "いいえ　マスター[n]私は誰とでも契約する[n]訳ではありません[WK]",
-  "en": "",
+  "en": "No, Master. I don't make a pact with just anyone.",
   "line": 325,
-  "count": 3
+  "count": 3,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE2A-033",
   "jp": "マスターだからこそ[n]契約したんです[WK]",
-  "en": "",
+  "en": "I made this pact because it was you, Master.",
   "line": 329,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE2A-034",
   "jp": "ちょっと[n]試させてもらいましたけどね[WK]",
-  "en": "",
+  "en": "Though I did put you to a little test first.",
   "line": 333,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE2A-035",
   "jp": "でもこの世界を救って下さるのはマスターしかいないと私は信じています[WK]",
-  "en": "",
+  "en": "I believe you are the only one who can save this world, Master.",
   "line": 337,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE2A-036",
   "jp": "プリム・・・[WK]",
-  "en": "",
+  "en": "Prim...",
   "line": 343,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE2A-037",
   "jp": "そうか・・・[WK]",
-  "en": "",
+  "en": "So that's how it is...",
   "line": 350,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2A-038",
   "jp": "この人間が光の一族の王子か[n]どうりで・・・[WK]",
-  "en": "",
+  "en": "This human's the prince of the Clan of Light, huh? No wonder...",
   "line": 352,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2A-039",
   "jp": "普通の人間にしては[n]おかしいと思ったんだ[WK]",
-  "en": "",
+  "en": "I thought he was kinda strange for a regular human.",
   "line": 355,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2A-040",
   "jp": "ギギッ　お前達か[WK]",
-  "en": "",
+  "en": "Gih-gih! So it's you lot!",
   "line": 376,
-  "count": 1
+  "count": 1,
+  "speaker": "Dabos"
  },
  {
   "id": "STAGE2A-041",
   "jp": "魔王様に歯向かって[n]この地に居座っている奴は[WK]",
-  "en": "",
+  "en": "The ones who defy the Demon King and squat on this land!",
   "line": 378,
-  "count": 2
+  "count": 2,
+  "speaker": "Dabos"
  },
  {
   "id": "STAGE2A-042",
   "jp": "この魔族一の『ダボス』様が[n]来たからには[n]今までのようには行かないぞ！[WK]",
-  "en": "",
+  "en": "But now Dabos-sama, the greatest of all demons, is here! It won't go like before!",
   "line": 382,
-  "count": 3
+  "count": 3,
+  "speaker": "Dabos"
  },
  {
   "id": "STAGE2A-043",
   "jp": "クソッ[n]とうとう魔族まで出てきたか[WK]",
-  "en": "",
+  "en": "Dammit! Now they've sent a real demon!",
   "line": 404,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2A-044",
   "jp": "今までは低級な[n]魔獣だけだったから防ぎきれたが[WK]",
-  "en": "",
+  "en": "I could hold 'em off 'cause up to now it's just been low-level demon beasts...",
   "line": 407,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2A-045",
   "jp": "『シュラ』って言ったっけ？[WK]",
-  "en": "",
+  "en": "Shura, was it?",
   "line": 440,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE2A-046",
   "jp": "ん？　何だ人間　今忙しいんだ[n]下がっていた方がいいぞ[WK]",
-  "en": "",
+  "en": "Huh? What, human? I'm busy here. You'd better stand back.",
   "line": 447,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2A-047",
   "jp": "いいや　オレ達も手伝うよ[n]行くぞ　プリム[WK]",
-  "en": "",
+  "en": "No way. We'll help, too. Let's go, Prim!",
   "line": 455,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE2A-048",
   "jp": "はい！[WK]",
-  "en": "",
+  "en": "Yes!",
   "line": 472,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE2A-049",
   "jp": "何！[WK]",
-  "en": "",
+  "en": "What!?",
   "line": 488,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2A-050",
   "jp": "シュラ　ボヤッとしていると[n]やられてしまうわよ[WK]",
-  "en": "",
+  "en": "Shura, if you stand there gaping, you'll get yourself killed.",
   "line": 495,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE2A-051",
   "jp": "プリム！[n]お前まで・・・・・・[WK]",
-  "en": "",
+  "en": "Prim! You too...?",
   "line": 513,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2A-052",
   "jp": "・・ハ　ハハ　ハハハハ・・・[WK]",
-  "en": "",
+  "en": "...Ha... Ha ha... Ha ha ha ha!",
   "line": 516,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2A-053",
   "jp": "お前達と一緒ってのも[n]悪くはないかな・・・[WK]",
-  "en": "",
+  "en": "Fightin' alongside you two might not be so bad...",
   "line": 519,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2A-054",
   "jp": "よし　決めた！[n]マスター　私もあなたと共に！[WK]",
-  "en": "",
+  "en": "All right, that settles it! Master, I'm comin' with ya, too!",
   "line": 523,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2A-055",
   "jp": "え？[WK]",
-  "en": "",
+  "en": "Huh?",
   "line": 531,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  }
 ]

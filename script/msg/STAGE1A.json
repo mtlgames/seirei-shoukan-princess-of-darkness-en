@@ -2,407 +2,465 @@
  {
   "id": "STAGE1A-001",
   "jp": "[W6]父さん・・・[WK]",
-  "en": "",
+  "en": "Dad...",
   "line": 71,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE1A-002",
   "jp": "[W3]オ[W9]レ[W9]　[W5]旅に出るよ・・・[WK]",
-  "en": "",
+  "en": "I'm setting out on a journey...",
   "line": 73,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE1A-003",
   "jp": "[W5]オレは　父さんの[W3]言ったように[n]王子なのかも知れないけ[W9]ど　[W5]誰もいない国の[W4]王子なんて滑稽だよ[WK]",
-  "en": "",
+  "en": "Maybe I am a prince, like you said. But prince of a country with nobody in it? What a joke.",
   "line": 77,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE1A-004",
   "jp": "[W5]なんていわれても　父さんはやっぱりオレの父さんだ[W9]し　　　　　[n]父さんや[W3]この国をこんなふうにした魔族が許せない[W9]！[WK]",
-  "en": "",
+  "en": "Still, whatever anyone says, you're my dad. And I can't forgive the demons for what they did to you and this country!",
   "line": 141,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE1A-005",
   "jp": "オ[W6]　オレきっと強くなっ[W9]て・・・[WK]",
-  "en": "",
+  "en": "I-I'm gonna get stronger, I swear...",
   "line": 145,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE1A-006",
   "jp": "[W4]そんな事じ[W8]ゃ　[W5]いくら頑張っても魔族は倒せな[W9]いわ[WK]",
-  "en": "",
+  "en": "You'll never defeat the demons that way, no matter how hard you try.",
   "line": 152,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-007",
   "jp": "[W4]もっと[n]あなた自身強くならなければ[WK]",
-  "en": "",
+  "en": "You need to grow stronger yourself.",
   "line": 155,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-008",
   "jp": "[W3]誰だ！[WK]",
-  "en": "",
+  "en": "Who's there!?",
   "line": 167,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE1A-009",
   "jp": "[W3]私は[W9]　[n][W3]プリム・ラング・ライトニング[W7]　[n][W4]光の精霊よ[WK]",
-  "en": "",
+  "en": "I am Prim Lang Lightning, the Spirit of Light.",
   "line": 193,
-  "count": 3
+  "count": 3,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-010",
   "jp": "[W3]『プリム』でいいわよ　フィット[WK]",
-  "en": "",
+  "en": "Just call me Prim, Fitt.",
   "line": 199,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-011",
   "jp": "[W3]プ　プリム[W6]・・・[n][W4]光の精霊だって？[WK]",
-  "en": "",
+  "en": "P-Prim... The Spirit of Light?",
   "line": 276,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE1A-012",
   "jp": "[W3]何でオレの名前知ってるんだ？[WK]",
-  "en": "",
+  "en": "How do you know my name?",
   "line": 279,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE1A-013",
   "jp": "[W4]そ　それ[W9]に　[W3]何で召喚もしてないの[W2]に精霊が出てくるんだ？[WK]",
-  "en": "",
+  "en": "And how can a spirit just show up when I haven't even summoned one?",
   "line": 281,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE1A-014",
   "jp": "[W9]え　[W6]フィット[W9]が[W4]私を呼んだのよ　[n][W4]『強くなりたい』って[WK]",
-  "en": "",
+  "en": "Hm? But you did call me, Fitt. \"I want to be stronger\"... That was your wish, wasn't it?",
   "line": 289,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-015",
   "jp": "[W4]ずっと待っていたわ[WK]",
-  "en": "",
+  "en": "I've been waiting for it all this time.",
   "line": 292,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-016",
   "jp": "[W3]フィットが私を呼んでくれる事[WK]",
-  "en": "",
+  "en": "Waiting for you to call me, Fitt.",
   "line": 294,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-017",
   "jp": "[W5]？？？[n][W4]で　[W9]でも　　[n][W4]召喚って呪文を唱えるとか・・[WK]",
-  "en": "",
+  "en": "??? B-But don't you have to chant a spell or something to summon a spirit?",
   "line": 302,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE1A-018",
   "jp": "[W4]確かに　[W4]そういう[W3]方法もあるわ[WK]",
-  "en": "",
+  "en": "It's true, there are ways like that.",
   "line": 312,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-019",
   "jp": "[W4]でも・・・一番大切なの[W9]は　心[WK]",
-  "en": "",
+  "en": "But... what matters most is the heart.",
   "line": 314,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-020",
   "jp": "[W4]純粋に[W8]願う心と[W9]その[W4]意志の強[W9]さが[n][W4]私達を呼び寄せるの[WK]",
-  "en": "",
+  "en": "A wish from a pure heart, and the strength of the will behind it, are what call us.",
   "line": 318,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-021",
   "jp": "[W4]心のない人[W9]が　[W4]悪しき心で魔法陣を書いて呪文を唱えて[W9]も　[n][W4]私達には[W5]届かないわ[WK]",
-  "en": "",
+  "en": "Heartless people can draw magic circles and chant spells with evil in mind, but we will never hear them.",
   "line": 322,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-022",
   "jp": "[W4]取り敢えず[W9]　[W4]あなたは合格ね[n][W4]フィット王子[WK]",
-  "en": "",
+  "en": "For now, you pass, Prince Fitt.",
   "line": 327,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-023",
   "jp": "[W4]えっ！！[n][W4]なんでそんな事まで[W9]・・・[n][W4]オレの[W2]事を知っているんだ？[WK]",
-  "en": "",
+  "en": "Huh!? How do you know that, too...? How do you know so much about me?",
   "line": 335,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE1A-024",
   "jp": "[W2]フィットの事[W9]は　[W3]ずっと前から知っているわ[WK]",
-  "en": "",
+  "en": "I've known about you for a very long time, Fitt.",
   "line": 344,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-025",
   "jp": "それ[W9]に　[W3]フィットの双子[W9]の妹　[n][W3]レナ王女の[W4]事もね[WK]",
-  "en": "",
+  "en": "And about Princess Rena, your twin sister, too, Fitt.",
   "line": 346,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-026",
   "jp": "[W5]私の母[W9]は　[n][W4]フィットの実のお[W9]父様　[W4]光の一族の王[W9]様の[W5]精霊だったの[WK]",
-  "en": "",
+  "en": "My mother was the spirit of the king of the Clan of Light. He was your real father, Fitt.",
   "line": 351,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-027",
   "jp": "１５年前の争いで[W7]　　[n][W4]王様とともに戦っ[W9]て・・・[n][W4]消滅してしまったわ[WK]",
-  "en": "",
+  "en": "In the war fifteen years ago, she fought alongside the King... and faded away.",
   "line": 354,
-  "count": 3
+  "count": 3,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-028",
   "jp": "[W5]そうか[W9]・・・[WK]",
-  "en": "",
+  "en": "I see...",
   "line": 363,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE1A-029",
   "jp": "[W4]光の一族の王様がお亡くなりになって[W8]・・・[n][W4]随分　[W5]魔の力が強くなったわ[WK]",
-  "en": "",
+  "en": "Once the king of the Clan of Light had passed away... the power of evil grew so much stronger.",
   "line": 371,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-030",
   "jp": "[W4]このままでは　すべて闇に覆いつくされてしまうの[W8]も　[n][W4]時間の問題・・・[WK]",
-  "en": "",
+  "en": "At this rate, it's only a matter of time until darkness covers everything...",
   "line": 374,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-031",
   "jp": "[W4]い[W9]ま　[W4]闇の一族と[n]戦う力が必要なの・・・[WK]",
-  "en": "",
+  "en": "What we need now is the power to fight the Clan of Darkness...",
   "line": 377,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-032",
   "jp": "[W4]それで[n][W3]オレをずっと見ていたのか・・・[WK]",
-  "en": "",
+  "en": "So that's why you've been watching me all this time...",
   "line": 385,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE1A-033",
   "jp": "[W5]じゃ[W9]あ　[W4]オレと契約を・・・[WK]",
-  "en": "",
+  "en": "Then, you'll make a pact with me...?",
   "line": 388,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE1A-034",
   "jp": "[W4]そ[W9]れは　[W5]まだわからない・・・[WK]",
-  "en": "",
+  "en": "I can't say that yet...",
   "line": 396,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-035",
   "jp": "[W3]フィットがその器にふさわしいかどうか[W9]・・・[W3]試させてもらうわ[WK]",
-  "en": "",
+  "en": "I'm going to test you, Fitt, to see if you're worthy of it...",
   "line": 398,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-036",
   "jp": "試すって？[WK]",
-  "en": "",
+  "en": "Test me?",
   "line": 405,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE1A-037",
   "jp": "[W3]ここから北に向かっ[W9]て[W4]少し行[W9]くと[W3]魔族がいるわ[WK]",
-  "en": "",
+  "en": "A short way north of here, there's a demon.",
   "line": 413,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-038",
   "jp": "[W5]数十人の人間の精神を操って従えているの[WK]",
-  "en": "",
+  "en": "It controls the minds of dozens of humans and makes them serve it.",
   "line": 415,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-039",
   "jp": "精神を操られた人は　魔獣と化し魔族の思い通りになってしまう[WK]",
-  "en": "",
+  "en": "People whose minds are controlled turn into demon beasts, and do whatever the demon wants.",
   "line": 419,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-040",
   "jp": "中心の魔族を倒せば精神を支配されている人間は元に戻るけど[WK]",
-  "en": "",
+  "en": "Defeat the demon at the center, and the humans under its control will turn back, but...",
   "line": 421,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-041",
   "jp": "普通の人間では　魔族を倒すなんて到底無理・・・[WK]",
-  "en": "",
+  "en": "No ordinary human could ever hope to defeat a demon...",
   "line": 423,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-042",
   "jp": "[W3]それをフィットに[n]やって欲しいの[WK]",
-  "en": "",
+  "en": "That's what I want you to do, Fitt.",
   "line": 426,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-043",
   "jp": "でも　今のフィットには[n]そんな力はない・・・[WK]",
-  "en": "",
+  "en": "But as you are now, Fitt, you don't have that kind of power...",
   "line": 431,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-044",
   "jp": "[W3]だか[W9]ら[W9]　[W9][W5]私が一度だけ力を貸すわ[WK]",
-  "en": "",
+  "en": "So I'll lend you my strength, just this once.",
   "line": 436,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-045",
   "jp": "[W4]それで　[W3]フィットが私のマスターにふさわしいかどう[W7]か[n][W4]見定めたい[W9]の[W9]　[W5]どう？[WK]",
-  "en": "",
+  "en": "That way, I can see if you're worthy of being my Master, Fitt. What do you say?",
   "line": 438,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-046",
   "jp": "[W2]わかった[W9]！　[W2]やってやる！[WK]",
-  "en": "",
+  "en": "Got it! I'll do it!",
   "line": 447,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE1A-047",
   "jp": "[W3]も[W5]し　[W4]魔族を倒す事ができたら[W9]　[W3]オレの精霊になってくれるんだな[WK]",
-  "en": "",
+  "en": "And if I manage to beat the demon, you'll become my spirit, right?",
   "line": 449,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE1A-048",
   "jp": "[W3]フフ[W9]フ　[W4]頼もしいわね[WK]",
-  "en": "",
+  "en": "Hee hee... I knew I could count on you.",
   "line": 456,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-049",
   "jp": "[W5]ここか・・・[WK]",
-  "en": "",
+  "en": "So this is the place...",
   "line": 530,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE1A-050",
   "jp": "[W3]ぐずぐずしている暇はないわよ[WK]",
-  "en": "",
+  "en": "There's no time to dawdle.",
   "line": 537,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE1A-051",
   "jp": "[W3]ギギ！[WK]",
-  "en": "",
+  "en": "Gih-gih!",
   "line": 614,
-  "count": 1
+  "count": 1,
+  "speaker": "Dappa"
  },
  {
   "id": "STAGE1A-052",
   "jp": "[W4]何だお前達は[WK]",
-  "en": "",
+  "en": "And just who the hell are you?",
   "line": 616,
-  "count": 1
+  "count": 1,
+  "speaker": "Dappa"
  },
  {
   "id": "STAGE1A-053",
   "jp": "[W4]何で人間がまだこんなところにいるんだ[WK]",
-  "en": "",
+  "en": "What's a human still doing around here?",
   "line": 618,
-  "count": 1
+  "count": 1,
+  "speaker": "Dappa"
  },
  {
   "id": "STAGE1A-054",
   "jp": "[W4]それに精霊まで連れていやがる[WK]",
-  "en": "",
+  "en": "And you've even got a spirit with you!",
   "line": 622,
-  "count": 1
+  "count": 1,
+  "speaker": "Dappa"
  },
  {
   "id": "STAGE1A-055",
   "jp": "[W2]ちっ[W4]　[W2]魔族のお出ましか！！[WK]",
-  "en": "",
+  "en": "Tch! So the demon finally shows up!!",
   "line": 630,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE1A-056",
   "jp": "[W5]オレ[W9]は　[W5]この一帯[W9]を[W6]統括する[W9]魔族[W3]ダッパ様だ[WK]",
-  "en": "",
+  "en": "I'm Dappa-sama, the demon in charge of these parts!",
   "line": 639,
-  "count": 1
+  "count": 1,
+  "speaker": "Dappa"
  },
  {
   "id": "STAGE1A-057",
   "jp": "[W3]魔王様から[W5]人間は[W6]全て魔力を吸い取っ[W9]て　[W5]魔獣に変えてしまえと言いつかっている[WK]",
-  "en": "",
+  "en": "The Demon King's orders are to suck the magic out of every human and turn 'em all into demon beasts!",
   "line": 641,
-  "count": 1
+  "count": 1,
+  "speaker": "Dappa"
  },
  {
   "id": "STAGE1A-058",
   "jp": "[W8]ギギ！[n][W5]魔獣ど[W9]も　[W2]やってしまえ！[WK]",
-  "en": "",
+  "en": "Gih-gih! Get 'em, demon beasts!",
   "line": 644,
-  "count": 2
+  "count": 2,
+  "speaker": "Dappa"
  }
 ]

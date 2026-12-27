@@ -2,106 +2,121 @@
  {
   "id": "STAGE2B-001",
   "jp": "ふう、手強い敵だった[WK]",
-  "en": "",
+  "en": "Phew, that was a tough one.",
   "line": 34,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE2B-002",
   "jp": "プリム　シュラ大丈夫か？[WK]",
-  "en": "",
+  "en": "Prim, Shura, are you okay?",
   "line": 36,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE2B-003",
   "jp": "ええ　マスター[WK]",
-  "en": "",
+  "en": "Yes, Master.",
   "line": 95,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE2B-004",
   "jp": "でも　私達二人だけだったら危なかったですね[WK]",
-  "en": "",
+  "en": "But we'd have been in real trouble if it had been just the two of us.",
   "line": 97,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE2B-005",
   "jp": "マスター[n]なかなかやるじゃないか[WK]",
-  "en": "",
+  "en": "Not bad at all, Master!",
   "line": 105,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2B-006",
   "jp": "さすが　私が見込んだだけの事はある　うんうん・・・[WK]",
-  "en": "",
+  "en": "Heh, I knew I was right about ya. Yep, yep...",
   "line": 108,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2B-007",
   "jp": "シュラ・・・[WK]",
-  "en": "",
+  "en": "Shura...",
   "line": 116,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE2B-008",
   "jp": "あなた本当にこれで良かったの？[WK]",
-  "en": "",
+  "en": "Are you really all right with this?",
   "line": 118,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE2B-009",
   "jp": "今まで人と契約するのを[n]あれほど嫌がっていたのに[WK]",
-  "en": "",
+  "en": "You always hated the idea of making a pact with a human so much...",
   "line": 120,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE2B-010",
   "jp": "ああ　そんな事もあったな・・・[WK]",
-  "en": "",
+  "en": "Yeah, guess I did, didn't I...",
   "line": 129,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2B-011",
   "jp": "なんかお前達と一緒だと[n]楽しめそうだからな[WK]",
-  "en": "",
+  "en": "But I've got a feeling it's gonna be fun with you guys.",
   "line": 131,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2B-012",
   "jp": "それに　私達精霊も誰かと[n]契約しなければ[n]本来の力の半分も[n]出せないからあのままでは[n]いつかきっと魔族に[n]滅ぼされていただろう[WK]",
-  "en": "",
+  "en": "And without a pact, we spirits can't use even half our real power. The demons would've got me sooner or later.",
   "line": 136,
-  "count": 6
+  "count": 6,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2B-013",
   "jp": "マスター　プリム[n]これからもよろしくな！[WK]",
-  "en": "",
+  "en": "Master! Prim! Count on me, all right?",
   "line": 145,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE2B-014",
   "jp": "マスター[n]心強い仲間が増えましたね[WK]",
-  "en": "",
+  "en": "Master, it's good to have someone like her on our side.",
   "line": 154,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE2B-015",
   "jp": "そう・・・だ・・・な[WK]",
-  "en": "",
+  "en": "Yeah... I guess... it is...",
   "line": 163,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  }
 ]

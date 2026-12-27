@@ -2,246 +2,281 @@
  {
   "id": "STAGE8B-001",
   "jp": "まさか我々が敗れるとは・・・[WK]",
-  "en": "",
+  "en": "Impossible... How could we lose...?",
   "line": 32,
-  "count": 1
+  "count": 1,
+  "speaker": "Uou"
  },
  {
   "id": "STAGE8B-002",
   "jp": "魔王ザザン様ぁ・・・[WK]",
-  "en": "",
+  "en": "Demon King Zazan-samaaa...",
   "line": 40,
-  "count": 1
+  "count": 1,
+  "speaker": "Saou"
  },
  {
   "id": "STAGE8B-003",
   "jp": "何！　魔王は[n]『ザザン』というのか[WK]",
-  "en": "",
+  "en": "What!? The Demon King's name is Zazan?",
   "line": 48,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8B-004",
   "jp": "おい！　魔族[n]魔王はどこにいるんだ[WK]",
-  "en": "",
+  "en": "Hey, demon! Where is the Demon King?",
   "line": 51,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8B-005",
   "jp": "おい・・・！[WK]",
-  "en": "",
+  "en": "Hey...!",
   "line": 54,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8B-006",
   "jp": "消えた・・・[WK]",
-  "en": "",
+  "en": "He's gone...",
   "line": 56,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8B-007",
   "jp": "魔王『ザザン』か・・・[n]聞いた事が[n]あるような名前だ・・・[WK]",
-  "en": "",
+  "en": "Demon King Zazan... I feel like I've heard that name somewhere before...",
   "line": 58,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8B-008",
   "jp": "しかし　一度に魔族二体が[n]攻撃して来るとは・・・[WK]",
-  "en": "",
+  "en": "But to think that two demons would attack us at once...",
   "line": 62,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE8B-009",
   "jp": "魔獣の数も相当なものだった[WK]",
-  "en": "",
+  "en": "There were a great many demon beasts, too.",
   "line": 65,
-  "count": 1
+  "count": 1,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE8B-010",
   "jp": "あ　マスター[WK]",
-  "en": "",
+  "en": "Oh, Master!",
   "line": 73,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE8B-011",
   "jp": "魔族の支配が解けて[n]人間に戻ります[WK]",
-  "en": "",
+  "en": "The demons' hold is breaking. The demon beasts are turning back into humans!",
   "line": 75,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE8B-012",
   "jp": "ミュ？[WK]",
-  "en": "",
+  "en": "Mew?",
   "line": 129,
-  "count": 1
+  "count": 1,
+  "speaker": "Mew"
  },
  {
   "id": "STAGE8B-013",
   "jp": "ん　んん　あら？[n]私どうしていたのかしら[WK]",
-  "en": "",
+  "en": "Mm... Mmm... Huh? What happened to me?",
   "line": 137,
-  "count": 2
+  "count": 2,
+  "speaker": "Chris"
  },
  {
   "id": "STAGE8B-014",
   "jp": "あ　セレス　セレスは何処？[WK]",
-  "en": "",
+  "en": "Ah! Ceres! Where are you, Ceres?",
   "line": 140,
-  "count": 1
+  "count": 1,
+  "speaker": "Chris"
  },
  {
   "id": "STAGE8B-015",
   "jp": "うん・・・ク　クリス姉さん？[WK]",
-  "en": "",
+  "en": "Uhn... Ch-Chris-neesan?",
   "line": 148,
-  "count": 1
+  "count": 1,
+  "speaker": "Ceres"
  },
  {
   "id": "STAGE8B-016",
   "jp": "よかった　無事だったのね[WK]",
-  "en": "",
+  "en": "Thank goodness. You're all right...",
   "line": 157,
-  "count": 1
+  "count": 1,
+  "speaker": "Chris"
  },
  {
   "id": "STAGE8B-017",
   "jp": "クリス姉さん[n]私達魔族に[n]襲われたんじゃあ・・・[WK]",
-  "en": "",
+  "en": "Chris-neesan, weren't we attacked by demons...?",
   "line": 165,
-  "count": 3
+  "count": 3,
+  "speaker": "Ceres"
  },
  {
   "id": "STAGE8B-018",
   "jp": "よかった[n]気が付いたみたいだね[WK]",
-  "en": "",
+  "en": "Oh, good. You're awake.",
   "line": 175,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8B-019",
   "jp": "あなたは　誰？[WK]",
-  "en": "",
+  "en": "Who are you?",
   "line": 184,
-  "count": 1
+  "count": 1,
+  "speaker": "Chris"
  },
  {
   "id": "STAGE8B-020",
   "jp": "うん　オレ達は旅の者だよ[WK]",
-  "en": "",
+  "en": "Oh, we're just travelers.",
   "line": 192,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8B-021",
   "jp": "たまたまこの地を[n]通りがかったのさ[WK]",
-  "en": "",
+  "en": "We happened to be passing through.",
   "line": 194,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8B-022",
   "jp": "その後ろにいる人達は[n]もしかして　精霊？[WK]",
-  "en": "",
+  "en": "Those people behind you... Could they be spirits?",
   "line": 203,
-  "count": 2
+  "count": 2,
+  "speaker": "Chris"
  },
  {
   "id": "STAGE8B-023",
   "jp": "そうだよ[WK]",
-  "en": "",
+  "en": "That's right.",
   "line": 212,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8B-024",
   "jp": "プリム[n]シュラ[n]マーム[n]シルク[n]ガイア[n]って言うんだ[WK]",
-  "en": "",
+  "en": "This is Prim, Shura, Marm, Silk and Gaia.",
   "line": 214,
-  "count": 6
+  "count": 6,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8B-025",
   "jp": "精霊を五人も・・・[WK]",
-  "en": "",
+  "en": "Five spirits...!",
   "line": 227,
-  "count": 1
+  "count": 1,
+  "speaker": "Ceres"
  },
  {
   "id": "STAGE8B-026",
   "jp": "あの・・貴方たちが魔族を倒して下さったんですか？[WK]",
-  "en": "",
+  "en": "Um... Did you defeat the demons for us?",
   "line": 229,
-  "count": 1
+  "count": 1,
+  "speaker": "Chris"
  },
  {
   "id": "STAGE8B-027",
   "jp": "一応・・・[n]そうなるかな・・・[WK]",
-  "en": "",
+  "en": "Well... I guess you could say that...",
   "line": 237,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8B-028",
   "jp": "ちょっと聞きたいんだけど[n]『ザザン』について何か・・・[WK]",
-  "en": "",
+  "en": "Hey, can I ask you something? Do you know anything about Zazan...",
   "line": 240,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8B-029",
   "jp": "キャー！　勇者様よ[WK]",
-  "en": "",
+  "en": "Eeek! It's the Hero!",
   "line": 249,
-  "count": 1
+  "count": 1,
+  "speaker": "Ceres"
  },
  {
   "id": "STAGE8B-030",
   "jp": "勇者様が私達を助けて下さったわ[WK]",
-  "en": "",
+  "en": "The Hero saved us!",
   "line": 251,
-  "count": 1
+  "count": 1,
+  "speaker": "Chris"
  },
  {
   "id": "STAGE8B-031",
   "jp": "みんなー　来てー　勇者様よー[WK]",
-  "en": "",
+  "en": "Heeey, everybody! Come here! It's the Hero!",
   "line": 253,
-  "count": 1
+  "count": 1,
+  "speaker": "Ceres"
  },
  {
   "id": "STAGE8B-032",
   "jp": "・・・・・聞いてないな・・・[WK]",
-  "en": "",
+  "en": "...They're not listening...",
   "line": 261,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8B-033",
   "jp": "ここは　ひとまず[WK]",
-  "en": "",
+  "en": "I think for now we'd better...",
   "line": 263,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8B-034",
   "jp": "みんな　早く行くぞ！[WK]",
-  "en": "",
+  "en": "Everyone, let's get out of here, quick!",
   "line": 265,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE8B-035",
   "jp": "ミュー　ミュー[WK]",
-  "en": "",
+  "en": "Meww! Meww!",
   "line": 273,
-  "count": 1
+  "count": 1,
+  "speaker": "Mew"
  }
 ]

@@ -2,148 +2,169 @@
  {
   "id": "STAGE3A-001",
   "jp": "静かな所だな[n]湖があるのか・・・[WK]",
-  "en": "",
+  "en": "It's so quiet here. Is that a lake...?",
   "line": 114,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE3A-002",
   "jp": "うーん　気持ちがいいな[n]ん？[n]どうしたんだ　シュラ？[WK]",
-  "en": "",
+  "en": "Mmm, this feels great. Hm? What's wrong, Shura?",
   "line": 119,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE3A-003",
   "jp": "マスター[n]シュラは水気が多い所は[n]苦手なんです[WK]",
-  "en": "",
+  "en": "Master, Shura doesn't do well in places with a lot of water.",
   "line": 129,
-  "count": 3
+  "count": 3,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE3A-004",
   "jp": "ああ　そうか[n]シュラは『火の精霊』だもんな[WK]",
-  "en": "",
+  "en": "Oh, right. Shura's the Spirit of Fire, after all.",
   "line": 139,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE3A-005",
   "jp": "そんなんじゃない[n]この程度の水気[n]何ともない筈なんだが・・・[WK][cls]",
-  "en": "",
+  "en": "That ain't it. This much water shouldn't bother me one bit, but...",
   "line": 148,
-  "count": 3
+  "count": 3,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE3A-006",
   "jp": "この気・・・[n]まさかあいつが・・・[WK]",
-  "en": "",
+  "en": "This presence... Don't tell me it's her...",
   "line": 153,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE3A-007",
   "jp": "あいつ？[WK]",
-  "en": "",
+  "en": "Her?",
   "line": 162,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE3A-008",
   "jp": "マスター　あそこ！[n]何者かが魔族と戦っています[WK]",
-  "en": "",
+  "en": "Master, over there! Someone is fighting the demons!",
   "line": 170,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE3A-009",
   "jp": "よし[n]行って見よう[WK]",
-  "en": "",
+  "en": "Okay! Let's go take a look!",
   "line": 186,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE3A-010",
   "jp": "マスター[n]やっぱり行くのか？[WK]",
-  "en": "",
+  "en": "Master, do we really gotta?",
   "line": 195,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE3A-011",
   "jp": "ああ[n]シュラはここに[n]残っていた方がいいな[WK]",
-  "en": "",
+  "en": "Yeah. But maybe you should stay here, Shura.",
   "line": 203,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE3A-012",
   "jp": "なにを私も行くぞ[WK]",
-  "en": "",
+  "en": "What!? No way, I'm goin' too!",
   "line": 213,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE3A-013",
   "jp": "シュラったら無理しちゃって・・[WK]",
-  "en": "",
+  "en": "Honestly, Shura, always pushing yourself...",
   "line": 220,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE3A-014",
   "jp": "あれか！[n]魔族に襲われているぞ[WK]",
-  "en": "",
+  "en": "There! She's being attacked by demons!",
   "line": 289,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE3A-015",
   "jp": "みんな　急げ！[WK]",
-  "en": "",
+  "en": "Everybody, hurry!",
   "line": 292,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE3A-016",
   "jp": "あ　あれは！[WK]",
-  "en": "",
+  "en": "Ah! That's...!",
   "line": 300,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE3A-017",
   "jp": "助けてー[WK]",
-  "en": "",
+  "en": "Somebody, help!",
   "line": 348,
-  "count": 1
+  "count": 1,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE3A-018",
   "jp": "マーム！！[n]やはり　あいつがいたのか[WK]",
-  "en": "",
+  "en": "Marm!! I knew it. It was her!",
   "line": 356,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE3A-019",
   "jp": "どうりで寒気がする筈だ[WK]",
-  "en": "",
+  "en": "No wonder I had the chills.",
   "line": 361,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE3A-020",
   "jp": "[W3]プリム　シュラ　行くぞ！[WK]",
-  "en": "",
+  "en": "Prim! Shura! Let's go!",
   "line": 369,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE3A-021",
   "jp": "あ　あなたは・・・[WK]",
-  "en": "",
+  "en": "Y-You are...",
   "line": 377,
-  "count": 1
+  "count": 1,
+  "speaker": "Marm"
  }
 ]

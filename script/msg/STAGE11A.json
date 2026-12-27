@@ -2,400 +2,457 @@
  {
   "id": "STAGE11A-001",
   "jp": "レナ　魔王のいる所は[n]こっちでいいのかい？[WK]",
-  "en": "",
+  "en": "Rena, is this really the way to the Demon King?",
   "line": 188,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE11A-002",
   "jp": "ええ　間違いないわ[WK]",
-  "en": "",
+  "en": "Yes, I'm sure of it.",
   "line": 197,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE11A-003",
   "jp": "この方角よ[WK]",
-  "en": "",
+  "en": "It's this way.",
   "line": 199,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE11A-004",
   "jp": "そうか・・・[WK]",
-  "en": "",
+  "en": "I see...",
   "line": 207,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE11A-005",
   "jp": "待っていろよ　魔王[WK]",
-  "en": "",
+  "en": "Just you wait, Demon King.",
   "line": 209,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE11A-006",
   "jp": "きっとお前を倒して平和な[n]元の世界に戻してやる[WK]",
-  "en": "",
+  "en": "We'll defeat you and bring back the peaceful world we used to have!",
   "line": 211,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE11A-007",
   "jp": "ミュー　ミュー[WK]",
-  "en": "",
+  "en": "Meww! Meww!",
   "line": 220,
-  "count": 1
+  "count": 1,
+  "speaker": "Mew"
  },
  {
   "id": "STAGE11A-008",
   "jp": "ところでマスター[n]魔王ってどんな奴なんですか？[WK]",
-  "en": "",
+  "en": "By the way, Master, what's the Demon King like?",
   "line": 228,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE11A-009",
   "jp": "シュラ[n]あなたそんなことも知らないで[n]今まで戦ってきましたの？[WK]",
-  "en": "",
+  "en": "Shura, have you been fighting all this time without even knowing that?",
   "line": 237,
-  "count": 3
+  "count": 3,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE11A-010",
   "jp": "まったくもう[n]精霊としての自覚が[n]足りませんわね[WK]",
-  "en": "",
+  "en": "Honestly! You have far too little sense of your duty as a spirit.",
   "line": 241,
-  "count": 3
+  "count": 3,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE11A-011",
   "jp": "なんだよ[n]じゃあマームは[n]見た事があるのか？[WK]",
-  "en": "",
+  "en": "Oh yeah? So have you ever seen him, Marm?",
   "line": 251,
-  "count": 3
+  "count": 3,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE11A-012",
   "jp": "み　見た事はありませんわ[WK]",
-  "en": "",
+  "en": "W-Well, I have never seen him.",
   "line": 261,
-  "count": 1
+  "count": 1,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE11A-013",
   "jp": "ただこの世の闇を[n]司る存在だと・・・[n]聞いていますわ[WK]",
-  "en": "",
+  "en": "I have only heard that he is the being who rules the darkness of this world...",
   "line": 263,
-  "count": 3
+  "count": 3,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE11A-014",
   "jp": "なんだ　聞いただけか[WK]",
-  "en": "",
+  "en": "Hah! So that's just what ya heard!",
   "line": 273,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE11A-015",
   "jp": "それじゃあ私とあんまり[n]変わんないじゃないか[WK]",
-  "en": "",
+  "en": "Then you're not much better off than me!",
   "line": 275,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE11A-016",
   "jp": "私も直接見た事は[n]ありませんが・・・[WK]",
-  "en": "",
+  "en": "I have never seen him myself, either...",
   "line": 284,
-  "count": 2
+  "count": 2,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE11A-017",
   "jp": "なんでも心の中の[n]負の気を操るとか・・・[WK]",
-  "en": "",
+  "en": "But they say that he controls the negative energy in people's hearts.",
   "line": 287,
-  "count": 2
+  "count": 2,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE11A-018",
   "jp": "それならシュラなんか[n]一番危ないですわね[WK]",
-  "en": "",
+  "en": "Then Shura would be in the greatest danger of us all.",
   "line": 296,
-  "count": 2
+  "count": 2,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE11A-019",
   "jp": "心にやましいことが[n]多そうですもの[WK]",
-  "en": "",
+  "en": "She seems to have so very many things weighing on her conscience.",
   "line": 299,
-  "count": 2
+  "count": 2,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE11A-020",
   "jp": "わ　私は別に[n]やましいことなんかないよ・・・[WK]",
-  "en": "",
+  "en": "I-I ain't got anythin' to feel guilty about...",
   "line": 308,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE11A-021",
   "jp": "そ　そうだ　プリム！[WK]",
-  "en": "",
+  "en": "O-Oh yeah! Prim!",
   "line": 311,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE11A-022",
   "jp": "プリムならなんか知ってるんだろ[WK]",
-  "en": "",
+  "en": "You must know somethin', right, Prim?",
   "line": 313,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE11A-023",
   "jp": "私もよくは知りません・・・[WK]",
-  "en": "",
+  "en": "I don't know very much, either...",
   "line": 321,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE11A-024",
   "jp": "それに私達　精霊は[n]魔王とは対照的な存在ですし[WK]",
-  "en": "",
+  "en": "After all, we spirits are the very opposite of the Demon King.",
   "line": 323,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE11A-025",
   "jp": "出会う事などありませんから[WK]",
-  "en": "",
+  "en": "It isn't as though we would ever meet him.",
   "line": 326,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE11A-026",
   "jp": "それもそうだよなー[WK]",
-  "en": "",
+  "en": "Yeah, I guess you're right.",
   "line": 334,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE11A-027",
   "jp": "精霊が魔王の事なんか[n]知ってる訳ないか・・・[WK]",
-  "en": "",
+  "en": "No way a spirit's gonna know about the Demon King, huh...",
   "line": 336,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE11A-028",
   "jp": "レナは何か知ってるんですか[WK]",
-  "en": "",
+  "en": "Rena, do you know anything?",
   "line": 345,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE11A-029",
   "jp": "魔王について・・・[WK]",
-  "en": "",
+  "en": "About the Demon King...",
   "line": 347,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE11A-030",
   "jp": "魔王は恐ろしいわ・・・[WK]",
-  "en": "",
+  "en": "The Demon King is terrifying...",
   "line": 355,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE11A-031",
   "jp": "この世界に限らず[n]暗闇を恐れないものはいないわ[WK]",
-  "en": "",
+  "en": "It's not just in this world. There's no one who isn't afraid of the dark.",
   "line": 357,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE11A-032",
   "jp": "真っ暗な場所があったりすると[n]それだけで　不安になるもの[WK]",
-  "en": "",
+  "en": "Just finding yourself somewhere pitch-black is enough to make you uneasy.",
   "line": 360,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE11A-033",
   "jp": "魔王は[n]不安な気持ちを操るの・・・・[WK]",
-  "en": "",
+  "en": "That uneasiness is what the Demon King controls...",
   "line": 363,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE11A-034",
   "jp": "心にかげりがあっては[n]魔王は倒せない・・・[WK]",
-  "en": "",
+  "en": "If there's a shadow in your heart, you can't defeat him...",
   "line": 366,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE11A-035",
   "jp": "心のかげりか・・・[WK]",
-  "en": "",
+  "en": "A shadow in your heart...",
   "line": 375,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE11A-036",
   "jp": "どうしたの　フィット[n]考え込んじゃって[WK]",
-  "en": "",
+  "en": "What's wrong, Fitt? You look so deep in thought.",
   "line": 383,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE11A-037",
   "jp": "フィットなら大丈夫よ[WK]",
-  "en": "",
+  "en": "You'll be fine, Fitt!",
   "line": 386,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE11A-038",
   "jp": "その能天気な性格じゃ[n]魔王のつけいる隙なんてないわ[WK]",
-  "en": "",
+  "en": "As happy-go-lucky as you are, the Demon King won't find any opening!",
   "line": 388,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE11A-039",
   "jp": "言ったな　レナ！[WK]",
-  "en": "",
+  "en": "Hey! You take that back, Rena!",
   "line": 397,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE11A-040",
   "jp": "フフフ・・・[WK]",
-  "en": "",
+  "en": "Hee hee hee...",
   "line": 405,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE11A-041",
   "jp": "なんか　レナ・・・[n]さびしそうですね[WK]",
-  "en": "",
+  "en": "Rena looks kind of... lonely...",
   "line": 413,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE11A-042",
   "jp": "無理して明るく振る舞って[n]いるみたいです・・・[WK]",
-  "en": "",
+  "en": "It's like she's forcing herself to act cheerful...",
   "line": 416,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE11A-043",
   "jp": "そうね[n]でもこれからの戦いには[WK]",
-  "en": "",
+  "en": "Yes... But in the battles ahead...",
   "line": 425,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE11A-044",
   "jp": "レナの力がどうしても必要よ[WK]",
-  "en": "",
+  "en": "...we're going to need Rena's power, no matter what.",
   "line": 428,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE11A-045",
   "jp": "私達も頑張らなくっちゃね[WK]",
-  "en": "",
+  "en": "So we have to do our best, too.",
   "line": 430,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE11A-046",
   "jp": "はい！[WK]",
-  "en": "",
+  "en": "Right!",
   "line": 438,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE11A-047",
   "jp": "ミュ？[WK]",
-  "en": "",
+  "en": "Mew?",
   "line": 446,
-  "count": 1
+  "count": 1,
+  "speaker": "Mew"
  },
  {
   "id": "STAGE11A-048",
   "jp": "あれは・・・[WK]",
-  "en": "",
+  "en": "What's that...?",
   "line": 458,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE11A-049",
   "jp": "マスター　魔族です[WK]",
-  "en": "",
+  "en": "Master, demons approach.",
   "line": 460,
-  "count": 1
+  "count": 1,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE11A-050",
   "jp": "凄い数です[WK]",
-  "en": "",
+  "en": "There are a great many of them.",
   "line": 465,
-  "count": 1
+  "count": 1,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE11A-051",
   "jp": "どうやら待ち伏せ[n]されていたようですね[WK]",
-  "en": "",
+  "en": "It appears they were lying in wait for us.",
   "line": 467,
-  "count": 2
+  "count": 2,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE11A-052",
   "jp": "なに！[WK]",
-  "en": "",
+  "en": "What!",
   "line": 476,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE11A-053",
   "jp": "くっそう[WK]",
-  "en": "",
+  "en": "Dammit!",
   "line": 478,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE11A-054",
   "jp": "どうした　レナ？[WK]",
-  "en": "",
+  "en": "What's wrong, Rena?",
   "line": 480,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE11A-055",
   "jp": "あ　ごめんなさい[WK]",
-  "en": "",
+  "en": "Oh, I'm sorry.",
   "line": 488,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE11A-056",
   "jp": "私　ボーッとしていて・・・[WK]",
-  "en": "",
+  "en": "I was just lost in thought...",
   "line": 490,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE11A-057",
   "jp": "行きましょう　フィット[WK]",
-  "en": "",
+  "en": "Let's go, Fitt.",
   "line": 492,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  }
 ]

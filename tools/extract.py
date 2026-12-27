@@ -198,6 +198,8 @@ def dump():
                 if old[e["id"]]["jp"] != e["jp"]:
                     sys.exit(f"{e['id']}: its Japanese changed under existing English; move that by hand first")
                 e["en"] = old[e["id"]]["en"]
+            if speaker := old.get(e["id"], {}).get("speaker"):  # set by hand: the disc doesn't name who talks
+                e["speaker"] = speaker
         if lost := [i for i, e in old.items() if e["en"] and i not in {n["id"] for n in entries}]:
             sys.exit(f"{path.name}: would drop the English of {lost}")
         path.parent.mkdir(parents=True, exist_ok=True)

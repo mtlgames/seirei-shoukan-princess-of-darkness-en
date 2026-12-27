@@ -2,817 +2,919 @@
  {
   "id": "VISUAL-00a74",
   "jp": "　　俺の作戦ミスだ",
-  "en": "",
+  "en": "        I made a bad call.",
   "off": 2676,
   "room": 64,
-  "dup": "VISUAL-00a74"
+  "dup": "VISUAL-00a74",
+  "speaker": "Fitt"
  },
  {
   "id": "VISUAL-00ab4",
   "jp": "　　敵が強すぎたんだ",
-  "en": "",
+  "en": "        They were too strong.",
   "off": 2740,
   "room": 64,
-  "dup": "VISUAL-00ab4"
+  "dup": "VISUAL-00ab4",
+  "speaker": "Fitt"
  },
  {
   "id": "VISUAL-00af4",
   "jp": "　　君はがんばってるよ",
-  "en": "",
+  "en": "        You're doing your best.",
   "off": 2804,
   "room": 64,
-  "dup": "VISUAL-00af4"
+  "dup": "VISUAL-00af4",
+  "speaker": "Fitt"
  },
  {
   "id": "VISUAL-00b34",
   "jp": "　　次に期待してるよ",
-  "en": "",
+  "en": "        Get 'em next time.",
   "off": 2868,
   "room": 64,
-  "dup": "VISUAL-00b34"
+  "dup": "VISUAL-00b34",
+  "speaker": "Fitt"
  },
  {
   "id": "VISUAL-00b74",
   "jp": "　　勝手な行動するからだよ",
-  "en": "",
+  "en": "        You acted on your own.",
   "off": 2932,
   "room": 64,
-  "dup": "VISUAL-00b74"
+  "dup": "VISUAL-00b74",
+  "speaker": "Fitt"
  },
  {
   "id": "VISUAL-00bb4",
   "jp": "　　おかげで苦労するよ",
-  "en": "",
+  "en": "        You made it hard on us.",
   "off": 2996,
   "room": 64,
-  "dup": "VISUAL-00bb4"
+  "dup": "VISUAL-00bb4",
+  "speaker": "Fitt"
  },
  {
   "id": "VISUAL-00bf4",
   "jp": "　　こっちこそ助かったよ",
-  "en": "",
+  "en": "        I should thank you!",
   "off": 3060,
   "room": 64,
-  "dup": "VISUAL-00bf4"
+  "dup": "VISUAL-00bf4",
+  "speaker": "Fitt"
  },
  {
   "id": "VISUAL-00c34",
   "jp": "　　無事で良かったよ",
-  "en": "",
+  "en": "        Glad you're safe.",
   "off": 3124,
   "room": 64,
-  "dup": "VISUAL-00c34"
+  "dup": "VISUAL-00c34",
+  "speaker": "Fitt"
  },
  {
   "id": "VISUAL-00c74",
   "jp": "　　お互い様だね",
-  "en": "",
+  "en": "        We're even.",
   "off": 3188,
   "room": 64,
-  "dup": "VISUAL-00c74"
+  "dup": "VISUAL-00c74",
+  "speaker": "Fitt"
  },
  {
   "id": "VISUAL-00cb4",
   "jp": "　　次は助けて貰うよ",
-  "en": "",
+  "en": "        You save me next time.",
   "off": 3252,
   "room": 64,
-  "dup": "VISUAL-00cb4"
+  "dup": "VISUAL-00cb4",
+  "speaker": "Fitt"
  },
  {
   "id": "VISUAL-00cf4",
   "jp": "　　足を引っ張らないでくれよ",
-  "en": "",
+  "en": "        Don't drag us down.",
   "off": 3316,
   "room": 64,
-  "dup": "VISUAL-00cf4"
+  "dup": "VISUAL-00cf4",
+  "speaker": "Fitt"
  },
  {
   "id": "VISUAL-00d34",
   "jp": "　　勝手な行動するなよな",
-  "en": "",
+  "en": "        Don't act on your own.",
   "off": 3380,
   "room": 64,
-  "dup": "VISUAL-00d34"
+  "dup": "VISUAL-00d34",
+  "speaker": "Fitt"
  },
  {
   "id": "VISUAL-00d74",
   "jp": "ゴメン……俺の作戦ミスだ",
-  "en": "",
+  "en": "Sorry... I made a bad call.",
   "off": 3444,
   "room": 64,
-  "dup": "VISUAL-00d74"
+  "dup": "VISUAL-00d74",
+  "speaker": "Fitt"
  },
  {
   "id": "VISUAL-00db4",
   "jp": "しょうがないよ…　　　　　　　敵が強すぎたんだ",
-  "en": "",
+  "en": "There was nothing we could do... They were just too strong.",
   "off": 3508,
   "room": 64,
-  "dup": "VISUAL-00db4"
+  "dup": "VISUAL-00db4",
+  "speaker": "Fitt"
  },
  {
   "id": "VISUAL-00df4",
   "jp": "そんな事ないさ　　　　　　　　君はがんばってるよ",
-  "en": "",
+  "en": "That's not true. You're doing your best.",
   "off": 3572,
   "room": 64,
-  "dup": "VISUAL-00df4"
+  "dup": "VISUAL-00df4",
+  "speaker": "Fitt"
  },
  {
   "id": "VISUAL-00e34",
   "jp": "まあ　次に期待してるよ",
-  "en": "",
+  "en": "Well, I'm counting on you to get 'em next time.",
   "off": 3636,
   "room": 64,
-  "dup": "VISUAL-00e34"
+  "dup": "VISUAL-00e34",
+  "speaker": "Fitt"
  },
  {
   "id": "VISUAL-00e74",
   "jp": "勝手な行動するからだよ",
-  "en": "",
+  "en": "That's because you went off on your own.",
   "off": 3700,
   "room": 64,
-  "dup": "VISUAL-00e74"
+  "dup": "VISUAL-00e74",
+  "speaker": "Fitt"
  },
  {
   "id": "VISUAL-00eb4",
   "jp": "そうだな　おかげで苦労するよ",
-  "en": "",
+  "en": "Yeah, you sure made it hard on the rest of us.",
   "off": 3764,
   "room": 64,
-  "dup": "VISUAL-00eb4"
+  "dup": "VISUAL-00eb4",
+  "speaker": "Fitt"
  },
  {
   "id": "VISUAL-00ef4",
   "jp": "こっちこそ助かったよ",
-  "en": "",
+  "en": "Hey, I'm the one who should be thanking you!",
   "off": 3828,
   "room": 64,
-  "dup": "VISUAL-00ef4"
+  "dup": "VISUAL-00ef4",
+  "speaker": "Fitt"
  },
  {
   "id": "VISUAL-00f34",
   "jp": "無事で良かったよ",
-  "en": "",
+  "en": "I'm just glad you're safe.",
   "off": 3892,
   "room": 64,
-  "dup": "VISUAL-00f34"
+  "dup": "VISUAL-00f34",
+  "speaker": "Fitt"
  },
  {
   "id": "VISUAL-00f74",
   "jp": "助けて貰う事もあるから　　　　お互い様だね",
-  "en": "",
+  "en": "You save me sometimes, too, so we're even.",
   "off": 3956,
   "room": 64,
-  "dup": "VISUAL-00f74"
+  "dup": "VISUAL-00f74",
+  "speaker": "Fitt"
  },
  {
   "id": "VISUAL-00fb4",
   "jp": "そうだな　次は助けて貰うよ",
-  "en": "",
+  "en": "Yeah. Next time, you'll have to save me.",
   "off": 4020,
   "room": 64,
-  "dup": "VISUAL-00fb4"
+  "dup": "VISUAL-00fb4",
+  "speaker": "Fitt"
  },
  {
   "id": "VISUAL-00ff4",
   "jp": "あんまり足を引っ張らないでくれよ",
-  "en": "",
+  "en": "Try not to drag us down so much.",
   "off": 4084,
   "room": 64,
-  "dup": "VISUAL-00ff4"
+  "dup": "VISUAL-00ff4",
+  "speaker": "Fitt"
  },
  {
   "id": "VISUAL-01034",
   "jp": "勝手な行動するなよな",
-  "en": "",
+  "en": "Don't go acting on your own, okay?",
   "off": 4148,
   "room": 64,
-  "dup": "VISUAL-01034"
+  "dup": "VISUAL-01034",
+  "speaker": "Fitt"
  },
  {
   "id": "VISUAL-01074",
   "jp": "フィットの力を見定めるつもりだったのにみっともない所を見せちゃったわね",
-  "en": "",
+  "en": "I was supposed to be the one testing your strength, Fitt, and look how badly I did...",
   "off": 4212,
   "room": 128,
-  "dup": "VISUAL-01074"
+  "dup": "VISUAL-01074",
+  "speaker": "Prim"
  },
  {
   "id": "VISUAL-010f4",
   "jp": "ごめんなさいマスター　　　　　足引っ張っちゃったわね…",
-  "en": "",
+  "en": "I'm sorry, Master... I really dragged you down, didn't I?",
   "off": 4340,
   "room": 128,
-  "dup": "VISUAL-010f4"
+  "dup": "VISUAL-010f4",
+  "speaker": "Prim"
  },
  {
   "id": "VISUAL-01174",
   "jp": "私ったら情けないわね　　　　　あんな奴らにやられちゃうなんて…",
-  "en": "",
+  "en": "I'm so pathetic... To think I was beaten by the likes of them...",
   "off": 4468,
   "room": 128,
-  "dup": "VISUAL-01174"
+  "dup": "VISUAL-01174",
+  "speaker": "Prim"
  },
  {
   "id": "VISUAL-011f4",
   "jp": "私　なんだか足手まといみたいねごめんなさいマスター",
-  "en": "",
+  "en": "I feel like I'm only holding you back. I'm sorry, Master.",
   "off": 4596,
   "room": 128,
-  "dup": "VISUAL-011f4"
+  "dup": "VISUAL-011f4",
+  "speaker": "Prim"
  },
  {
   "id": "VISUAL-01274",
   "jp": "あの程度のやつに負けちゃうなんてちょっと弱すぎね私って…",
-  "en": "",
+  "en": "Losing to someone like that... I'm a little too weak, aren't I...",
   "off": 4724,
   "room": 128,
-  "dup": "VISUAL-01274"
+  "dup": "VISUAL-01274",
+  "speaker": "Prim"
  },
  {
   "id": "VISUAL-012f4",
   "jp": "あの…かばってくれたのね…　　ありがとうフィット",
-  "en": "",
+  "en": "Um... You protected me, didn't you... Thank you, Fitt.",
   "off": 4852,
   "room": 128,
-  "dup": "VISUAL-012f4"
+  "dup": "VISUAL-012f4",
+  "speaker": "Prim"
  },
  {
   "id": "VISUAL-01374",
   "jp": "もう少しで危ない所だったわ　　ありがとうマスター…",
-  "en": "",
+  "en": "That was a close call. Thank you, Master...",
   "off": 4980,
   "room": 128,
-  "dup": "VISUAL-01374"
+  "dup": "VISUAL-01374",
+  "speaker": "Prim"
  },
  {
   "id": "VISUAL-013f4",
   "jp": "ホントはこっちが助けなくちゃダメなのに逆になっちゃったわね",
-  "en": "",
+  "en": "I'm the one who should be saving you, but it ended up the other way around.",
   "off": 5108,
   "room": 128,
-  "dup": "VISUAL-013f4"
+  "dup": "VISUAL-013f4",
+  "speaker": "Prim"
  },
  {
   "id": "VISUAL-01474",
   "jp": "ありがとうマスター　　　　　　助けてくれて…",
-  "en": "",
+  "en": "Thank you, Master, for saving me...",
   "off": 5236,
   "room": 128,
-  "dup": "VISUAL-01474"
+  "dup": "VISUAL-01474",
+  "speaker": "Prim"
  },
  {
   "id": "VISUAL-014f4",
   "jp": "マスターには世話になっちゃったわね　ごめんなさい",
-  "en": "",
+  "en": "You had to look after me, Master. I'm sorry.",
   "off": 5364,
   "room": 128,
-  "dup": "VISUAL-014f4"
+  "dup": "VISUAL-014f4",
+  "speaker": "Prim"
  },
  {
   "id": "VISUAL-01574",
   "jp": "フフフ…気を遣わなくていいのよ優しいのね",
-  "en": "",
+  "en": "Hee hee... You don't have to worry about me. You're so kind.",
   "off": 5492,
   "room": 128,
-  "dup": "VISUAL-01574"
+  "dup": "VISUAL-01574",
+  "speaker": "Prim"
  },
  {
   "id": "VISUAL-015f4",
   "jp": "優しいのね　そう言ってもらえると気が楽になるわ",
-  "en": "",
+  "en": "You're so kind. It makes me feel better to hear you say that.",
   "off": 5620,
   "room": 128,
-  "dup": "VISUAL-015f4"
+  "dup": "VISUAL-015f4",
+  "speaker": "Prim"
  },
  {
   "id": "VISUAL-01674",
   "jp": "マスターって優しいのね…フフフ次はがんばるから",
-  "en": "",
+  "en": "You're so kind, Master... Hee hee. I'll do my best next time.",
   "off": 5748,
   "room": 128,
-  "dup": "VISUAL-01674"
+  "dup": "VISUAL-01674",
+  "speaker": "Prim"
  },
  {
   "id": "VISUAL-016f4",
   "jp": "ええ…ごめんなさいマスター",
-  "en": "",
+  "en": "Yes... I'm sorry, Master.",
   "off": 5876,
   "room": 128,
-  "dup": "VISUAL-016f4"
+  "dup": "VISUAL-016f4",
+  "speaker": "Prim"
  },
  {
   "id": "VISUAL-01774",
   "jp": "分かったわ　今度から気をつけるわね",
-  "en": "",
+  "en": "I understand. I'll be careful from now on.",
   "off": 6004,
   "room": 128,
-  "dup": "VISUAL-01774"
+  "dup": "VISUAL-01774",
+  "speaker": "Prim"
  },
  {
   "id": "VISUAL-017f4",
   "jp": "いいとこ見せるつもりだったのにしょっぱなからみっともない所みせちまったな…",
-  "en": "",
+  "en": "I was gonna show ya how cool I am, and right off the bat I go and make a fool of myself...",
   "off": 6132,
   "room": 128,
-  "dup": "VISUAL-017f4"
+  "dup": "VISUAL-017f4",
+  "speaker": "Shura"
  },
  {
   "id": "VISUAL-01874",
   "jp": "私としたことがあんな奴らにやられちまうなんてな…情けないぜ",
-  "en": "",
+  "en": "Can't believe I let punks like that take me down... That's just pathetic.",
   "off": 6260,
   "room": 128,
-  "dup": "VISUAL-01874"
+  "dup": "VISUAL-01874",
+  "speaker": "Shura"
  },
  {
   "id": "VISUAL-018f4",
   "jp": "すいませんマスター　　　　　　足引っ張って…",
-  "en": "",
+  "en": "Sorry, Master, for draggin' ya down...",
   "off": 6388,
   "room": 128,
-  "dup": "VISUAL-018f4"
+  "dup": "VISUAL-018f4",
+  "speaker": "Shura"
  },
  {
   "id": "VISUAL-01974",
   "jp": "私なんだか足手まといみたいだなすいませんマスター",
-  "en": "",
+  "en": "Feels like I'm nothin' but dead weight. Sorry, Master.",
   "off": 6516,
   "room": 128,
-  "dup": "VISUAL-01974"
+  "dup": "VISUAL-01974",
+  "speaker": "Shura"
  },
  {
   "id": "VISUAL-019f4",
   "jp": "ちくしょう…あの程度のやつに負けちまうなんて…",
-  "en": "",
+  "en": "Dammit... I can't believe I lost to a chump like that...",
   "off": 6644,
   "room": 128,
-  "dup": "VISUAL-019f4"
+  "dup": "VISUAL-019f4",
+  "speaker": "Shura"
  },
  {
   "id": "VISUAL-01a74",
   "jp": "かばってくれたんだな…　　　　ありがとう",
-  "en": "",
+  "en": "You protected me, didn't ya... Thanks.",
   "off": 6772,
   "room": 128,
-  "dup": "VISUAL-01a74"
+  "dup": "VISUAL-01a74",
+  "speaker": "Shura"
  },
  {
   "id": "VISUAL-01af4",
   "jp": "本当ならこっちがマスターを助けなきゃダメなのにあべこべになっちまったな",
-  "en": "",
+  "en": "I'm the one who's supposed to save you, Master, and ya ended up savin' me instead.",
   "off": 6900,
   "room": 128,
-  "dup": "VISUAL-01af4"
+  "dup": "VISUAL-01af4",
+  "speaker": "Shura"
  },
  {
   "id": "VISUAL-01b74",
   "jp": "もう少しで危ない所だったよ　　ありがとうマスター",
-  "en": "",
+  "en": "That was a close one. Thanks, Master...",
   "off": 7028,
   "room": 128,
-  "dup": "VISUAL-01b74"
+  "dup": "VISUAL-01b74",
+  "speaker": "Shura"
  },
  {
   "id": "VISUAL-01bf4",
   "jp": "ありがとうマスター　　　　　　助けてくれて…",
-  "en": "",
+  "en": "Thank you, Master, for saving me...",
   "off": 7156,
   "room": 128,
-  "dup": "VISUAL-01474"
+  "dup": "VISUAL-01474",
+  "speaker": "Prim"
  },
  {
   "id": "VISUAL-01c74",
   "jp": "マスターには世話になってばかりだな…すいません",
-  "en": "",
+  "en": "You're always lookin' out for me, Master... Sorry about that.",
   "off": 7284,
   "room": 128,
-  "dup": "VISUAL-01c74"
+  "dup": "VISUAL-01c74",
+  "speaker": "Shura"
  },
  {
   "id": "VISUAL-01cf4",
   "jp": "優しいんだなマスターは…　　　けど　ありがとう…　　　　　　今度はがんばるよ",
-  "en": "",
+  "en": "You're too nice, Master... Thanks, though... I'll do better next time.",
   "off": 7412,
   "room": 128,
-  "dup": "VISUAL-01cf4"
+  "dup": "VISUAL-01cf4",
+  "speaker": "Shura"
  },
  {
   "id": "VISUAL-01d74",
   "jp": "分かったよマスター　　　　　　今度は気をつけるよ",
-  "en": "",
+  "en": "Got it, Master. I'll watch it next time.",
   "off": 7540,
   "room": 128,
-  "dup": "VISUAL-01d74"
+  "dup": "VISUAL-01d74",
+  "speaker": "Shura"
  },
  {
   "id": "VISUAL-01df4",
   "jp": "マスターって優しいんだな…　　そう言って貰えると助かるよ…",
-  "en": "",
+  "en": "You're so nice, Master... It really helps to hear ya say that...",
   "off": 7668,
   "room": 128,
-  "dup": "VISUAL-01df4"
+  "dup": "VISUAL-01df4",
+  "speaker": "Shura"
  },
  {
   "id": "VISUAL-01e74",
   "jp": "はい…すいませんマスター",
-  "en": "",
+  "en": "Right... Sorry, Master.",
   "off": 7796,
   "room": 128,
-  "dup": "VISUAL-01e74"
+  "dup": "VISUAL-01e74",
+  "speaker": "Shura"
  },
  {
   "id": "VISUAL-01ef4",
   "jp": "気を使わなくていいよマスター　でも…ありがとう",
-  "en": "",
+  "en": "Ya don't have to worry about me, Master. But... thanks.",
   "off": 7924,
   "room": 128,
-  "dup": "VISUAL-01ef4"
+  "dup": "VISUAL-01ef4",
+  "speaker": "Shura"
  },
  {
   "id": "VISUAL-01f74",
   "jp": "私ったらみっともないですわね　いい所を見せるつもりでしたのに…",
-  "en": "",
+  "en": "Oh, how embarrassing... And I had meant to show you my best side...",
   "off": 8052,
   "room": 128,
-  "dup": "VISUAL-01f74"
+  "dup": "VISUAL-01f74",
+  "speaker": "Marm"
  },
  {
   "id": "VISUAL-01ff4",
   "jp": "情けないですわ　あれしきで弱音を吐くなんて…私ったら弱すぎですわ‥‥",
-  "en": "",
+  "en": "How pathetic, to whimper over so little... I am simply far too weak...",
   "off": 8180,
   "room": 128,
-  "dup": "VISUAL-01ff4"
+  "dup": "VISUAL-01ff4",
+  "speaker": "Marm"
  },
  {
   "id": "VISUAL-02074",
   "jp": "あの程度の奴らに　やられるなんて…　情けないですわ",
-  "en": "",
+  "en": "To be beaten by the likes of them... How very pathetic of me.",
   "off": 8308,
   "room": 128,
-  "dup": "VISUAL-02074"
+  "dup": "VISUAL-02074",
+  "speaker": "Marm"
  },
  {
   "id": "VISUAL-020f4",
   "jp": "すみませんわマスター　　　　　足を引っ張ってしまいました…",
-  "en": "",
+  "en": "My apologies, Master. I am afraid I dragged you down...",
   "off": 8436,
   "room": 128,
-  "dup": "VISUAL-020f4"
+  "dup": "VISUAL-020f4",
+  "speaker": "Marm"
  },
  {
   "id": "VISUAL-02174",
   "jp": "私　なんだか足手まといみたいですわねマスター…",
-  "en": "",
+  "en": "It seems I am nothing but a burden to you, Master...",
   "off": 8564,
   "room": 128,
-  "dup": "VISUAL-02174"
+  "dup": "VISUAL-02174",
+  "speaker": "Marm"
  },
  {
   "id": "VISUAL-021f4",
   "jp": "かばってくれたんですわね…　　ありがとうございます",
-  "en": "",
+  "en": "You protected me, did you not... Thank you ever so much.",
   "off": 8692,
   "room": 128,
-  "dup": "VISUAL-021f4"
+  "dup": "VISUAL-021f4",
+  "speaker": "Marm"
  },
  {
   "id": "VISUAL-02274",
   "jp": "本来なら　こちらがマスターをお助けしなくてはいけないのに反対になってしまいましたわ",
-  "en": "",
+  "en": "By rights, I should be the one saving you, Master, yet it was quite the reverse.",
   "off": 8820,
   "room": 128,
-  "dup": "VISUAL-02274"
+  "dup": "VISUAL-02274",
+  "speaker": "Marm"
  },
  {
   "id": "VISUAL-022f4",
   "jp": "ありがとうございますマスター　もう少しで危ない所でしたわ",
-  "en": "",
+  "en": "Thank you ever so much, Master. That was a very close call.",
   "off": 8948,
   "room": 128,
-  "dup": "VISUAL-022f4"
+  "dup": "VISUAL-022f4",
+  "speaker": "Marm"
  },
  {
   "id": "VISUAL-02374",
   "jp": "マスターにはお世話になってばかりですわね…　　　　　　　　　　すみません",
-  "en": "",
+  "en": "You are forever taking care of me, Master... My apologies.",
   "off": 9076,
   "room": 128,
-  "dup": "VISUAL-02374"
+  "dup": "VISUAL-02374",
+  "speaker": "Marm"
  },
  {
   "id": "VISUAL-023f4",
   "jp": "マスターに助けて頂けるなんて感激です…　　　　　　　　　　　私　嬉しいですわ…",
-  "en": "",
+  "en": "To be saved by you, Master... I am deeply moved... I am so happy...",
   "off": 9204,
   "room": 128,
-  "dup": "VISUAL-023f4"
+  "dup": "VISUAL-023f4",
+  "speaker": "Marm"
  },
  {
   "id": "VISUAL-02474",
   "jp": "優しいんですわね　素敵ですわ　マスター",
-  "en": "",
+  "en": "You are so kind. How wonderful you are, Master.",
   "off": 9332,
   "room": 128,
-  "dup": "VISUAL-02474"
+  "dup": "VISUAL-02474",
+  "speaker": "Marm"
  },
  {
   "id": "VISUAL-024f4",
   "jp": "マスターにそう言って頂けると　気が楽になりますわ…",
-  "en": "",
+  "en": "Hearing you say that puts my heart at ease, Master...",
   "off": 9460,
   "room": 128,
-  "dup": "VISUAL-024f4"
+  "dup": "VISUAL-024f4",
+  "speaker": "Marm"
  },
  {
   "id": "VISUAL-02574",
   "jp": "気を使わなくもていいですわ　　マスター　でも…うれしいです",
-  "en": "",
+  "en": "You need not worry about me, Master. But... it does make me happy.",
   "off": 9588,
   "room": 128,
-  "dup": "VISUAL-02574"
+  "dup": "VISUAL-02574",
+  "speaker": "Marm"
  },
  {
   "id": "VISUAL-025f4",
   "jp": "分かりましたマスター　　　　　今度は気をつけますわ",
-  "en": "",
+  "en": "I understand, Master. I shall be careful from now on.",
   "off": 9716,
   "room": 128,
-  "dup": "VISUAL-025f4"
+  "dup": "VISUAL-025f4",
+  "speaker": "Marm"
  },
  {
   "id": "VISUAL-02674",
   "jp": "すみませんマスター　　　　　　次はがんばりますわ",
-  "en": "",
+  "en": "My apologies, Master. I shall do my best next time.",
   "off": 9844,
   "room": 128,
-  "dup": "VISUAL-02674"
+  "dup": "VISUAL-02674",
+  "speaker": "Marm"
  },
  {
   "id": "VISUAL-026f4",
   "jp": "私ってダメな精霊ですよね　　　全然いいとこなくって…",
-  "en": "",
+  "en": "I'm a really bad spirit, aren't I... I'm no good at anything...",
   "off": 9972,
   "room": 128,
-  "dup": "VISUAL-026f4"
+  "dup": "VISUAL-026f4",
+  "speaker": "Silk"
  },
  {
   "id": "VISUAL-02774",
   "jp": "私　情けないですよね…　　　　あんなに簡単に弱音を吐くなんて…",
-  "en": "",
+  "en": "I'm so pathetic, aren't I... I started complaining right away...",
   "off": 10100,
   "room": 128,
-  "dup": "VISUAL-02774"
+  "dup": "VISUAL-02774",
+  "speaker": "Silk"
  },
  {
   "id": "VISUAL-027f4",
   "jp": "あれくらいでやられるなんて…　情けないですよね",
-  "en": "",
+  "en": "Getting beaten by something like that... I'm pathetic, aren't I...",
   "off": 10228,
   "room": 128,
-  "dup": "VISUAL-027f4"
+  "dup": "VISUAL-027f4",
+  "speaker": "Silk"
  },
  {
   "id": "VISUAL-02874",
   "jp": "私足…引っ張ってばかりですね…すみませんマスター",
-  "en": "",
+  "en": "I'm... always dragging you down... I'm sorry, Master...",
   "off": 10356,
   "room": 128,
-  "dup": "VISUAL-02874"
+  "dup": "VISUAL-02874",
+  "speaker": "Silk"
  },
  {
   "id": "VISUAL-028f4",
   "jp": "すみませんマスター…　　　　　私　足手まといですよね…",
-  "en": "",
+  "en": "I'm sorry, Master... I'm just in the way, aren't I...",
   "off": 10484,
   "room": 128,
-  "dup": "VISUAL-028f4"
+  "dup": "VISUAL-028f4",
+  "speaker": "Silk"
  },
  {
   "id": "VISUAL-02974",
   "jp": "あの…マスター…私の事　助けてくれたんですね…ありがとうございます……",
-  "en": "",
+  "en": "Um... Master... You saved me, didn't you... Th-Thank you...",
   "off": 10612,
   "room": 128,
-  "dup": "VISUAL-02974"
+  "dup": "VISUAL-02974",
+  "speaker": "Silk"
  },
  {
   "id": "VISUAL-029f4",
   "jp": "かばってくれたんですねマスターあの…ありがとうございます",
-  "en": "",
+  "en": "You protected me, didn't you, Master... Um... thank you very much.",
   "off": 10740,
   "room": 128,
-  "dup": "VISUAL-029f4"
+  "dup": "VISUAL-029f4",
+  "speaker": "Silk"
  },
  {
   "id": "VISUAL-02a74",
   "jp": "本当なら　こっちがマスターを助ける方なのに反対になっちゃって…",
-  "en": "",
+  "en": "I'm really supposed to be the one saving you, Master, but it got all turned around...",
   "off": 10868,
   "room": 128,
-  "dup": "VISUAL-02a74"
+  "dup": "VISUAL-02a74",
+  "speaker": "Silk"
  },
  {
   "id": "VISUAL-02af4",
   "jp": "あの…ありがとうございますマスター　もう少しで危ない所でした",
-  "en": "",
+  "en": "Um... Thank you very much, Master. That was really close.",
   "off": 10996,
   "room": 128,
-  "dup": "VISUAL-02af4"
+  "dup": "VISUAL-02af4",
+  "speaker": "Silk"
  },
  {
   "id": "VISUAL-02b74",
   "jp": "なんだかお世話になってばかりですね…すみませんマスター",
-  "en": "",
+  "en": "It feels like you're always taking care of me... I'm sorry, Master.",
   "off": 11124,
   "room": 128,
-  "dup": "VISUAL-02b74"
+  "dup": "VISUAL-02b74",
+  "speaker": "Silk"
  },
  {
   "id": "VISUAL-02bf4",
   "jp": "マスターって良い人なんですね…次はがんばります",
-  "en": "",
+  "en": "You're such a good person, Master... I'll do my best next time!",
   "off": 11252,
   "room": 128,
-  "dup": "VISUAL-02bf4"
+  "dup": "VISUAL-02bf4",
+  "speaker": "Silk"
  },
  {
   "id": "VISUAL-02c74",
   "jp": "マスターにそう言って貰えると　気が楽になります…",
-  "en": "",
+  "en": "It makes me feel better when you say that, Master...",
   "off": 11380,
   "room": 128,
-  "dup": "VISUAL-02c74"
+  "dup": "VISUAL-02c74",
+  "speaker": "Silk"
  },
  {
   "id": "VISUAL-02cf4",
   "jp": "そんなに気を使わないで下さい　マスター　でも…うれしいです",
-  "en": "",
+  "en": "Please don't worry about me so much, Master. But... it makes me happy.",
   "off": 11508,
   "room": 128,
-  "dup": "VISUAL-02cf4"
+  "dup": "VISUAL-02cf4",
+  "speaker": "Silk"
  },
  {
   "id": "VISUAL-02d74",
   "jp": "すみませんマスター　　　　　　次はがんばりますから",
-  "en": "",
+  "en": "I'm sorry, Master. I'll do my best next time!",
   "off": 11636,
   "room": 128,
-  "dup": "VISUAL-02d74"
+  "dup": "VISUAL-02d74",
+  "speaker": "Silk"
  },
  {
   "id": "VISUAL-02df4",
   "jp": "分かりました　　　　　　　　　今度は気をつけますから",
-  "en": "",
+  "en": "Okay. I'll be more careful from now on.",
   "off": 11764,
   "room": 128,
-  "dup": "VISUAL-02df4"
+  "dup": "VISUAL-02df4",
+  "speaker": "Silk"
  },
  {
   "id": "VISUAL-02e74",
   "jp": "あの程度の相手に遅れを取るなんて弁解のしようが有りません",
-  "en": "",
+  "en": "To be bested by an opponent of that level... I have no excuse.",
   "off": 11892,
   "room": 128,
-  "dup": "VISUAL-02e74"
+  "dup": "VISUAL-02e74",
+  "speaker": "Gaia"
  },
  {
   "id": "VISUAL-02ef4",
   "jp": "全く戦力になれず　不甲斐ない所を見せてしまいました…",
-  "en": "",
+  "en": "I was of no use in battle at all. I have disgraced myself...",
   "off": 12020,
   "room": 128,
-  "dup": "VISUAL-02ef4"
+  "dup": "VISUAL-02ef4",
+  "speaker": "Gaia"
  },
  {
   "id": "VISUAL-02f74",
   "jp": "私の力不足でマスターにご迷惑をお掛けしました",
-  "en": "",
+  "en": "My lack of strength has caused you trouble, Master.",
   "off": 12148,
   "room": 128,
-  "dup": "VISUAL-02f74"
+  "dup": "VISUAL-02f74",
+  "speaker": "Gaia"
  },
  {
   "id": "VISUAL-02ff4",
   "jp": "申し訳有りませんマスター　　　足を引っ張ってしまいました",
-  "en": "",
+  "en": "My deepest apologies, Master. I have dragged you down.",
   "off": 12276,
   "room": 128,
-  "dup": "VISUAL-02ff4"
+  "dup": "VISUAL-02ff4",
+  "speaker": "Gaia"
  },
  {
   "id": "VISUAL-03074",
   "jp": "私は　どうやら足手まといのようです　申し訳有りませんマスター",
-  "en": "",
+  "en": "It would seem I am a burden to you. My deepest apologies, Master.",
   "off": 12404,
   "room": 128,
-  "dup": "VISUAL-03074"
+  "dup": "VISUAL-03074",
+  "speaker": "Gaia"
  },
  {
   "id": "VISUAL-030f4",
   "jp": "本来なら私がマスターをお助けするはずだったんですが逆になってしまいました……",
-  "en": "",
+  "en": "I should have been the one to save you, Master, yet you saved me instead...",
   "off": 12532,
   "room": 128,
-  "dup": "VISUAL-030f4"
+  "dup": "VISUAL-030f4",
+  "speaker": "Gaia"
  },
  {
   "id": "VISUAL-03174",
   "jp": "私をかばってくれたんですね…　申し訳有りません",
-  "en": "",
+  "en": "You protected me, did you not... My deepest apologies.",
   "off": 12660,
   "room": 128,
-  "dup": "VISUAL-03174"
+  "dup": "VISUAL-03174",
+  "speaker": "Gaia"
  },
  {
   "id": "VISUAL-031f4",
   "jp": "もう少しで危ない所でした　　　ありがとうございます",
-  "en": "",
+  "en": "That was very nearly the end of me. Thank you.",
   "off": 12788,
   "room": 128,
-  "dup": "VISUAL-031f4"
+  "dup": "VISUAL-031f4",
+  "speaker": "Gaia"
  },
  {
   "id": "VISUAL-03274",
   "jp": "ありがとうございますマスター　助けて頂いて…",
-  "en": "",
+  "en": "Thank you, Master, for saving me...",
   "off": 12916,
   "room": 128,
-  "dup": "VISUAL-03274"
+  "dup": "VISUAL-03274",
+  "speaker": "Gaia"
  },
  {
   "id": "VISUAL-032f4",
   "jp": "マスターにはお世話になってばかりで　申し訳有りません",
-  "en": "",
+  "en": "I am always in your care, Master. My deepest apologies.",
   "off": 13044,
   "room": 128,
-  "dup": "VISUAL-032f4"
+  "dup": "VISUAL-032f4",
+  "speaker": "Gaia"
  },
  {
   "id": "VISUAL-03374",
   "jp": "精霊思いなのですね　マスター…ありがとうございます",
-  "en": "",
+  "en": "You care for your spirits a great deal, Master... Thank you.",
   "off": 13172,
   "room": 128,
-  "dup": "VISUAL-03374"
+  "dup": "VISUAL-03374",
+  "speaker": "Gaia"
  },
  {
   "id": "VISUAL-033f4",
   "jp": "マスターにそう言って頂けると　助かります",
-  "en": "",
+  "en": "It is a relief to hear you say so, Master.",
   "off": 13300,
   "room": 128,
-  "dup": "VISUAL-033f4"
+  "dup": "VISUAL-033f4",
+  "speaker": "Gaia"
  },
  {
   "id": "VISUAL-03474",
   "jp": "そう　気を使わないで下さい…　ですが…ありがとうございます",
-  "en": "",
+  "en": "Please, do not trouble yourself over me... However... thank you.",
   "off": 13428,
   "room": 128,
-  "dup": "VISUAL-03474"
+  "dup": "VISUAL-03474",
+  "speaker": "Gaia"
  },
  {
   "id": "VISUAL-034f4",
   "jp": "申し訳ありませんマスター　　　以後注意します",
-  "en": "",
+  "en": "My deepest apologies, Master. I will be careful from now on.",
   "off": 13556,
   "room": 128,
-  "dup": "VISUAL-034f4"
+  "dup": "VISUAL-034f4",
+  "speaker": "Gaia"
  },
  {
   "id": "VISUAL-03574",
   "jp": "はい…次からは尽力を尽くします",
-  "en": "",
+  "en": "Yes... From now on, I shall spare no effort.",
   "off": 13684,
   "room": 128,
-  "dup": "VISUAL-03574"
+  "dup": "VISUAL-03574",
+  "speaker": "Gaia"
  },
  {
   "id": "VISUAL-039f8",
   "jp": "何て言おう？　　　　",
-  "en": "",
+  "en": "What to say?",
   "off": 14840,
   "room": 24,
-  "dup": "VISUAL-039f8"
+  "dup": "VISUAL-039f8",
+  "speaker": "Fitt"
  },
  {
   "id": "VISUAL-03a10",
   "jp": "何て言おう？[n]%s[n]%s",
-  "en": "",
+  "en": "What to say?[n]%s[n]%s",
   "off": 14864,
   "room": 20,
-  "dup": "VISUAL-03a10"
+  "dup": "VISUAL-03a10",
+  "speaker": "Fitt"
  },
  {
   "id": "VISUAL-03a24",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "......",
   "off": 14884,
   "room": 16,
-  "dup": "VISUAL-03a24"
+  "dup": "VISUAL-03a24",
+  "speaker": "Fitt"
  }
 ]

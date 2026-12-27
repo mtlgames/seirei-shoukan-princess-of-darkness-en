@@ -2,1107 +2,1264 @@
  {
   "id": "PROLOGUE-001",
   "jp": "王様！　お喜び下さい[n]お世継ぎが誕生なされました[WK]",
-  "en": "",
+  "en": "Your Majesty! Rejoice! You have an heir!",
   "line": 106,
-  "count": 2
+  "count": 2,
+  "speaker": "Soldier"
  },
  {
   "id": "PROLOGUE-002",
   "jp": "おお　そうか！[WK]",
-  "en": "",
+  "en": "Ohh! Is that so!",
   "line": 115,
-  "count": 1
+  "count": 1,
+  "speaker": "King"
  },
  {
   "id": "PROLOGUE-003",
   "jp": "元気な双子の[n]男の子と女の子でございます[WK]",
-  "en": "",
+  "en": "Healthy twins, Your Majesty. A boy and a girl.",
   "line": 122,
-  "count": 2
+  "count": 2,
+  "speaker": "Soldier"
  },
  {
   "id": "PROLOGUE-004",
   "jp": "さ　王妃様がお待ちです[n]どうぞこちらへ・・・[WK]",
-  "en": "",
+  "en": "Come, the Queen is waiting. This way, please...",
   "line": 125,
-  "count": 2
+  "count": 2,
+  "speaker": "Soldier"
  },
  {
   "id": "PROLOGUE-005",
   "jp": "う　うむ[WK]",
-  "en": "",
+  "en": "Y-Yes, of course.",
   "line": 134,
-  "count": 1
+  "count": 1,
+  "speaker": "King"
  },
  {
   "id": "PROLOGUE-006",
   "jp": "よくやったな[WK]",
-  "en": "",
+  "en": "You did well, my dear.",
   "line": 154,
-  "count": 1
+  "count": 1,
+  "speaker": "King"
  },
  {
   "id": "PROLOGUE-007",
   "jp": "それにしても[n]王子と王女を[n]いっぺんにとは・・・[n]たいしたものだ[WK]",
-  "en": "",
+  "en": "And to think, a prince and a princess, both at once... Quite the feat!",
   "line": 156,
-  "count": 4
+  "count": 4,
+  "speaker": "King"
  },
  {
   "id": "PROLOGUE-008",
   "jp": "それにとても強い光の力を感じる[n]これでこの世界も安泰だな[WK]",
-  "en": "",
+  "en": "I sense a powerful light in them, too. With this, our world's future is secure.",
   "line": 161,
-  "count": 2
+  "count": 2,
+  "speaker": "King"
  },
  {
   "id": "PROLOGUE-009",
   "jp": "あっはっはっは・・・[WK]",
-  "en": "",
+  "en": "Ha ha ha ha...",
   "line": 164,
-  "count": 1
+  "count": 1,
+  "speaker": "King"
  },
  {
   "id": "PROLOGUE-010",
   "jp": "はい・・・ありがとうございます[n]私もうれしく思います[WK]",
-  "en": "",
+  "en": "Yes... Thank you, my dear. I'm so very happy.",
   "line": 171,
-  "count": 2
+  "count": 2,
+  "speaker": "Queen"
  },
  {
   "id": "PROLOGUE-011",
   "jp": "ところで王様[n]名前は決めておいでですか？[WK]",
-  "en": "",
+  "en": "Tell me, Your Majesty, have you decided on their names?",
   "line": 174,
-  "count": 2
+  "count": 2,
+  "speaker": "Queen"
  },
  {
   "id": "PROLOGUE-012",
   "jp": "うむ　もうきめておる[WK]",
-  "en": "",
+  "en": "Mm. That I have.",
   "line": 182,
-  "count": 1
+  "count": 1,
+  "speaker": "King"
  },
  {
   "id": "PROLOGUE-013",
   "jp": "男の子には　フィット[n]女の子には　レナ[n]どうじゃ？[WK]",
-  "en": "",
+  "en": "Fitt for the boy, and Rena for the girl. What say you?",
   "line": 184,
-  "count": 3
+  "count": 3,
+  "speaker": "King"
  },
  {
   "id": "PROLOGUE-014",
   "jp": "素敵な名前でございます[WK]",
-  "en": "",
+  "en": "Those are lovely names.",
   "line": 193,
-  "count": 1
+  "count": 1,
+  "speaker": "Queen"
  },
  {
   "id": "PROLOGUE-015",
   "jp": "この子達　健やかに[n]育ってくれるといいのですが[WK]",
-  "en": "",
+  "en": "I do hope the two of them grow up healthy and strong.",
   "line": 195,
-  "count": 2
+  "count": 2,
+  "speaker": "Queen"
  },
  {
   "id": "PROLOGUE-016",
   "jp": "そうだな[WK]",
-  "en": "",
+  "en": "As do I.",
   "line": 203,
-  "count": 1
+  "count": 1,
+  "speaker": "King"
  },
  {
   "id": "PROLOGUE-017",
   "jp": "ともあれ[n]よくがんばってくれたな[WK]",
-  "en": "",
+  "en": "But for now, my dear... you truly did well.",
   "line": 205,
-  "count": 2
+  "count": 2,
+  "speaker": "King"
  },
  {
   "id": "PROLOGUE-018",
   "jp": "魔王ザザン[n]申し上げます[WK]",
-  "en": "",
+  "en": "Demon King Zazan, I bring news.",
   "line": 294,
-  "count": 2
+  "count": 2,
+  "speaker": "Gelg"
  },
  {
   "id": "PROLOGUE-019",
   "jp": "ゲルグか　何事だ[WK]",
-  "en": "",
+  "en": "Gelg, is it? What has happened?",
   "line": 300,
-  "count": 1
+  "count": 1,
+  "speaker": "Zazan"
  },
  {
   "id": "PROLOGUE-020",
   "jp": "光の一族の王に世継ぎが[n]生まれました[WK]",
-  "en": "",
+  "en": "The king of the Clan of Light has an heir.",
   "line": 326,
-  "count": 2
+  "count": 2,
+  "speaker": "Gelg"
  },
  {
   "id": "PROLOGUE-021",
   "jp": "男女の双生児で今までにない[n]すごい光の力を感じます[WK]",
-  "en": "",
+  "en": "Twins, a boy and a girl. I sense in them a power of light like none before.",
   "line": 329,
-  "count": 2
+  "count": 2,
+  "speaker": "Gelg"
  },
  {
   "id": "PROLOGUE-022",
   "jp": "このまま　あの子供達が[n]成人したら光の力が増し[n]闇の世界を脅かす存在になるかもしれません[WK]",
-  "en": "",
+  "en": "If those children reach adulthood, the light will grow stronger. They may come to threaten our world of darkness.",
   "line": 332,
-  "count": 3
+  "count": 3,
+  "speaker": "Gelg"
  },
  {
   "id": "PROLOGUE-023",
   "jp": "いかがいたしましょう[WK]",
-  "en": "",
+  "en": "What are your orders?",
   "line": 336,
-  "count": 1
+  "count": 1,
+  "speaker": "Gelg"
  },
  {
   "id": "PROLOGUE-024",
   "jp": "ムウ・・・そうか・・・[WK]",
-  "en": "",
+  "en": "Hmm... So that is how it stands...",
   "line": 343,
-  "count": 1
+  "count": 1,
+  "speaker": "Zazan"
  },
  {
   "id": "PROLOGUE-025",
   "jp": "だが案ずる事はない　ゲルグよ[WK]",
-  "en": "",
+  "en": "But there is no cause for concern, Gelg.",
   "line": 345,
-  "count": 1
+  "count": 1,
+  "speaker": "Zazan"
  },
  {
   "id": "PROLOGUE-026",
   "jp": "より強い光は　より強い影を生む[WK]",
-  "en": "",
+  "en": "A stronger light casts a stronger shadow.",
   "line": 347,
-  "count": 1
+  "count": 1,
+  "speaker": "Zazan"
  },
  {
   "id": "PROLOGUE-027",
   "jp": "それだけ魔の力も増すという事だ[WK]",
-  "en": "",
+  "en": "It means only that our own power will grow in equal measure.",
   "line": 349,
-  "count": 1
+  "count": 1,
+  "speaker": "Zazan"
  },
  {
   "id": "PROLOGUE-028",
   "jp": "見よ　先程からのこの[n]わしの力の高ぶりよう・・・[WK]",
-  "en": "",
+  "en": "Behold! See how my own power has been surging all this while...",
   "line": 351,
-  "count": 2
+  "count": 2,
+  "speaker": "Zazan"
  },
  {
   "id": "PROLOGUE-029",
   "jp": "これで我が[n]『闇の一族』の野望・・・[WK]",
-  "en": "",
+  "en": "Now the great ambition of our Clan of Darkness...",
   "line": 354,
-  "count": 2
+  "count": 2,
+  "speaker": "Zazan"
  },
  {
   "id": "PROLOGUE-030",
   "jp": "全ての世界を無に帰す事が[n]できるというものだ[WK]",
-  "en": "",
+  "en": "...to return every world to nothingness can at last be fulfilled.",
   "line": 357,
-  "count": 2
+  "count": 2,
+  "speaker": "Zazan"
  },
  {
   "id": "PROLOGUE-031",
   "jp": "形あるものは　いつかは[n]壊れて消えてしまうものを[n]いつまでもそれに逆らって[n]形を残そうとあがく[n]愚かな人間ども[WK]",
-  "en": "",
+  "en": "All that has form must one day break and vanish. Yet those foolish humans forever struggle to preserve it.",
   "line": 360,
-  "count": 5
+  "count": 5,
+  "speaker": "Zazan"
  },
  {
   "id": "PROLOGUE-032",
   "jp": "無から生まれたものは[n]やがて無に帰る[WK]",
-  "en": "",
+  "en": "What was born of nothing must in time return to nothing.",
   "line": 366,
-  "count": 2
+  "count": 2,
+  "speaker": "Zazan"
  },
  {
   "id": "PROLOGUE-033",
   "jp": "世界の究極の姿が『無の混沌』[n]だという事がまだ解らんのか[WK]",
-  "en": "",
+  "en": "Do they still not see that the world's ultimate form is the Chaos of Nothingness?",
   "line": 369,
-  "count": 2
+  "count": 2,
+  "speaker": "Zazan"
  },
  {
   "id": "PROLOGUE-034",
   "jp": "『光の一族』め・・・・[WK]",
-  "en": "",
+  "en": "Curse you, Clan of Light...",
   "line": 372,
-  "count": 1
+  "count": 1,
+  "speaker": "Zazan"
  },
  {
   "id": "PROLOGUE-035",
   "jp": "所詮　光と闇は[n]合いまみえぬものか・・・[WK]",
-  "en": "",
+  "en": "Light and darkness were never meant to meet, it seems...",
   "line": 374,
-  "count": 2
+  "count": 2,
+  "speaker": "Zazan"
  },
  {
   "id": "PROLOGUE-036",
   "jp": "ゲルグよ・・・[WK]",
-  "en": "",
+  "en": "Gelg...",
   "line": 377,
-  "count": 1
+  "count": 1,
+  "speaker": "Zazan"
  },
  {
   "id": "PROLOGUE-037",
   "jp": "光の一族が　力を手にする前に[n]人間どもの魔法の力を[n]全て吸い尽くしてくるのだ[WK]",
-  "en": "",
+  "en": "Before the Clan of Light can seize that power, go and drain the humans of every last drop of their magic.",
   "line": 379,
-  "count": 3
+  "count": 3,
+  "speaker": "Zazan"
  },
  {
   "id": "PROLOGUE-038",
   "jp": "そして王族は　全て葬り去れ！[WK]",
-  "en": "",
+  "en": "And bury the royal family! Every one of them!",
   "line": 383,
-  "count": 1
+  "count": 1,
+  "speaker": "Zazan"
  },
  {
   "id": "PROLOGUE-039",
   "jp": "ハッ[WK]",
-  "en": "",
+  "en": "Yes, my lord!",
   "line": 390,
-  "count": 1
+  "count": 1,
+  "speaker": "Gelg"
  },
  {
   "id": "PROLOGUE-040",
   "jp": "はっはっはっ[WK]",
-  "en": "",
+  "en": "Hah hah hah!",
   "line": 397,
-  "count": 1
+  "count": 1,
+  "speaker": "Zazan"
  },
  {
   "id": "PROLOGUE-041",
   "jp": "これからは永遠に『無』が[n]世界を支配するのだ・・・[WK]",
-  "en": "",
+  "en": "From this day on, nothingness shall rule the world for all eternity...",
   "line": 399,
-  "count": 2
+  "count": 2,
+  "speaker": "Zazan"
  },
  {
   "id": "PROLOGUE-042",
   "jp": "原始の頃のように・・・[WK]",
-  "en": "",
+  "en": "...just as it did in the primordial age...",
   "line": 402,
-  "count": 1
+  "count": 1,
+  "speaker": "Zazan"
  },
  {
   "id": "PROLOGUE-043",
   "jp": "王様　大変です！[WK]",
-  "en": "",
+  "en": "Your Majesty! Terrible news!",
   "line": 442,
-  "count": 1
+  "count": 1,
+  "speaker": "Soldier"
  },
  {
   "id": "PROLOGUE-044",
   "jp": "どうした[WK]",
-  "en": "",
+  "en": "What is it?",
   "line": 497,
-  "count": 1
+  "count": 1,
+  "speaker": "King"
  },
  {
   "id": "PROLOGUE-045",
   "jp": "ハッ　この世界に『闇の一族』が攻めてまいりました[WK]",
-  "en": "",
+  "en": "Sire! The Clan of Darkness has invaded our world!",
   "line": 504,
-  "count": 1
+  "count": 1,
+  "speaker": "Soldier"
  },
  {
   "id": "PROLOGUE-046",
   "jp": "ものすごい数でこの城に[n]向かっています[WK]",
-  "en": "",
+  "en": "They're marching on this castle in enormous numbers!",
   "line": 507,
-  "count": 2
+  "count": 2,
+  "speaker": "Soldier"
  },
  {
   "id": "PROLOGUE-047",
   "jp": "なに　それは本当か！[WK]",
-  "en": "",
+  "en": "What? Is this true!?",
   "line": 515,
-  "count": 1
+  "count": 1,
+  "speaker": "King"
  },
  {
   "id": "PROLOGUE-048",
   "jp": "ううむ　あの魔王が・・・[WK]",
-  "en": "",
+  "en": "Hmm... So the Demon King...",
   "line": 522,
-  "count": 1
+  "count": 1,
+  "speaker": "King"
  },
  {
   "id": "PROLOGUE-049",
   "jp": "とうとう動きだしおったか[WK]",
-  "en": "",
+  "en": "...has made his move at last.",
   "line": 524,
-  "count": 1
+  "count": 1,
+  "speaker": "King"
  },
  {
   "id": "PROLOGUE-050",
   "jp": "王様　西の城壁が破られました[WK]",
-  "en": "",
+  "en": "Your Majesty, the western wall has been breached!",
   "line": 531,
-  "count": 1
+  "count": 1,
+  "speaker": "Soldier"
  },
  {
   "id": "PROLOGUE-051",
   "jp": "この町ももうだめです[n]どうか御逃げ下さい[WK]",
-  "en": "",
+  "en": "The town is lost as well! Please, you must flee!",
   "line": 533,
-  "count": 2
+  "count": 2,
+  "speaker": "Soldier"
  },
  {
   "id": "PROLOGUE-052",
   "jp": "私はここから動くことはできん[WK]",
-  "en": "",
+  "en": "I cannot leave this place.",
   "line": 541,
-  "count": 1
+  "count": 1,
+  "speaker": "King"
  },
  {
   "id": "PROLOGUE-053",
   "jp": "私がここを去れば[n]魔族は更に力を増し[n]この町はおろかこの世界まで[n]消滅してしまうだろう・・・[WK]",
-  "en": "",
+  "en": "If I go, the demons will only grow stronger. Not just this town, but the whole world would be wiped out...",
   "line": 543,
-  "count": 4
+  "count": 4,
+  "speaker": "King"
  },
  {
   "id": "PROLOGUE-054",
   "jp": "それに闇の力に対抗できるのは[n]私しかいない[WK]",
-  "en": "",
+  "en": "And I alone can stand against the power of darkness.",
   "line": 548,
-  "count": 2
+  "count": 2,
+  "speaker": "King"
  },
  {
   "id": "PROLOGUE-055",
   "jp": "ここは私が食い止める[WK]",
-  "en": "",
+  "en": "I will hold them here.",
   "line": 551,
-  "count": 1
+  "count": 1,
+  "speaker": "King"
  },
  {
   "id": "PROLOGUE-056",
   "jp": "その隙に皆を避難させるのだ[WK]",
-  "en": "",
+  "en": "Use that time to get everyone to safety.",
   "line": 553,
-  "count": 1
+  "count": 1,
+  "speaker": "King"
  },
  {
   "id": "PROLOGUE-057",
   "jp": "王様・・・私も残ります[WK]",
-  "en": "",
+  "en": "Your Majesty... I am staying, too.",
   "line": 560,
-  "count": 1
+  "count": 1,
+  "speaker": "Queen"
  },
  {
   "id": "PROLOGUE-058",
   "jp": "私もこの世界の王妃[n]この世界の行く末を共に[n]見守ります[WK]",
-  "en": "",
+  "en": "I am the Queen of this world. I will watch over its fate at your side.",
   "line": 562,
-  "count": 3
+  "count": 3,
+  "speaker": "Queen"
  },
  {
   "id": "PROLOGUE-059",
   "jp": "ただ・・・[n]この子達には未来が欲しい[WK]",
-  "en": "",
+  "en": "But... I want these children to have a future.",
   "line": 566,
-  "count": 2
+  "count": 2,
+  "speaker": "Queen"
  },
  {
   "id": "PROLOGUE-060",
   "jp": "どうかこの子達を安全な所まで[n]連れていって上げて下さい[WK]",
-  "en": "",
+  "en": "Please, I beg you, take them somewhere safe.",
   "line": 569,
-  "count": 2
+  "count": 2,
+  "speaker": "Queen"
  },
  {
   "id": "PROLOGUE-061",
   "jp": "ハッ[n]命に代えましてもお守りいたします[WK]",
-  "en": "",
+  "en": "Yes, Your Majesty! I will protect them with my life!",
   "line": 577,
-  "count": 2
+  "count": 2,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-062",
   "jp": "何としてもこの子達を[n]安全なところまで・・・[WK]",
-  "en": "",
+  "en": "I have to get these children somewhere safe, no matter what...",
   "line": 681,
-  "count": 2
+  "count": 2,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-063",
   "jp": "はっ！[WK]",
-  "en": "",
+  "en": "Huh!?",
   "line": 684,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-064",
   "jp": "ギギッ[WK]",
-  "en": "",
+  "en": "Gih-gih!",
   "line": 699,
-  "count": 1
+  "count": 1,
+  "speaker": "Demon"
  },
  {
   "id": "PROLOGUE-065",
   "jp": "まだ人間が残っているようだな[WK]",
-  "en": "",
+  "en": "Looks like there's still a human left.",
   "line": 701,
-  "count": 1
+  "count": 1,
+  "speaker": "Demon"
  },
  {
   "id": "PROLOGUE-066",
   "jp": "クッ　魔族か・・・[WK]",
-  "en": "",
+  "en": "Tch... Demons!",
   "line": 708,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-067",
   "jp": "おい　お前　その子供達を渡せ[WK]",
-  "en": "",
+  "en": "Hey, you! Hand over those children.",
   "line": 715,
-  "count": 1
+  "count": 1,
+  "speaker": "Demon"
  },
  {
   "id": "PROLOGUE-068",
   "jp": "子供の方が魔力を得るのに[n]都合がいいからな・・・[WK]",
-  "en": "",
+  "en": "It's easier to get magic out of kids, see...",
   "line": 717,
-  "count": 2
+  "count": 2,
+  "speaker": "Demon"
  },
  {
   "id": "PROLOGUE-069",
   "jp": "馬鹿な！[n]だれが魔族なんかに渡すものか[WK]",
-  "en": "",
+  "en": "Don't be absurd! Who would ever hand them over to a demon!?",
   "line": 725,
-  "count": 2
+  "count": 2,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-070",
   "jp": "やー！[WK]",
-  "en": "",
+  "en": "Haaah!",
   "line": 769,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-071",
   "jp": "クッ　人間ごときが・・・[WK]",
-  "en": "",
+  "en": "Guh... A mere human did this...?",
   "line": 778,
-  "count": 1
+  "count": 1,
+  "speaker": "Demon"
  },
  {
   "id": "PROLOGUE-072",
   "jp": "しかし　このままでは終わらん[WK]",
-  "en": "",
+  "en": "But I'm not finished yet!",
   "line": 780,
-  "count": 1
+  "count": 1,
+  "speaker": "Demon"
  },
  {
   "id": "PROLOGUE-073",
   "jp": "子供だけはもらって行くぞ[WK]",
-  "en": "",
+  "en": "I'll be taking the brat, at least!",
   "line": 782,
-  "count": 1
+  "count": 1,
+  "speaker": "Demon"
  },
  {
   "id": "PROLOGUE-074",
   "jp": "させるか！[WK]",
-  "en": "",
+  "en": "No, you won't!",
   "line": 789,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-075",
   "jp": "ウッ[WK]",
-  "en": "",
+  "en": "Ugh!",
   "line": 807,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-076",
   "jp": "なんてことだ・・・[WK]",
-  "en": "",
+  "en": "What have I done...",
   "line": 840,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-077",
   "jp": "ただいま　父さん[WK]",
-  "en": "",
+  "en": "I'm home, Dad.",
   "line": 982,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-078",
   "jp": "食べるものを集めてきたよ[WK]",
-  "en": "",
+  "en": "I brought back some food.",
   "line": 984,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-079",
   "jp": "ああ　いつもすまないな[n]フィット[WK]",
-  "en": "",
+  "en": "Ah, sorry you always have to do this for me, Fitt.",
   "line": 1035,
-  "count": 2
+  "count": 2,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-080",
   "jp": "私の身体がこんなでなければ・・[WK]",
-  "en": "",
+  "en": "If only I weren't so weak...",
   "line": 1038,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-081",
   "jp": "だが　あまり町の方には[n]近づくなよ　いつ魔族が・・・[n]ゴホッゴホッ[WK]",
-  "en": "",
+  "en": "But don't go too near the town. You never know when the demons might... *cough* *cough*",
   "line": 1040,
-  "count": 3
+  "count": 3,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-082",
   "jp": "うん　わかってるよ[WK]",
-  "en": "",
+  "en": "Yeah, I know, Dad.",
   "line": 1050,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-083",
   "jp": "それに　オレも明日で[n]１５才なんだぜ[WK]",
-  "en": "",
+  "en": "Besides, I turn fifteen tomorrow.",
   "line": 1052,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-084",
   "jp": "もう子供じゃない[n]大人の仲間入りさ[WK]",
-  "en": "",
+  "en": "I'm not a kid anymore. I'll be a grown man!",
   "line": 1055,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-085",
   "jp": "そうだな[WK]",
-  "en": "",
+  "en": "So you are.",
   "line": 1064,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-086",
   "jp": "あれからもう１５年か[n]早いものだな[WK]",
-  "en": "",
+  "en": "Fifteen years since then... How quickly the time has gone.",
   "line": 1066,
-  "count": 2
+  "count": 2,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-087",
   "jp": "こんな世の中に[n]なっていなければ　子供は[n]１５才で『目覚めの日』を迎え[n]一人立ちすると言うのに・・・[WK]",
-  "en": "",
+  "en": "If the world weren't like this, children would have their Day of Awakening at fifteen and set out on their own...",
   "line": 1069,
-  "count": 4
+  "count": 4,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-088",
   "jp": "・・・[WK]",
-  "en": "",
+  "en": "...",
   "line": 1079,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-089",
   "jp": "ん　どうした・・・フィット？[WK]",
-  "en": "",
+  "en": "Hm? What is it... Fitt?",
   "line": 1087,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-090",
   "jp": "うん・・・[WK]",
-  "en": "",
+  "en": "Well...",
   "line": 1095,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-091",
   "jp": "実は　最近変なものが見えるんだ[WK]",
-  "en": "",
+  "en": "The truth is, I've been seeing strange things lately.",
   "line": 1097,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-092",
   "jp": "夢でも酷くうなされるし・・・[WK]",
-  "en": "",
+  "en": "And I keep having these awful nightmares...",
   "line": 1099,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-093",
   "jp": "オレと同じ目をした女の子が[n]『助けてー』って叫んでいるんだ[WK]",
-  "en": "",
+  "en": "There's a girl with the same eyes as mine, and she's screaming, \"Help me!\"",
   "line": 1101,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-094",
   "jp": "オレ・・・[n]何もしてやれなくて・・・[n]それで・・・[WK]",
-  "en": "",
+  "en": "And I... I can't do anything for her... So...",
   "line": 1104,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-095",
   "jp": "そうか・・・[WK]",
-  "en": "",
+  "en": "I see...",
   "line": 1114,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-096",
   "jp": "フィット[n]お前に話しておきたい事が・・・[WK]",
-  "en": "",
+  "en": "Fitt, there is something I need to tell you...",
   "line": 1116,
-  "count": 2
+  "count": 2,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-097",
   "jp": "そうだ　父さん[WK]",
-  "en": "",
+  "en": "Oh yeah! Hey, Dad!",
   "line": 1125,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-098",
   "jp": "オレ　やっと　つむじ風を[n]起こせるようになったんだ[n]すごいだろ[WK]",
-  "en": "",
+  "en": "I can finally whip up a whirlwind! Pretty great, huh?",
   "line": 1127,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-099",
   "jp": "これで[n]『光』『火』『水』『風』『土』[n]全て使えるようになったんだぜ[WK]",
-  "en": "",
+  "en": "Light, fire, water, wind and earth... Now I can use every one of them!",
   "line": 1131,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-100",
   "jp": "これなら　いつ魔族が[n]攻めてきたって・・・[WK]",
-  "en": "",
+  "en": "So let the demons attack whenever they want...",
   "line": 1135,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-101",
   "jp": "”魔法”・・・か・・・[WK]",
-  "en": "",
+  "en": "\"Magic\"... is it...",
   "line": 1144,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-102",
   "jp": "フィット　たしかにお前は[n]五大魔法の一部を[n]使えるようになった[WK]",
-  "en": "",
+  "en": "Fitt, it's true you can now use a little of each of the Five Great Magics.",
   "line": 1146,
-  "count": 3
+  "count": 3,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-103",
   "jp": "だが　その力は弱い・・[WK]",
-  "en": "",
+  "en": "But that power is weak...",
   "line": 1150,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-104",
   "jp": "本当にその力を引き出し[n]使いこなすには[n]『光』『火』『水』『風』『土』[n]それぞれの精霊と[n]契約せねばならない[WK]",
-  "en": "",
+  "en": "To truly draw it out and master it, you must make a pact with each of the spirits: light, fire, water, wind and earth.",
   "line": 1152,
-  "count": 5
+  "count": 5,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-105",
   "jp": "それに精霊達も[n]簡単には応じてくれない[WK]",
-  "en": "",
+  "en": "And the spirits don't agree to a pact so easily.",
   "line": 1158,
-  "count": 2
+  "count": 2,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-106",
   "jp": "たとえ応じてくれたとしても[n]引き出される力は操る者の[n]精神力と精霊との信頼関係に[n]大きく左右される[WK]",
-  "en": "",
+  "en": "Even if they do, the power you draw out depends on your strength of will, and on the trust between you and the spirit.",
   "line": 1161,
-  "count": 4
+  "count": 4,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-107",
   "jp": "前王も強い五大精霊使いだったが魔族に敗れたのだ・・・[WK]",
-  "en": "",
+  "en": "Even the late king, a mighty master of the Five Great Spirits, fell to the demons...",
   "line": 1166,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-108",
   "jp": "その事を心して・・・[WK]",
-  "en": "",
+  "en": "Keep that in mind, and...",
   "line": 1168,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-109",
   "jp": "そんな事は　わかっているよ[WK]",
-  "en": "",
+  "en": "I know all that.",
   "line": 1176,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-110",
   "jp": "でも・・・オレ・・・[WK]",
-  "en": "",
+  "en": "But... I...",
   "line": 1178,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-111",
   "jp": "じゃあオレ[n]少し森の方を見回ってくるよ[WK]",
-  "en": "",
+  "en": "Well, I'm gonna go take a look around the forest.",
   "line": 1180,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-112",
   "jp": "ああ　気を付けてな[WK]",
-  "en": "",
+  "en": "All right. Be careful out there.",
   "line": 1189,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-113",
   "jp": "１５年か・・・[n]王子も随分たくましくなられた[WK]",
-  "en": "",
+  "en": "Fifteen years... The prince has grown so strong.",
   "line": 1224,
-  "count": 2
+  "count": 2,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-114",
   "jp": "しかし　本当にこれで[n]良かったのだろうか・・・？[WK]",
-  "en": "",
+  "en": "And yet... was this truly the right thing to do...?",
   "line": 1227,
-  "count": 2
+  "count": 2,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-115",
   "jp": "人目を忍んで１５年・・・[n]自分を父と偽って王子を[n]お育てしてきたが・・・[WK]",
-  "en": "",
+  "en": "Fifteen years in hiding... I've raised the prince all this time, pretending to be his father...",
   "line": 1230,
-  "count": 3
+  "count": 3,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-116",
   "jp": "王と王妃はあの戦いの中で[n]最後まで勇敢に戦って・・・[n]亡くなられたと聞く・・・[WK]",
-  "en": "",
+  "en": "I hear the King and Queen fought bravely to the very end of that battle... and lost their lives.",
   "line": 1234,
-  "count": 3
+  "count": 3,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-117",
   "jp": "それに　あの時託された王女様は[n]未だに行方が知れない[WK]",
-  "en": "",
+  "en": "And the princess they entrusted to me is missing to this day.",
   "line": 1238,
-  "count": 2
+  "count": 2,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-118",
   "jp": "クッ・・・[n]私に力がないばかりに・・・[WK]",
-  "en": "",
+  "en": "Kh... If only I had been stronger...",
   "line": 1241,
-  "count": 2
+  "count": 2,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-119",
   "jp": "先刻フィットが言っていた[n]『同じ目をした少女』・・・[WK]",
-  "en": "",
+  "en": "The girl Fitt spoke of just now, the one with the same eyes...",
   "line": 1244,
-  "count": 2
+  "count": 2,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-120",
   "jp": "気になる・・・[WK]",
-  "en": "",
+  "en": "It troubles me...",
   "line": 1247,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-121",
   "jp": "ゴフッ　ゴフッ[WK]",
-  "en": "",
+  "en": "*cough* *cough*",
   "line": 1249,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-122",
   "jp": "フウ・・・[n]私も　長くはないようだな[WK]",
-  "en": "",
+  "en": "Haah... It seems I don't have much longer, either.",
   "line": 1251,
-  "count": 2
+  "count": 2,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-123",
   "jp": "・・・・・[WK]",
-  "en": "",
+  "en": "...",
   "line": 1257,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-124",
   "jp": "　　　－　翌朝　－[WK]",
-  "en": "",
+  "en": "            - The Next Morning -",
   "line": 1279,
   "count": 1
  },
  {
   "id": "PROLOGUE-125",
   "jp": "おはよう　父さん　あれ？・・[WK]",
-  "en": "",
+  "en": "Morning, Dad. Huh...?",
   "line": 1312,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-126",
   "jp": "ベットにいない・・・[n]動き回れる身体じゃないのに[WK]",
-  "en": "",
+  "en": "He's not in bed... But he's in no shape to be up and about!",
   "line": 1314,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-127",
   "jp": "どこへいったんだろう？[WK]",
-  "en": "",
+  "en": "Where could he have gone?",
   "line": 1317,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-128",
   "jp": "フィット王子[n]１５才の生誕[n]おめでとうございます[n]これより・・・[WK]",
-  "en": "",
+  "en": "Prince Fitt, I congratulate you on your fifteenth birthday. From this day...",
   "line": 1352,
-  "count": 4
+  "count": 4,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-129",
   "jp": "父さん　何やってんだよ[WK]",
-  "en": "",
+  "en": "Dad, what are you doing?",
   "line": 1406,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-130",
   "jp": "寝てなきゃダメじゃないか！[WK]",
-  "en": "",
+  "en": "You have to stay in bed!",
   "line": 1408,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-131",
   "jp": "変な冗談はやめてくれよ[WK]",
-  "en": "",
+  "en": "And quit it with the weird jokes.",
   "line": 1410,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-132",
   "jp": "王子　聞いて下さい・・・[WK]",
-  "en": "",
+  "en": "My prince, please listen...",
   "line": 1418,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-133",
   "jp": "私は１５年前王の直属の兵でした[WK]",
-  "en": "",
+  "en": "Fifteen years ago, I was a soldier who served directly under the King.",
   "line": 1421,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-134",
   "jp": "あの日　突然の魔族の襲撃で[n]町は焼け城が落されるのも[n]時間の問題でした[WK]",
-  "en": "",
+  "en": "That day, the demons attacked without warning. The town burned, and the castle was sure to fall.",
   "line": 1423,
-  "count": 3
+  "count": 3,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-135",
   "jp": "もはやこれまで・・・[n]というときに王様と王妃様が[n]私にあなたがたを託されたのです[WK]",
-  "en": "",
+  "en": "When all seemed lost... the King and Queen entrusted the two of you to me.",
   "line": 1427,
-  "count": 3
+  "count": 3,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-136",
   "jp": "今まで１５年も父と偽って[n]あなた様を育ててきましたが[n]あなた様は[n]『光の一族』の王子なのです[WK]",
-  "en": "",
+  "en": "For fifteen years I have raised you, posing as your father, but you are a prince of the Clan of Light.",
   "line": 1431,
-  "count": 4
+  "count": 4,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-137",
   "jp": "何いってんだよ　父さん[n]そんな冗談言っても・・・[WK]",
-  "en": "",
+  "en": "What are you talking about, Dad? If that's your idea of a joke...",
   "line": 1442,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-138",
   "jp": "それともう一つ[n]王子・・・・[n]あなたには双子の妹・・・[n]レナ王女がいらっしゃいます[WK]",
-  "en": "",
+  "en": "And one thing more, my prince... You have a younger twin sister... Princess Rena.",
   "line": 1451,
-  "count": 4
+  "count": 4,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-139",
   "jp": "な！　なんだって[WK]",
-  "en": "",
+  "en": "Wh... What did you say!?",
   "line": 1462,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-140",
   "jp": "魔族の追っ手を逃れる時に[n]奪われてしまいました[WK]",
-  "en": "",
+  "en": "She was taken from me as we fled from the demons.",
   "line": 1470,
-  "count": 2
+  "count": 2,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-141",
   "jp": "今では行方さえ知れません・・・[WK]",
-  "en": "",
+  "en": "Even now, I do not know where she is...",
   "line": 1473,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-142",
   "jp": "私に力が無いばかりに・・・[n]申し訳有りません[WK]",
-  "en": "",
+  "en": "It happened because I was too weak... I have no excuse.",
   "line": 1475,
-  "count": 2
+  "count": 2,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-143",
   "jp": "そして私だけのうのうと[n]今まで生き長らえてまいりました[WK]",
-  "en": "",
+  "en": "And I alone have gone on living all this time, as if nothing had happened.",
   "line": 1478,
-  "count": 2
+  "count": 2,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-144",
   "jp": "王子が１５才の[n]『目覚めの日』を迎えられ成人に[n]なられました今[n]真実をお話しいたしました[WK]",
-  "en": "",
+  "en": "Now that you are fifteen, and have come of age on your Day of Awakening, I have told you the truth.",
   "line": 1481,
-  "count": 4
+  "count": 4,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-145",
   "jp": "これで私の役目も・・・ウッ[WK]",
-  "en": "",
+  "en": "And so my duty is... Ugh!",
   "line": 1486,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-146",
   "jp": "父さん　どうしたんだよ[n]父さん　しっかりしてよ！[WK]",
-  "en": "",
+  "en": "Dad, what's wrong!? Dad! Hang in there!",
   "line": 1516,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-147",
   "jp": "お　王子・・・[WK]",
-  "en": "",
+  "en": "M-My prince...",
   "line": 1541,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-148",
   "jp": "私の命はもう長くはありません[WK]",
-  "en": "",
+  "en": "I have little time left.",
   "line": 1543,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-149",
   "jp": "１５年前の争いで受けた傷は[n]決して軽くはありません[WK]",
-  "en": "",
+  "en": "The wounds I took in that battle fifteen years ago were grave ones.",
   "line": 1545,
-  "count": 2
+  "count": 2,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-150",
   "jp": "今まで生き長らえてきたのも[n]きっと・・・ゴフッ　ゴフッ[WK]",
-  "en": "",
+  "en": "That I have survived this long must surely be... *cough* *cough*",
   "line": 1548,
-  "count": 2
+  "count": 2,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-151",
   "jp": "王子　あなたはもう大人です[WK]",
-  "en": "",
+  "en": "My prince, you are a grown man now.",
   "line": 1551,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-152",
   "jp": "自分の行く道を　御自分で・・・[WK]",
-  "en": "",
+  "en": "The path you walk... you must choose it for yourself...",
   "line": 1553,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-153",
   "jp": "と　父さーん！！[WK]",
-  "en": "",
+  "en": "D-Daaad!!",
   "line": 1561,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "PROLOGUE-154",
   "jp": "・・・フィット[n]まだ私を父と呼んでくれるのか[WK]",
-  "en": "",
+  "en": "...Fitt. You still call me Dad?",
   "line": 1569,
-  "count": 2
+  "count": 2,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-155",
   "jp": "お前と暮らした１５年間[n]どんなに私は[n]幸せだったことか・・・[WK]",
-  "en": "",
+  "en": "Those fifteen years I spent with you... You can't know how happy they made me...",
   "line": 1572,
-  "count": 3
+  "count": 3,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-156",
   "jp": "もう何も思い残すことはない[WK]",
-  "en": "",
+  "en": "I have no regrets left.",
   "line": 1576,
-  "count": 1
+  "count": 1,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-157",
   "jp": "ひ　光の御加護が[n]我が息子『フィット』に[n]あります様に・・・[WK]",
-  "en": "",
+  "en": "M-May the light... watch over... my son... Fitt...",
   "line": 1578,
-  "count": 3
+  "count": 3,
+  "speaker": "Father"
  },
  {
   "id": "PROLOGUE-158",
   "jp": "父さん　父さーん[WK]",
-  "en": "",
+  "en": "Dad! Daaad!",
   "line": 1590,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  }
 ]

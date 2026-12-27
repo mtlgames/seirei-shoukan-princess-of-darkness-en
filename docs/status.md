@@ -2,28 +2,30 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate. Phases 0 through 5 passed 2026-12-28.
-- **Done:** repo wired; identity build passes (`tools/build.py --identity`: every MSG script and EXE goes through the
-  replacement path with its own bytes, and both tracks and the track positions equal the dump's). Recon in
-  `docs/re/text.md`, `graphics.md` and `flow.md`. Debug tool in `tools/debug/`: `warp.lua` + `scenes.tsv` (79 scenes
-  from a cold boot: intro, after-battle script, battle and camp of all 13 stages, menus, results, level-up, element
-  events, talks, ending and credits) and `view.py` (any script line in the game's own box).
-- **Script:** `script/` has 1,524 messages and 283 EXE strings. Original format in `docs/re/text.md`.
-  `python -X utf8 tools/marker.py check` passed with 23 measured groups, 1,806 on-screen entries, one save
-  header, smoke and all 95 ASCII glyphs. See `docs/re/latin.md` and `docs/boxes.tsv`. The engine is in
-  `tools/latin.py` and `tools/latin.asm`. Only `build/marker.cue` uses it so far.
-- **Next:** phase 6. Copy and adapt the skill's `assets/batches.py`. Use `marker.group(e)`, the measured
-  limits and `latin.pixels`. Codes are `[W6]`-style tokens with `[n]` as the free line break. Lines that are
-  only full-width punctuation must still count as untranslated. Translate the script and redraw the graphics
-  in `docs/re/graphics.md`, then run independent reviews and the story pass. The marker tour covers sample
-  windows only. The regular build still needs wiring to the English engine at insertion.
+- **Phase:** 7. Insert, fit, check. Phases 0 through 6 passed 2026-12-28.
+- **Done:** all 1,807 entries of `script/` are English and lint clean; every Critical and Important finding of the
+  codex line review is fixed (the save title is a ruling, D11); story pass ok on all 9 chapters. All 27 pictures with Japanese are redrawn
+  (`tools/gfx.py`, `gfx/text.json`, previews in `gfx/out/`). `tools/build.py` already puts scripts, EXE strings and
+  pictures on the disc: `build/seirei_en.cue` passes the smoke boot.
+- **Seen in the game** (warps `prologue`, `intro_3`, `talk_2`, `battle_skill`, `credits`): NA1's five paragraphs, a
+  chapter card, dialogue, the battle command menu, the last ending paragraph, STAFF and the first credits page.
+- **Next:** phase 7. `python -X utf8 tools/check.py` runs tests, dump hash, lint and picture check. Still to add:
+  `romdiff.py` (or a file-level compare: only the files of `build.edits()` may differ from the original disc) and a
+  one-command check for `docs/status.json`. Clear what is open in `docs/polish.md`. A text change makes its
+  chapter's story verdict stale: `python -X utf8 tools/review.py story` re-runs only those (about 2 minutes).
+- **Not seen in the game yet (phase 8):** the 21 attack plates in a fight, NA2, the first two ending paragraphs, credits
+  pages NO01-NO08 (`credits` needs about 25,000 frames), the other 12 chapter cards.
 - **Warp notes:** the scenes run at about real time on the interpreter; the whole list takes 20-40 minutes with 6 jobs
   on a shared machine. States land in `work/states/scenes/` (gitignored); from them the skill's `emu.py` works without
-  `--debugger` and is much faster. Remake them after code or graphics changes.
+  `--debugger` and is much faster. Those there now are of the original disc: remake them on the English build.
 - **Not reached by the debug tool:** save overwrite / format prompts and load errors (CAMP messages; they need memory
   card contents, for phase 8 stress saves), battle messages that need a real fight (skill use, MISS, enemy turns),
   the battle menus of later party members. `view.py` covers script files only, not the strings inside the EXEs.
 - **Open bugs:** none in the game. PCSX-Redux's recompiler crashes in the opening movie (`docs/skill-gotchas.md`).
-- **Waiting on the user:** nothing blocking. Not checked by hand: keyboard input in the emulator's window (scripted
-  input works). To test, open `tools/pcsx/pcsx-redux.exe`, turn off Dynarec in the CPU settings (the opening movie
-  crashes with it), and load a disc.
+- **Waiting on the user:** nothing that stops the work.
+  - Credits: the kanji names of staff and minor cast have no printed reading, so some romanizations are guesses, the
+    least sure being Gaten Kurauchi (蔵内我天), Hiroshi Fujioka (藤岡央), Hideaki Maetomo (前塘英昭) and the company
+    Samtack (サムタック). Corrections go in `gfx/text.json`.
+  - The memory card save title is only "Princess of Darkness": the full title doesn't fit (D11).
+  - Keyboard input in the emulator's window isn't checked by hand (scripted input works). To test, open
+    `tools/pcsx/pcsx-redux.exe`, turn off Dynarec in the CPU settings, and load a disc.

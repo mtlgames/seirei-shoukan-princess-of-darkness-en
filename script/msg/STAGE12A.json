@@ -2,568 +2,647 @@
  {
   "id": "STAGE12A-001",
   "jp": "あれが魔王の城か・・・[WK]",
-  "en": "",
+  "en": "So that's the Demon King's castle...",
   "line": 80,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-002",
   "jp": "やっとここまで来た[WK]",
-  "en": "",
+  "en": "We've finally made it this far.",
   "line": 82,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-003",
   "jp": "ここを抜ければすぐだ[WK]",
-  "en": "",
+  "en": "Once we get through here, we're almost there.",
   "line": 84,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-004",
   "jp": "ええ　でも気を付けて　フィット[WK]",
-  "en": "",
+  "en": "Yes. But be careful, Fitt.",
   "line": 92,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE12A-005",
   "jp": "ここには　魔王の副官[n]『ゲルグ』がいる筈[WK]",
-  "en": "",
+  "en": "Gelg, the Demon King's second-in-command, should be here.",
   "line": 94,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE12A-006",
   "jp": "それに　どんなワナが[n]隠されているかわからないわ[WK]",
-  "en": "",
+  "en": "And there's no telling what traps they've hidden, either.",
   "line": 97,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE12A-007",
   "jp": "そうか・・・[n]とうとう魔王の喉元まで[n]詰め寄ったな[WK]",
-  "en": "",
+  "en": "Right... We're finally within striking distance of the Demon King.",
   "line": 106,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-008",
   "jp": "これからが正念場だぞ[WK]",
-  "en": "",
+  "en": "This is the moment of truth!",
   "line": 110,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-009",
   "jp": "ミュー　ミュー[WK]",
-  "en": "",
+  "en": "Meww! Meww!",
   "line": 118,
-  "count": 1
+  "count": 1,
+  "speaker": "Mew"
  },
  {
   "id": "STAGE12A-010",
   "jp": "・・・・[WK]",
-  "en": "",
+  "en": "...",
   "line": 137,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-011",
   "jp": "・・・・・[WK]",
-  "en": "",
+  "en": "...",
   "line": 138,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-012",
   "jp": "・・・・・・[WK]",
-  "en": "",
+  "en": "...",
   "line": 139,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-013",
   "jp": "　　－　その夜　－[WK]",
-  "en": "",
+  "en": "                 - That Night -",
   "line": 156,
   "count": 1
  },
  {
   "id": "STAGE12A-014",
   "jp": "マスター[n]大きくなりましたね・・・[WK]",
-  "en": "",
+  "en": "Master, you've grown so much...",
   "line": 169,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE12A-015",
   "jp": "なんだよ[n]プリム　突然・・[WK]",
-  "en": "",
+  "en": "Prim? What's this all of a sudden...?",
   "line": 178,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-016",
   "jp": "私がマスターを初めて見たのは[WK]",
-  "en": "",
+  "en": "The first time I ever saw you, Master...",
   "line": 187,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE12A-017",
   "jp": "１５年前の争いの中[n]戦いを避けて森に逃げ込む[n]親子がきっかけでした[WK]",
-  "en": "",
+  "en": "...was in the war fifteen years ago, when a parent and child fled into the forest.",
   "line": 189,
-  "count": 3
+  "count": 3,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE12A-018",
   "jp": "身体を負傷しながら必死に[n]子供を守る父親・・・[WK]",
-  "en": "",
+  "en": "A father, wounded, desperately protecting his child...",
   "line": 193,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE12A-019",
   "jp": "動く事がやっとの身体なのに・・[WK]",
-  "en": "",
+  "en": "He could barely even move, and yet...",
   "line": 196,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE12A-020",
   "jp": "子供を抱えて　走って走って[n]何処までも走って・・・[WK]",
-  "en": "",
+  "en": "...he held his child and ran, and ran, and kept on running...",
   "line": 198,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE12A-021",
   "jp": "私はその親子に魅かれて[n]ずっとそばで見守ってきました[WK]",
-  "en": "",
+  "en": "I was drawn to the two of them. Ever since, I've stayed close by and watched over them.",
   "line": 201,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE12A-022",
   "jp": "その時　もっと私に力があれば[WK]",
-  "en": "",
+  "en": "If only I'd had more power back then...",
   "line": 204,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE12A-023",
   "jp": "そうか・・・・[WK]",
-  "en": "",
+  "en": "So that's what happened...",
   "line": 212,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-024",
   "jp": "マスター[n]私に力がなかったばかりに・・・[n]すいません・・・[WK]",
-  "en": "",
+  "en": "Master, I was too weak to... I'm so sorry...",
   "line": 220,
-  "count": 3
+  "count": 3,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE12A-025",
   "jp": "そんなことはないよ　プリム[WK]",
-  "en": "",
+  "en": "That's not true, Prim.",
   "line": 230,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-026",
   "jp": "プリムには感謝してるよ[WK]",
-  "en": "",
+  "en": "I'm grateful to you, Prim.",
   "line": 232,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-027",
   "jp": "プリムにあの時[n]出会わなかったらオレ・・・[WK]",
-  "en": "",
+  "en": "If I hadn't met you when I did, Prim...",
   "line": 234,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-028",
   "jp": "ただの泣き虫に[n]なっていたかもしれない[WK]",
-  "en": "",
+  "en": "I might've ended up as just some crybaby.",
   "line": 237,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-029",
   "jp": "こうしていられるのも[n]プリムがオレに喝を入れてくれた[n]おかげさ[WK]",
-  "en": "",
+  "en": "I've made it this far because you gave me a good kick in the pants, Prim.",
   "line": 240,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-030",
   "jp": "ありがとう・・・[WK]",
-  "en": "",
+  "en": "Thank you...",
   "line": 244,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-031",
   "jp": "マスター・・・・[WK]",
-  "en": "",
+  "en": "Master...",
   "line": 252,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE12A-032",
   "jp": "そして・・・[WK]",
-  "en": "",
+  "en": "And then...",
   "line": 266,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-033",
   "jp": "シュラにもいろんな事を教わった[WK]",
-  "en": "",
+  "en": "Shura taught me all kinds of things, too.",
   "line": 268,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-034",
   "jp": "精霊との契約の大切さ[n]精霊とマスターの関係・・・[WK]",
-  "en": "",
+  "en": "How important a pact with a spirit is, and what spirits and their Masters are to each other...",
   "line": 276,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-035",
   "jp": "炎のように激しい情熱の[n]『火の精霊シュラ』[WK]",
-  "en": "",
+  "en": "Shura, the Spirit of Fire, with a passion that burns like a flame...",
   "line": 279,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-036",
   "jp": "そ　そうだな[WK]",
-  "en": "",
+  "en": "Y-Yeah, I guess.",
   "line": 288,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE12A-037",
   "jp": "あの頃は　人間との契約なんて[n]思いもよらなかった[WK]",
-  "en": "",
+  "en": "Back then, I never dreamed I'd make a pact with a human.",
   "line": 290,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE12A-038",
   "jp": "でも　私はマスターに付いて来て[n]よかったと思ってるよ[WK]",
-  "en": "",
+  "en": "But I'm glad I came along with ya, Master.",
   "line": 293,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE12A-039",
   "jp": "ありがとう　シュラ・・・[WK]",
-  "en": "",
+  "en": "Thank you, Shura...",
   "line": 302,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-040",
   "jp": "マスター・・・[WK]",
-  "en": "",
+  "en": "Master...",
   "line": 310,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE12A-041",
   "jp": "マーム・・・[WK]",
-  "en": "",
+  "en": "Marm...",
   "line": 324,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-042",
   "jp": "いつもシュラと[n]喧嘩ばかりしているけど[WK]",
-  "en": "",
+  "en": "You're always fighting with Shura...",
   "line": 332,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-043",
   "jp": "ほんとはとっても仲間想いで[n]やさしい精霊[WK]",
-  "en": "",
+  "en": "...but really, you're a kind spirit who cares so much about her friends.",
   "line": 335,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-044",
   "jp": "時には強く[n]時にはやさしく[WK]",
-  "en": "",
+  "en": "Sometimes strong, sometimes gentle...",
   "line": 338,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-045",
   "jp": "水の柔軟性を持つ[n]『水の精霊』[WK]",
-  "en": "",
+  "en": "The Spirit of Water, as adaptable as water itself.",
   "line": 341,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-046",
   "jp": "マスター・・・[WK]",
-  "en": "",
+  "en": "Master...",
   "line": 350,
-  "count": 1
+  "count": 1,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE12A-047",
   "jp": "そんな風に　私の事を[n]想っていて下さったなんて[WK]",
-  "en": "",
+  "en": "To think that you felt that way about me...",
   "line": 352,
-  "count": 2
+  "count": 2,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE12A-048",
   "jp": "シルク・・・[WK]",
-  "en": "",
+  "en": "Silk...",
   "line": 367,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-049",
   "jp": "内気な性格だけど芯の強い[WK]",
-  "en": "",
+  "en": "You're shy, but deep down, you're strong.",
   "line": 375,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-050",
   "jp": "何者も恐れない心・・・[WK]",
-  "en": "",
+  "en": "You've got a heart that isn't afraid of anyone...",
   "line": 377,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-051",
   "jp": "出会った時は[n]あの大風にびっくりしたけど[WK]",
-  "en": "",
+  "en": "That gale of yours surprised me when we first met...",
   "line": 379,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-052",
   "jp": "今はやさしい風が[n]いつもまわりに吹いている[n]『風の精霊シルク』[WK]",
-  "en": "",
+  "en": "...but now, a gentle wind is always blowing around you. Silk, the Spirit of Wind.",
   "line": 382,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-053",
   "jp": "マ　マスター・・・[WK]",
-  "en": "",
+  "en": "M-Master...",
   "line": 392,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE12A-054",
   "jp": "わたし・・・[n]わたし・・・[n]うれしいです[WK]",
-  "en": "",
+  "en": "I'm... I'm... I'm so happy...",
   "line": 394,
-  "count": 3
+  "count": 3,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE12A-055",
   "jp": "そして・・・[n]最後に知り合った[n]『地の精霊ガイア』[WK]",
-  "en": "",
+  "en": "And then... the last one I met. Gaia, the Spirit of Earth.",
   "line": 410,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-056",
   "jp": "いつも冷静で　物知りで・・・[WK]",
-  "en": "",
+  "en": "Always calm, and you know so much...",
   "line": 420,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-057",
   "jp": "時々　失敗もするけど[n]とっても頼りになる精霊[WK]",
-  "en": "",
+  "en": "You slip up now and then, but you're a spirit I can really count on.",
   "line": 422,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-058",
   "jp": "マスター・・・[WK]",
-  "en": "",
+  "en": "Master...",
   "line": 431,
-  "count": 1
+  "count": 1,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE12A-059",
   "jp": "私は　いつもマスターと[n]共にあります[WK]",
-  "en": "",
+  "en": "I am with you, Master, always.",
   "line": 433,
-  "count": 2
+  "count": 2,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE12A-060",
   "jp": "みんなのおかげで[n]オレはここにこうしていられる[WK]",
-  "en": "",
+  "en": "It's thanks to all of you that I've made it this far.",
   "line": 447,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-061",
   "jp": "ありがとう・・・[WK]",
-  "en": "",
+  "en": "Thank you...",
   "line": 450,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-062",
   "jp": "マスター・・・[WK]",
-  "en": "",
+  "en": "Master...",
   "line": 462,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE12A-063",
   "jp": "ミュー・・・[WK]",
-  "en": "",
+  "en": "Meww...",
   "line": 470,
-  "count": 1
+  "count": 1,
+  "speaker": "Mew"
  },
  {
   "id": "STAGE12A-064",
   "jp": "　　－　翌日　－[WK]",
-  "en": "",
+  "en": "               - The Next Day -",
   "line": 516,
   "count": 1
  },
  {
   "id": "STAGE12A-065",
   "jp": "・・・・・[WK]",
-  "en": "",
+  "en": "...",
   "line": 520,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE12A-066",
   "jp": "・・・・・[WK]",
-  "en": "",
+  "en": "...",
   "line": 521,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE12A-067",
   "jp": "・・・・・[WK]",
-  "en": "",
+  "en": "...",
   "line": 522,
-  "count": 1
+  "count": 1,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE12A-068",
   "jp": "！！[WK]",
-  "en": "",
+  "en": "!!",
   "line": 529,
-  "count": 1
+  "count": 1,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE12A-069",
   "jp": "マスター　凄く邪悪な気配です[WK]",
-  "en": "",
+  "en": "Master, I sense something terribly evil.",
   "line": 531,
-  "count": 1
+  "count": 1,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE12A-070",
   "jp": "近いです[WK]",
-  "en": "",
+  "en": "It is close.",
   "line": 533,
-  "count": 1
+  "count": 1,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE12A-071",
   "jp": "なに！[WK]",
-  "en": "",
+  "en": "What!",
   "line": 541,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-072",
   "jp": "とうとうここまできたか[n]人間ども[WK]",
-  "en": "",
+  "en": "So you've made it this far at last, humans.",
   "line": 576,
-  "count": 2
+  "count": 2,
+  "speaker": "Gelg"
  },
  {
   "id": "STAGE12A-073",
   "jp": "出たな　魔族！[WK]",
-  "en": "",
+  "en": "There you are, demon!",
   "line": 585,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-074",
   "jp": "だが　この先には行かせん[WK]",
-  "en": "",
+  "en": "But you'll go no further.",
   "line": 593,
-  "count": 1
+  "count": 1,
+  "speaker": "Gelg"
  },
  {
   "id": "STAGE12A-075",
   "jp": "まあ　いっても無駄だがな・・・[WK]",
-  "en": "",
+  "en": "Not that it would do you any good if you did...",
   "line": 595,
-  "count": 1
+  "count": 1,
+  "speaker": "Gelg"
  },
  {
   "id": "STAGE12A-076",
   "jp": "魔王様に人間風情が[n]かなう筈もない[WK]",
-  "en": "",
+  "en": "Mere humans could never be a match for the Demon King.",
   "line": 597,
-  "count": 2
+  "count": 2,
+  "speaker": "Gelg"
  },
  {
   "id": "STAGE12A-077",
   "jp": "フッ・・・[n]魔王様のお手を[n]わずらわせる事もない[WK]",
-  "en": "",
+  "en": "Heh... There is no need to trouble him with this.",
   "line": 600,
-  "count": 3
+  "count": 3,
+  "speaker": "Gelg"
  },
  {
   "id": "STAGE12A-078",
   "jp": "このゲルグ様が[n]お前等を葬ってくれる[WK]",
-  "en": "",
+  "en": "Gelg-sama himself will send you to your graves!",
   "line": 604,
-  "count": 2
+  "count": 2,
+  "speaker": "Gelg"
  },
  {
   "id": "STAGE12A-079",
   "jp": "行け！　魔獣ども[WK]",
-  "en": "",
+  "en": "Go, my demon beasts!",
   "line": 607,
-  "count": 1
+  "count": 1,
+  "speaker": "Gelg"
  },
  {
   "id": "STAGE12A-080",
   "jp": "みんな　来るぞ！[WK]",
-  "en": "",
+  "en": "Everyone, here they come!",
   "line": 615,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE12A-081",
   "jp": "戦闘準備だ！！[WK]",
-  "en": "",
+  "en": "Prepare for battle!!",
   "line": 617,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  }
 ]

@@ -2,134 +2,153 @@
  {
   "id": "STAGE10B-001",
   "jp": "ふう　倒したな・・・[WK]",
-  "en": "",
+  "en": "Phew, we beat him...",
   "line": 42,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE10B-002",
   "jp": "さすがは　私のお兄様[WK]",
-  "en": "",
+  "en": "That's my big brother for you!",
   "line": 162,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10B-003",
   "jp": "やりましたね　マスター[WK]",
-  "en": "",
+  "en": "We did it, Master!",
   "line": 171,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE10B-004",
   "jp": "ああ　プリム達が[n]強くなってくれていたおかげだよ[WK]",
-  "en": "",
+  "en": "Yeah. It's all because you and the others have gotten so strong, Prim.",
   "line": 180,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE10B-005",
   "jp": "今までのままじゃ[n]危なかったな[WK]",
-  "en": "",
+  "en": "If you hadn't gotten stronger, we'd have been in trouble.",
   "line": 183,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE10B-006",
   "jp": "それを言うなら[n]レナのおかげです[WK]",
-  "en": "",
+  "en": "If anything, we have Rena to thank for that.",
   "line": 192,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE10B-007",
   "jp": "私達の力は[n]マスターの精神力に[n]左右されますから[WK]",
-  "en": "",
+  "en": "Our power depends on your strength of will, Master, you see.",
   "line": 195,
-  "count": 3
+  "count": 3,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE10B-008",
   "jp": "・・・・複雑な気分だな・・・[WK]",
-  "en": "",
+  "en": "...I'm not sure how I feel about that...",
   "line": 204,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE10B-009",
   "jp": "（でも　みんな何でも知っていて[n]　オレだけ仲間はずれみたいだ）[WK]",
-  "en": "",
+  "en": "(Everybody knows everything but me. I feel so left out...)",
   "line": 206,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE10B-010",
   "jp": "そんなことないわ[WK]",
-  "en": "",
+  "en": "That's not true.",
   "line": 215,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10B-011",
   "jp": "フィットだからこそ[n]精霊のみんなは付いて[n]来てくれたのよ[WK]",
-  "en": "",
+  "en": "It's because you're you, Fitt, that all the spirits came with you.",
   "line": 217,
-  "count": 3
+  "count": 3,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10B-012",
   "jp": "私も　フィットの事[n]ずーっとずーっと[n]待ってたんだから[WK]",
-  "en": "",
+  "en": "Me, too! I waited and waited for you, Fitt, all that time!",
   "line": 221,
-  "count": 3
+  "count": 3,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10B-013",
   "jp": "オレ　言葉に出さなかったのに[n]どうして・・・・[WK]",
-  "en": "",
+  "en": "But I didn't say anything out loud! How did you...?",
   "line": 231,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE10B-014",
   "jp": "え　そんなふうな顔してたわよ[WK]",
-  "en": "",
+  "en": "Hm? It was written all over your face!",
   "line": 240,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10B-015",
   "jp": "フフフッ[WK]",
-  "en": "",
+  "en": "Hee hee hee!",
   "line": 242,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10B-016",
   "jp": "じゃ　みんな行きましょう！！[WK]",
-  "en": "",
+  "en": "Well then, let's go, everybody!!",
   "line": 244,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10B-017",
   "jp": "なんか　たくましい[n]セカンド・マスターだな[WK]",
-  "en": "",
+  "en": "Our Second Master's one tough cookie, huh?",
   "line": 252,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE10B-018",
   "jp": "ええ・・・[n]たくましさなら[n]マスター以上ですわね[WK]",
-  "en": "",
+  "en": "Indeed... When it comes to toughness, she outdoes even Master.",
   "line": 261,
-  "count": 3
+  "count": 3,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE10B-019",
   "jp": "ミュー　ミュー[WK]",
-  "en": "",
+  "en": "Meww! Meww!",
   "line": 271,
-  "count": 1
+  "count": 1,
+  "speaker": "Mew"
  }
 ]

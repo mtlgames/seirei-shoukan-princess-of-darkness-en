@@ -1,5 +1,5 @@
-"""The one-command check (the pre-commit hook runs it): dump hash, every test, the script lint once tools/batches.py
-exists. The steps don't depend on each other, so they run side by side.
+"""The one-command check (the pre-commit hook runs it): dump hash, every test, the script lint and the
+redrawn pictures. The steps don't depend on each other, so they run side by side.
 
 Exit 1 if any step fails. A clone without the dump skips the hash step; a wrong dump still fails.
 """
@@ -17,7 +17,9 @@ def main():
     else:
         print("no dump in rom/: hash check skipped")
     if (ROOT / "tools/batches.py").exists():
-        steps.append(["tools/batches.py", "check"])
+        steps.append(["tools/batches.py", "lint"])
+    if (ROOT / "work/disc/tree").is_dir():
+        steps.append(["tools/gfx.py", "check"])
     runs = [(" ".join(s), subprocess.Popen([sys.executable, "-X", "utf8", *s], cwd=ROOT, stdout=subprocess.PIPE,
                                            stderr=subprocess.STDOUT, text=True, encoding="utf-8", errors="replace"))
             for s in steps]

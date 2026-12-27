@@ -2,246 +2,281 @@
  {
   "id": "STAGE4B-001",
   "jp": "[W3]本当に手強い相手だったな[WK]",
-  "en": "",
+  "en": "That was one seriously tough opponent.",
   "line": 109,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4B-002",
   "jp": "[W3]シルクが加わってくれなかった[W7]ら危なかったな[WK]",
-  "en": "",
+  "en": "We'd have been in trouble if Silk hadn't joined us.",
   "line": 111,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4B-003",
   "jp": "[W3]そ　そんな・・・　　　　[n][W6]でも　私うれしいです[WK]",
-  "en": "",
+  "en": "Oh, n-no, I didn't... But... that makes me happy.",
   "line": 119,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4B-004",
   "jp": "[W3]やりましたね[W4]　　[n]マスター[WK]",
-  "en": "",
+  "en": "We did it, Master.",
   "line": 128,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE4B-005",
   "jp": "[W3]ああ　　　　[n]みんなのおかげだよ[WK]",
-  "en": "",
+  "en": "Yeah. Thanks to all of you.",
   "line": 137,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4B-006",
   "jp": "[W7]まあ　マスターったら[n]『私のおかげ』なんて・・・[WK]",
-  "en": "",
+  "en": "Oh, Master! \"Thanks to Marm,\" you say? You flatter me...",
   "line": 146,
-  "count": 2
+  "count": 2,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE4B-007",
   "jp": "[W6]マーム　　　　[n][W4]お前とはいつか決着を[n]付けないといけないな[WK]",
-  "en": "",
+  "en": "Marm, one of these days you and me are gonna have to settle things.",
   "line": 155,
-  "count": 3
+  "count": 3,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE4B-008",
   "jp": "[W9]あら　[W6]私を助けるときにブルブル[W5]震えていたって聞きましたけど[n]そんな弱気で私とやり合う[n]おつもり？[WK]",
-  "en": "",
+  "en": "Oh? I heard you shook like a leaf when you came to save me. And you dare to challenge me?",
   "line": 165,
-  "count": 3
+  "count": 3,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE4B-009",
   "jp": "[W4]なんだって[W9]！　[n]チッ[n][W5]プリムだな[WK]",
-  "en": "",
+  "en": "What was that!? Tch! It was Prim who told ya, wasn't it!",
   "line": 175,
-  "count": 3
+  "count": 3,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE4B-010",
   "jp": "[W2]お前だって　　[n]シルクの起こしている風が[n]わからなかったじゃないか[WK]",
-  "en": "",
+  "en": "Well, you're one to talk! You couldn't even tell the wind was Silk's!",
   "line": 179,
-  "count": 3
+  "count": 3,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE4B-011",
   "jp": "[W5]『マスターここはどこですか？』だって？[WK]",
-  "en": "",
+  "en": "\"Master, where are we?\" you said!",
   "line": 183,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE4B-012",
   "jp": "[W6]へん　半人前の精霊が・・・[WK]",
-  "en": "",
+  "en": "Hah! Some spirit you are! You're only half-baked!",
   "line": 185,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE4B-013",
   "jp": "[W4]言いましたわね[WK]",
-  "en": "",
+  "en": "You dare say that to me?",
   "line": 193,
-  "count": 1
+  "count": 1,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE4B-014",
   "jp": "[W3]言ったとも[WK]",
-  "en": "",
+  "en": "Yeah, I said it!",
   "line": 201,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE4B-015",
   "jp": "[W4]やれやれ・・・　　[n][W8]本当に[W5]『火』と『水』だな[WK]",
-  "en": "",
+  "en": "Oh boy... They really are fire and water.",
   "line": 209,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4B-016",
   "jp": "[W3]クスクス[WK]",
-  "en": "",
+  "en": "Tee hee...",
   "line": 218,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4B-017",
   "jp": "[W8]ん？　　[n][W3]どうしたシルク？[WK]",
-  "en": "",
+  "en": "Hm? What is it, Silk?",
   "line": 226,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4B-018",
   "jp": "[W8]いえ　マスター[n][W4]楽しいパーティーだなって思って[WK]",
-  "en": "",
+  "en": "It's nothing, Master. I was just thinking... what a fun bunch you all are.",
   "line": 235,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4B-019",
   "jp": "[W7]そ　そうかい？[WK]",
-  "en": "",
+  "en": "Y-You think so?",
   "line": 244,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4B-020",
   "jp": "[W6]でも驚いたわ　　[n][W5]シルクが仲間に加わってくれるなん[W9]て・・・[W3]私もうれしいわ[WK]",
-  "en": "",
+  "en": "I was surprised, though. I never thought you'd join us, Silk... I'm so glad.",
   "line": 252,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE4B-021",
   "jp": "[W9]わ　私[WK]",
-  "en": "",
+  "en": "I-I...",
   "line": 261,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4B-022",
   "jp": "[W4]『風の妖精』達がいろんな話しを運んでくるからとても情報が早いの・・・[WK]",
-  "en": "",
+  "en": "The wind fairies bring me all kinds of stories, so I hear about things really quickly...",
   "line": 263,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4B-023",
   "jp": "[W4]『どこの国で戦争があった』[W6]とか『誰がどんなことをした』とか[WK]",
-  "en": "",
+  "en": "\"There was a war in such-and-such country,\" or \"so-and-so did such-and-such\"...",
   "line": 265,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4B-024",
   "jp": "[W6]ずっと人って怖いものなんだって思ってた[WK]",
-  "en": "",
+  "en": "So I always thought humans were scary...",
   "line": 267,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4B-025",
   "jp": "[W7]だから・・・[W5]人前には[n]現れないようにしていたの[WK]",
-  "en": "",
+  "en": "That's why... I tried never to show myself to them.",
   "line": 269,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4B-026",
   "jp": "[W7]シルク・・・そうだったの[WK]",
-  "en": "",
+  "en": "Silk... So that was why.",
   "line": 278,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE4B-027",
   "jp": "[W7]でも　マスターには[n]暖かい風が吹いていた[WK]",
-  "en": "",
+  "en": "But there was a warm wind blowing around Master.",
   "line": 286,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4B-028",
   "jp": "[W7]この人は・・・[n][W5]この人なら大丈夫だって・・・[WK]",
-  "en": "",
+  "en": "And I thought, this person... I'll be all right with this person...",
   "line": 289,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4B-029",
   "jp": "[W9]・・・[WK]",
-  "en": "",
+  "en": "...",
   "line": 298,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE4B-030",
   "jp": "[W6]シルク　　　[n][W5]これからは私達ずっと[n]マスターと一緒よ[WK]",
-  "en": "",
+  "en": "Silk, from now on, we'll always be with our Master.",
   "line": 306,
-  "count": 3
+  "count": 3,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE4B-031",
   "jp": "共に・・・[WK]",
-  "en": "",
+  "en": "Together...",
   "line": 310,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE4B-032",
   "jp": "[W3]はい[WK]",
-  "en": "",
+  "en": "Yes!",
   "line": 319,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4B-033",
   "jp": "[W3]『風の精霊』シルク・・・[WK]",
-  "en": "",
+  "en": "(Silk, the Spirit of Wind...)",
   "line": 326,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4B-034",
   "jp": "[W4]ちょっと内気だけどいい娘だ[WK]",
-  "en": "",
+  "en": "(She's a little shy, but she's a really nice girl.)",
   "line": 328,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4B-035",
   "jp": "[W3]オレもみんなに負けないように[n]頑張らなくっちゃな・・・[WK]",
-  "en": "",
+  "en": "(I'd better work hard, so I don't fall behind the others...)",
   "line": 330,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  }
 ]

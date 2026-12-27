@@ -2,428 +2,489 @@
  {
   "id": "STAGE10A-001",
   "jp": "う　ううん・・・",
-  "en": "",
+  "en": "M-Mmm...",
   "line": 93,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-002",
   "jp": "私　どうしたのかしら？[WK]",
-  "en": "",
+  "en": "What happened to me...?",
   "line": 95,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-003",
   "jp": "あ　あなたは・・・[WK]",
-  "en": "",
+  "en": "Y-You're...",
   "line": 97,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-004",
   "jp": "そ　そう　覚えているわ[WK]",
-  "en": "",
+  "en": "Y-Yes, I remember now.",
   "line": 99,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-005",
   "jp": "私の夢にいつも出てきて[n]いつも私を[n]励ましてくれた人・・・[WK]",
-  "en": "",
+  "en": "You were always in my dreams. You were the one who kept me going...",
   "line": 101,
-  "count": 3
+  "count": 3,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-006",
   "jp": "フィ・・・・フィット？[WK]",
-  "en": "",
+  "en": "Fi... Fitt?",
   "line": 105,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-007",
   "jp": "レ　レナ！！[WK]",
-  "en": "",
+  "en": "R-Rena!!",
   "line": 113,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE10A-008",
   "jp": "気が付いたのかい？[WK]",
-  "en": "",
+  "en": "Are you awake?",
   "line": 115,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE10A-009",
   "jp": "フィット・・・・[WK]",
-  "en": "",
+  "en": "Fitt...",
   "line": 123,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-010",
   "jp": "レナ・・・・[WK]",
-  "en": "",
+  "en": "Rena...",
   "line": 131,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE10A-011",
   "jp": "わたしみんなに[n]お礼を言うのを忘れていたわ[WK]",
-  "en": "",
+  "en": "I forgot to thank everybody!",
   "line": 139,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-012",
   "jp": "なんてことかしら[n]助けていただいたっていうのに[WK]",
-  "en": "",
+  "en": "How could I? And after you all saved me, too!",
   "line": 142,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-013",
   "jp": "さあ　みんなが待っているわ[WK]",
-  "en": "",
+  "en": "Come on, everyone's waiting for us.",
   "line": 145,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-014",
   "jp": "行きましょ[WK]",
-  "en": "",
+  "en": "Let's go!",
   "line": 147,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-015",
   "jp": "あなたは[n]『光の精霊』プリムさん？[WK]",
-  "en": "",
+  "en": "You must be the Spirit of Light, Prim-san?",
   "line": 311,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-016",
   "jp": "はい　プリムとお呼び下さい[n]『セカンド・マスター』[WK]",
-  "en": "",
+  "en": "Yes. Please, call me Prim, Second Master.",
   "line": 320,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE10A-017",
   "jp": "プリム　ありがとう[n]助けていただいて・・・[WK]",
-  "en": "",
+  "en": "Prim, thank you for saving me...",
   "line": 330,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-018",
   "jp": "そして　ずっとフィットを[n]守ってきて下さって・・・[WK]",
-  "en": "",
+  "en": "And for watching over Fitt all this time...",
   "line": 333,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-019",
   "jp": "い　いえ[WK]",
-  "en": "",
+  "en": "O-Oh, not at all.",
   "line": 342,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE10A-020",
   "jp": "これからも[n]どうかよろしくお願いします[WK]",
-  "en": "",
+  "en": "Please keep taking care of us both.",
   "line": 350,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-021",
   "jp": "はい　こちらこそ　レナ[WK]",
-  "en": "",
+  "en": "Of course. I look forward to it, Rena.",
   "line": 359,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE10A-022",
   "jp": "あ　あの　あの　レナ？[WK]",
-  "en": "",
+  "en": "U-Um... Uh, Rena?",
   "line": 366,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE10A-023",
   "jp": "え　なーに？[WK]",
-  "en": "",
+  "en": "Hm? What is it?",
   "line": 373,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-024",
   "jp": "マスター　どうやら[WK]",
-  "en": "",
+  "en": "Master, it would seem...",
   "line": 381,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE10A-025",
   "jp": "レナ王女には今までの事が[n]全てわかっていらっしゃる[n]ようですね[WK]",
-  "en": "",
+  "en": "...that Princess Rena already knows everything that's happened.",
   "line": 383,
-  "count": 3
+  "count": 3,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE10A-026",
   "jp": "ミュ？[WK]",
-  "en": "",
+  "en": "Mew?",
   "line": 393,
-  "count": 1
+  "count": 1,
+  "speaker": "Mew"
  },
  {
   "id": "STAGE10A-027",
   "jp": "なんだって？！　プリム[n]レナがマスター？[WK]",
-  "en": "",
+  "en": "What did you say?! Prim, Rena is a Master?",
   "line": 401,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE10A-028",
   "jp": "どうしてレナが『マスター』に？[WK]",
-  "en": "",
+  "en": "Why would Rena be your Master?",
   "line": 404,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE10A-029",
   "jp": "マスター　私がお話し致します[WK]",
-  "en": "",
+  "en": "Master, allow me to explain.",
   "line": 412,
-  "count": 1
+  "count": 1,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE10A-030",
   "jp": "本来　私達精霊は[n]一人としか契約できません[WK]",
-  "en": "",
+  "en": "By nature, a spirit can make a pact with only one person.",
   "line": 414,
-  "count": 2
+  "count": 2,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE10A-031",
   "jp": "一人の人間と複数の精霊と[n]いうのはかまわないのですが[WK]",
-  "en": "",
+  "en": "It is no trouble for one human to have pacts with several spirits.",
   "line": 417,
-  "count": 2
+  "count": 2,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE10A-032",
   "jp": "複数の人間と一人の精霊では[n]私達にこうして実体が[n]ある限りできないです・・・[WK]",
-  "en": "",
+  "en": "But as long as we have physical bodies, one spirit cannot have pacts with several humans...",
   "line": 420,
-  "count": 3
+  "count": 3,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE10A-033",
   "jp": "もし　複数の人間と契約したら[n]同時にその人間から呼ばれた場合[n]私達の身体は引き裂かれ[n]消滅してしまいます・・[WK]",
-  "en": "",
+  "en": "If we had such pacts, and they summoned us at the same time, our bodies would be torn apart, and we would vanish...",
   "line": 424,
-  "count": 4
+  "count": 4,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE10A-034",
   "jp": "じゃあ　どうして[n]オレとレナは・・・[WK]",
-  "en": "",
+  "en": "Then how come Rena and I...?",
   "line": 435,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE10A-035",
   "jp": "それは　マスター達が[n]本当は一つの魂だったからです[WK]",
-  "en": "",
+  "en": "That is because the two of you, our Masters, were once a single soul.",
   "line": 444,
-  "count": 2
+  "count": 2,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE10A-036",
   "jp": "生まれるときに[n]二つに別れましたが・・・・[WK]",
-  "en": "",
+  "en": "It split in two when you were born...",
   "line": 447,
-  "count": 2
+  "count": 2,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE10A-037",
   "jp": "本当は一人が[n]生まれて来る筈でした[WK]",
-  "en": "",
+  "en": "In truth, you were meant to be born as one person.",
   "line": 450,
-  "count": 2
+  "count": 2,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE10A-038",
   "jp": "どうして　そんなことが・・[WK]",
-  "en": "",
+  "en": "How could something like that happen...?",
   "line": 459,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE10A-039",
   "jp": "きっとマスターが[n]この世界の混乱を予感して[WK]",
-  "en": "",
+  "en": "I believe you foresaw the chaos that would befall this world, Master...",
   "line": 467,
-  "count": 2
+  "count": 2,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE10A-040",
   "jp": "御自分の意志で[n]男と女に別れられたのだと[n]思います[WK]",
-  "en": "",
+  "en": "...and by your own will, divided yourself into a man and a woman.",
   "line": 470,
-  "count": 3
+  "count": 3,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE10A-041",
   "jp": "・・・そうだったんですか・・・レナ王女とマスターが・・・[WK]",
-  "en": "",
+  "en": "...So that's what it was... Princess Rena and Master are...",
   "line": 479,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE10A-042",
   "jp": "しかし　オレとレナが同時に[n]みんなを呼んだら[n]まずいんじゃないか？[WK]",
-  "en": "",
+  "en": "But wouldn't it be bad if Rena and I both called you at the same time?",
   "line": 487,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE10A-043",
   "jp": "それはないわ・・・[WK]",
-  "en": "",
+  "en": "That won't happen...",
   "line": 497,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-044",
   "jp": "だって私には[n]精霊を召喚する力は[n]ありませんもの[WK]",
-  "en": "",
+  "en": "You see, I don't have the power to summon spirits.",
   "line": 499,
-  "count": 3
+  "count": 3,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-045",
   "jp": "私の力はフィットの力を[n]増幅させるためのもの・・・[WK]",
-  "en": "",
+  "en": "My power makes yours stronger, Fitt...",
   "line": 503,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-046",
   "jp": "でもうれしい[n]フィットが助けに来てくれると[n]ずっと信じてた[WK]",
-  "en": "",
+  "en": "But I'm so happy! I always believed you'd come and save me, Fitt.",
   "line": 506,
-  "count": 3
+  "count": 3,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-047",
   "jp": "ありがとう　フィット[WK]",
-  "en": "",
+  "en": "Thank you, Fitt.",
   "line": 510,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-048",
   "jp": "レナ・・・[WK]",
-  "en": "",
+  "en": "Rena...",
   "line": 518,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE10A-049",
   "jp": "！！[n]フィット　気を付けて[n]魔族がくるわ！[WK]",
-  "en": "",
+  "en": "!! Fitt, be careful! Demons are coming!",
   "line": 529,
-  "count": 3
+  "count": 3,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-050",
   "jp": "やはり裏切ったか『レナ』[WK]",
-  "en": "",
+  "en": "So you did betray us, Rena.",
   "line": 578,
-  "count": 1
+  "count": 1,
+  "speaker": "Baran"
  },
  {
   "id": "STAGE10A-051",
   "jp": "所詮は人間だな・・・[WK]",
-  "en": "",
+  "en": "You are only human, after all...",
   "line": 580,
-  "count": 1
+  "count": 1,
+  "speaker": "Baran"
  },
  {
   "id": "STAGE10A-052",
   "jp": "今度こそ殺してやるから[n]ありがたく思え[WK]",
-  "en": "",
+  "en": "I'll make sure to kill you this time. Be grateful for it!",
   "line": 582,
-  "count": 2
+  "count": 2,
+  "speaker": "Baran"
  },
  {
   "id": "STAGE10A-053",
   "jp": "お前は　バラン！[WK]",
-  "en": "",
+  "en": "It's you! Baran!",
   "line": 591,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-054",
   "jp": "裏切ったですって？[n]失礼しちゃうわね[WK]",
-  "en": "",
+  "en": "Betrayed you? Well, that's just rude!",
   "line": 593,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-055",
   "jp": "私は元々[n]人間だったんですからね[WK]",
-  "en": "",
+  "en": "I was human to begin with, you know!",
   "line": 596,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-056",
   "jp": "初めから魔族の仲間になった[n]覚えはないわ[WK]",
-  "en": "",
+  "en": "I don't recall ever joining you demons!",
   "line": 599,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE10A-057",
   "jp": "ふん　生意気な口を[n]きく様になった・・・[WK]",
-  "en": "",
+  "en": "Hmph! You've grown quite the smart mouth...",
   "line": 608,
-  "count": 2
+  "count": 2,
+  "speaker": "Baran"
  },
  {
   "id": "STAGE10A-058",
   "jp": "だが容赦はしない[n]行くぞ！[WK]",
-  "en": "",
+  "en": "But I'll show you no mercy! Here I come!",
   "line": 611,
-  "count": 2
+  "count": 2,
+  "speaker": "Baran"
  },
  {
   "id": "STAGE10A-059",
   "jp": "よし　オレ達も行くぞ！[WK]",
-  "en": "",
+  "en": "All right! Let's take him on!",
   "line": 620,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE10A-060",
   "jp": "はい！[n]みんな行きましょう[WK]",
-  "en": "",
+  "en": "Yes! Let's go, everyone!",
   "line": 628,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE10A-061",
   "jp": "はい　マスター！[WK]",
-  "en": "",
+  "en": "Yes, Master!",
   "line": 641,
-  "count": 1
+  "count": 1,
+  "speaker": "Gaia"
  }
 ]

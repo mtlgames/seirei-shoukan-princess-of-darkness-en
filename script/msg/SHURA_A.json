@@ -2,134 +2,153 @@
  {
   "id": "SHURA_A-001",
   "jp": "[W3]マスターちょっといいかな？　[n][W6]・・・[W4]話があるんだけど・・・[WK]",
-  "en": "",
+  "en": "Master, got a minute? ...There's somethin' I wanna talk about...",
   "line": 50,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "SHURA_A-002",
   "jp": "[W3]どうしたんだシュラ？[n]あらたまって[W7]・・・[W3]何か用かい？[WK]",
-  "en": "",
+  "en": "What's up, Shura? You sound pretty serious... Did you need something?",
   "line": 57,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "SHURA_A-003",
   "jp": "[W3]いや・・・[W4]別に用って訳じゃないんだ[W9]けど[n]・・・・・・・・[n][W4]なあマスタ[W7]ー・・・[n][W4]がさつな精霊って[n]嫌じゃないかな？[WK]",
-  "en": "",
+  "en": "Nah... It's not like I need anything... ... Hey, Master... Don't ya hate it when a spirit's all rough around the edges?",
   "line": 64,
-  "count": 5
+  "count": 5,
+  "speaker": "Shura"
  },
  {
   "id": "SHURA_A-004",
   "jp": "[W6]シュラは[W9]　[W3]別にがさつって[n]タイプじゃ無いだろ[W9]　[n][W3]自分の気持ちに[n]素直なだけだと思うし[W9]　　[n][W7]そうゆう[W9]所　[W4]結構好きだよ[WK]",
-  "en": "",
+  "en": "I wouldn't say you're rough around the edges, Shura. You're just honest about how you feel. I actually like that about you.",
   "line": 74,
-  "count": 5
+  "count": 5,
+  "speaker": "Fitt"
  },
  {
   "id": "SHURA_A-005",
   "jp": "[W3]相変わらず[n]優しいんだなマスターは[W8]・・・[n][W5]まぁ・・・　　[n][W4]そこが好きなんだけど[WK]",
-  "en": "",
+  "en": "Same as ever. You're so nice, Master... Well... I guess that's what I love about ya...",
   "line": 84,
-  "count": 4
+  "count": 4,
+  "speaker": "Shura"
  },
  {
   "id": "SHURA_A-006",
   "jp": "[W4]え・・・[W9]？　[n]今　[W4]なんて言った？[WK]",
-  "en": "",
+  "en": "Huh...? What did you just say?",
   "line": 93,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "SHURA_A-007",
   "jp": "[W4]相変わらず優しいんだ[W9]な・・って[WK]",
-  "en": "",
+  "en": "\"Same as ever, you're so nice\"...",
   "line": 100,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "SHURA_A-008",
   "jp": "いや　その後[W5]・・・[WK]",
-  "en": "",
+  "en": "No, after that...",
   "line": 107,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "SHURA_A-009",
   "jp": "[W3]そこが好きなんだけど・・って[n]言ったんです[W8]！　　[n][W3]マスターが好きなの[W9]！　　[n][W3]こんな事何度も言わせないでくださいよ[W9]！　　　[n][W4]私はこうゆーの苦手なんだか[W9]ら・・・[WK]",
-  "en": "",
+  "en": "I said, that's what I love about you! I love you, Master! Please don't make me say it over and over! I'm no good at this sort of thing...",
   "line": 113,
-  "count": 5
+  "count": 5,
+  "speaker": "Shura"
  },
  {
   "id": "SHURA_A-010",
   "jp": "[W4]あの[W7]・・・[n][W5]その好きってのは　　[n]精霊としてって言うのか[W9]・・・[n][W5]それとも・・・[WK]",
-  "en": "",
+  "en": "Um... When you say \"love\"... do you mean as a spirit... or...",
   "line": 123,
-  "count": 4
+  "count": 4,
+  "speaker": "Fitt"
  },
  {
   "id": "SHURA_A-011",
   "jp": "[W4]一人の女としてです[W9]！　　[n][W4]一人の女としてマスターの事が好きなんです[W9]　　　[n][W5]マスターは　私の事[n]『自分の気持ちに素直だ』って[n]言ってくれたけど[W9]・・・[n][W5]私は　ずっと自分の気持ちに嘘をついてきたんです[W9]　　[n][W5]マスターの心の中に[W9]は　[W4]ずっとプリムの事があったか[W9]ら・・・　[n][W6]でも　もう限界です[n][W5]私はマスターが好きです　　　[n]たとえマスターがプリムの事を愛してるって分かってても　私はマスターが好きなんです[n]私にとってそれが契約するって事なんです[n]好きです・・・[n]大好きなんです・・・[n]マスター・・・[WK]",
-  "en": "",
+  "en": "As a woman! I'm a woman in love with you, Master! You said I'm honest about how I feel, but... I've been lying to myself about it this whole time... Because you've always had Prim in your heart... But I can't take it anymore! I love you, Master! Even if I know you're in love with Prim, I still love you! That's what making a pact means to me! I love you... I love you so much... Master...",
   "line": 132,
-  "count": 14
+  "count": 14,
+  "speaker": "Shura"
  },
  {
   "id": "SHURA_A-012",
   "jp": "[W4]シュラ[W9]・・・　[n][W6]オレが　[W4]プリムの事[n]愛してるってのは　　[n]何なんだい？[WK]",
-  "en": "",
+  "en": "Shura... What do you mean, I'm in love with Prim?",
   "line": 151,
-  "count": 4
+  "count": 4,
+  "speaker": "Fitt"
  },
  {
   "id": "SHURA_A-013",
   "jp": "[W9]え・・・　　[n][W4]違うんですかマスター[W9]・・・？[n][W4]でも　プリムはマスターの事[n]ずっと見てたんだし・・・[n]マスターだって　プリムとの[n]契約が最初なんだし・・・[WK]",
-  "en": "",
+  "en": "Huh...? You're not, Master...? But Prim's been watching over you all this time... and she's the first one you made a pact with...",
   "line": 160,
-  "count": 6
+  "count": 6,
+  "speaker": "Shura"
  },
  {
   "id": "SHURA_A-014",
   "jp": "プリムがオレの事見てたのは[n]彼女のお母さんがオレの生みの親と契約してた精霊だったからで　初めての契約が彼女なのもシュラと出会うまで契約の重さってやつを知らなかったからだよ・・・[WK]",
-  "en": "",
+  "en": "Prim watched over me because her mom was the spirit one of my birth parents had a pact with. And I made my first pact with her because, until I met you, Shura, I didn't know what a pact really means...",
   "line": 171,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "SHURA_A-015",
   "jp": "[W4]じゃ[W9]・・・[n][W4]じゃあ[W9]・・・　　[n][W4]プリムと[W9]は・・・？[WK]",
-  "en": "",
+  "en": "Then... then... you and Prim are...?",
   "line": 178,
-  "count": 3
+  "count": 3,
+  "speaker": "Shura"
  },
  {
   "id": "SHURA_A-016",
   "jp": "[W7]姉弟って[W4]感じかな[W9]　　　[n][W4]たぶん向こうもそう思ってるよ…[n]でも　そうか・・・シュラも[n]俺のこと好きだったんだ・・・[WK]",
-  "en": "",
+  "en": "Like brother and sister, I guess. I'm pretty sure she feels the same way... But wow... So you love me, too, Shura...",
   "line": 186,
-  "count": 4
+  "count": 4,
+  "speaker": "Fitt"
  },
  {
   "id": "SHURA_A-017",
   "jp": "[W9]え・・・[n]シュラもって・・・[n]マスターも？　　[n][W7]マスターも・・・[n]私の事・・・[WK]",
-  "en": "",
+  "en": "Huh...? \"You love me, too, Shura\"...? You, too, Master? You... love me...?",
   "line": 195,
-  "count": 5
+  "count": 5,
+  "speaker": "Shura"
  },
  {
   "id": "SHURA_A-018",
   "jp": "[W4]ああ[W7]・・・[n][W5]シュラは　[W4]そう言う事[n]興味無いかなって思ってたから[n]諦めてたんだけど・・・[WK]",
-  "en": "",
+  "en": "Yeah... I figured you weren't interested in that kind of thing, Shura, so I'd given up...",
   "line": 206,
-  "count": 4
+  "count": 4,
+  "speaker": "Fitt"
  },
  {
   "id": "SHURA_A-019",
   "jp": "[W4]マスター！[WK]",
-  "en": "",
+  "en": "Master!",
   "line": 216,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  }
 ]

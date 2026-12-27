@@ -2,7 +2,7 @@
  {
   "id": "CAMP-00944",
   "jp": "パープルプルーン[n]ＭＰ　ＭＡＸ＋３",
-  "en": "",
+  "en": "Purple Prune[n]Max MP +3",
   "off": 2372,
   "room": 36,
   "dup": "CAMP-00944"
@@ -10,7 +10,7 @@
  {
   "id": "CAMP-00968",
   "jp": "ブルーグレープ[n]ＨＰ　ＭＡＸ＋３",
-  "en": "",
+  "en": "Blue Grape[n]Max HP +3",
   "off": 2408,
   "room": 32,
   "dup": "CAMP-00968"
@@ -18,7 +18,7 @@
  {
   "id": "CAMP-00988",
   "jp": "イエローレモン[n]ＬＵＫ＋３",
-  "en": "",
+  "en": "Yellow Lemon[n]LUK +3",
   "off": 2440,
   "room": 28,
   "dup": "CAMP-00988"
@@ -26,7 +26,7 @@
  {
   "id": "CAMP-009a4",
   "jp": "グリーンアップル[n]ＩＮＴ＋３",
-  "en": "",
+  "en": "Green Apple[n]INT +3",
   "off": 2468,
   "room": 28,
   "dup": "CAMP-009a4"
@@ -34,7 +34,7 @@
  {
   "id": "CAMP-009c0",
   "jp": "ホワイトピーチ[n]ＡＧＩ＋３",
-  "en": "",
+  "en": "White Peach[n]AGI +3",
   "off": 2496,
   "room": 28,
   "dup": "CAMP-009c0"
@@ -42,7 +42,7 @@
  {
   "id": "CAMP-009dc",
   "jp": "ブラウンチェリー[n]ＤＥＦ＋３",
-  "en": "",
+  "en": "Brown Cherry[n]DEF +3",
   "off": 2524,
   "room": 28,
   "dup": "CAMP-009dc"
@@ -50,7 +50,7 @@
  {
   "id": "CAMP-009f8",
   "jp": "レッドベリー[n]ＳＴＲ＋３",
-  "en": "",
+  "en": "Red Berry[n]STR +3",
   "off": 2552,
   "room": 24,
   "dup": "CAMP-009f8"
@@ -58,7 +58,7 @@
  {
   "id": "CAMP-00a10",
   "jp": "聖なる水[n]ＭＰ全回復",
-  "en": "",
+  "en": "Holy Water[n]Restores all MP",
   "off": 2576,
   "room": 20,
   "dup": "CAMP-00a10"
@@ -66,7 +66,7 @@
  {
   "id": "CAMP-00a24",
   "jp": "魔法薬[n]ＭＰ２０回復",
-  "en": "",
+  "en": "Magic Potion[n]Restores 20 MP",
   "off": 2596,
   "room": 20,
   "dup": "CAMP-00a24"
@@ -74,7 +74,7 @@
  {
   "id": "CAMP-00a38",
   "jp": "いやしの水[n]ＨＰ全回復",
-  "en": "",
+  "en": "Healing Water[n]Restores all HP",
   "off": 2616,
   "room": 24,
   "dup": "CAMP-00a38"
@@ -82,7 +82,7 @@
  {
   "id": "CAMP-00a50",
   "jp": "回復薬[n]ＨＰ５０回復",
-  "en": "",
+  "en": "Healing Potion[n]Restores 50 HP",
   "off": 2640,
   "room": 20,
   "dup": "CAMP-00a50"
@@ -90,7 +90,7 @@
  {
   "id": "CAMP-00a64",
   "jp": "薬草[n]ＨＰ１０回復",
-  "en": "",
+  "en": "Healing Herb[n]Restores 10 HP",
   "off": 2660,
   "room": 20,
   "dup": "CAMP-00a64"
@@ -98,7 +98,7 @@
  {
   "id": "CAMP-00ad0",
   "jp": "竜燐のブローチ[n]ＤＥＦ＋５",
-  "en": "",
+  "en": "Dragon Brooch[n]DEF +5",
   "off": 2768,
   "room": 28,
   "dup": "CAMP-00ad0"
@@ -106,7 +106,7 @@
  {
   "id": "CAMP-00aec",
   "jp": "魔法のブローチ[n]ＩＮＴ＋５",
-  "en": "",
+  "en": "Magic Brooch[n]INT +5",
   "off": 2796,
   "room": 28,
   "dup": "CAMP-00aec"
@@ -114,7 +114,7 @@
  {
   "id": "CAMP-00b08",
   "jp": "幸運のブローチ[n]ＬＵＫ＋５",
-  "en": "",
+  "en": "Lucky Brooch[n]LUK +5",
   "off": 2824,
   "room": 28,
   "dup": "CAMP-00b08"
@@ -122,7 +122,7 @@
  {
   "id": "CAMP-00b24",
   "jp": "瞬速のブローチ[n]ＡＧＩ＋５",
-  "en": "",
+  "en": "Swift Brooch[n]AGI +5",
   "off": 2852,
   "room": 28,
   "dup": "CAMP-00b24"
@@ -130,7 +130,7 @@
  {
   "id": "CAMP-00b40",
   "jp": "力のブローチ[n]ＳＴＲ＋５",
-  "en": "",
+  "en": "Power Brooch[n]STR +5",
   "off": 2880,
   "room": 24,
   "dup": "CAMP-00b40"
@@ -138,7 +138,7 @@
  {
   "id": "CAMP-00b58",
   "jp": "ダイヤの指輪[n]ＳＴＲ＋１０",
-  "en": "",
+  "en": "Diamond Ring[n]STR +10",
   "off": 2904,
   "room": 28,
   "dup": "CAMP-00b58"
@@ -146,7 +146,7 @@
  {
   "id": "CAMP-00b74",
   "jp": "ルビーの指輪[n]ＳＴＲ＋８",
-  "en": "",
+  "en": "Ruby Ring[n]STR +8",
   "off": 2932,
   "room": 24,
   "dup": "CAMP-00b74"
@@ -154,7 +154,7 @@
  {
   "id": "CAMP-00b8c",
   "jp": "金の指輪[n]ＳＴＲ＋６",
-  "en": "",
+  "en": "Gold Ring[n]STR +6",
   "off": 2956,
   "room": 20,
   "dup": "CAMP-00b8c"
@@ -162,7 +162,7 @@
  {
   "id": "CAMP-00ba0",
   "jp": "銀の指輪[n]ＳＴＲ＋４",
-  "en": "",
+  "en": "Silver Ring[n]STR +4",
   "off": 2976,
   "room": 20,
   "dup": "CAMP-00ba0"
@@ -170,7 +170,7 @@
  {
   "id": "CAMP-00bb4",
   "jp": "真珠の指輪[n]ＳＴＲ＋２",
-  "en": "",
+  "en": "Pearl Ring[n]STR +2",
   "off": 2996,
   "room": 24,
   "dup": "CAMP-00bb4"
@@ -178,7 +178,7 @@
  {
   "id": "CAMP-00c0c",
   "jp": "[~c832]メモリーカードが差し込まれていません。",
-  "en": "",
+  "en": "[~c832]No memory card is inserted.",
   "off": 3084,
   "room": 44,
   "dup": "CAMP-00c0c"
@@ -186,7 +186,7 @@
  {
   "id": "CAMP-00c38",
   "jp": "[~c832]メモリーカードが壊れています。",
-  "en": "",
+  "en": "[~c832]The memory card is damaged.",
   "off": 3128,
   "room": 36,
   "dup": "CAMP-00c38"
@@ -194,7 +194,7 @@
  {
   "id": "CAMP-00c5c",
   "jp": "[~c832]メモリーカードの空き容量が[n]不足しています。",
-  "en": "",
+  "en": "[~c832]Not enough free space[n]on the memory card.",
   "off": 3164,
   "room": 52,
   "dup": "CAMP-00c5c"
@@ -202,7 +202,7 @@
  {
   "id": "CAMP-00c90",
   "jp": "[~c832]メモリーカードとのアクセスに[n]失敗しました。",
-  "en": "",
+  "en": "[~c832]Could not access[n]the memory card.",
   "off": 3216,
   "room": 52,
   "dup": "CAMP-00c90"
@@ -210,7 +210,7 @@
  {
   "id": "CAMP-00cc4",
   "jp": "どれにセーブしますか？[n][n]",
-  "en": "",
+  "en": "Save to which file?[n][n]",
   "off": 3268,
   "room": 28,
   "dup": "CAMP-00cc4"
@@ -218,7 +218,7 @@
  {
   "id": "CAMP-00ce0",
   "jp": "%d：データがありません[n]",
-  "en": "",
+  "en": "%d: No data[n]",
   "off": 3296,
   "room": 24,
   "dup": "CAMP-00ce0"
@@ -226,7 +226,7 @@
  {
   "id": "CAMP-00cf8",
   "jp": "%d：データが壊れています[n]",
-  "en": "",
+  "en": "%d: Damaged data[n]",
   "off": 3320,
   "room": 28,
   "dup": "CAMP-00cf8"
@@ -234,7 +234,7 @@
  {
   "id": "CAMP-00d14",
   "jp": "%d：%-6s　フィット　Ｌｖ%-2d[n]",
-  "en": "",
+  "en": "%d: Chapter %-2s  Fitt  Lv%-2d[n]",
   "off": 3348,
   "room": 32,
   "dup": "CAMP-00d14"
@@ -242,7 +242,7 @@
  {
   "id": "CAMP-00d34",
   "jp": "[~c832]メモリーカードのフォーマットに[n]失敗しました。",
-  "en": "",
+  "en": "[~c832]Could not format[n]the memory card.",
   "off": 3380,
   "room": 52,
   "dup": "CAMP-00d34"
@@ -250,7 +250,7 @@
  {
   "id": "CAMP-00d68",
   "jp": "セーブしました。",
-  "en": "",
+  "en": "Game saved.",
   "off": 3432,
   "room": 20,
   "dup": "CAMP-00d68"
@@ -258,7 +258,7 @@
  {
   "id": "CAMP-00db4",
   "jp": "[~c832]メモリーカードが差し込まれていません。",
-  "en": "",
+  "en": "[~c832]No memory card is inserted.",
   "off": 3508,
   "room": 44,
   "dup": "CAMP-00c0c"
@@ -266,7 +266,7 @@
  {
   "id": "CAMP-00de0",
   "jp": "[~c832]メモリーカードが壊れています。",
-  "en": "",
+  "en": "[~c832]The memory card is damaged.",
   "off": 3552,
   "room": 36,
   "dup": "CAMP-00c38"
@@ -274,7 +274,7 @@
  {
   "id": "CAMP-00e04",
   "jp": "[~c832]メモリーカードにデータがありません。",
-  "en": "",
+  "en": "[~c832]There is no data on the memory card.",
   "off": 3588,
   "room": 44,
   "dup": "CAMP-00e04"
@@ -282,7 +282,7 @@
  {
   "id": "CAMP-00e30",
   "jp": "[~c832]メモリーカードとのアクセスに[n]失敗しました。",
-  "en": "",
+  "en": "[~c832]Could not access[n]the memory card.",
   "off": 3632,
   "room": 52,
   "dup": "CAMP-00c90"
@@ -290,7 +290,7 @@
  {
   "id": "CAMP-00e64",
   "jp": "どのデータで再開しますか？[n][n]",
-  "en": "",
+  "en": "Continue from which file?[n][n]",
   "off": 3684,
   "room": 32,
   "dup": "CAMP-00e64"
@@ -298,7 +298,7 @@
  {
   "id": "CAMP-00e84",
   "jp": "%d：データがありません[n]",
-  "en": "",
+  "en": "%d: No data[n]",
   "off": 3716,
   "room": 24,
   "dup": "CAMP-00ce0"
@@ -306,7 +306,7 @@
  {
   "id": "CAMP-00e9c",
   "jp": "%d：データが壊れています[n]",
-  "en": "",
+  "en": "%d: Damaged data[n]",
   "off": 3740,
   "room": 28,
   "dup": "CAMP-00cf8"
@@ -314,7 +314,7 @@
  {
   "id": "CAMP-00eb8",
   "jp": "%d：%-6s　フィット　Ｌｖ%-2d[n]",
-  "en": "",
+  "en": "%d: Chapter %-2s  Fitt  Lv%-2d[n]",
   "off": 3768,
   "room": 32,
   "dup": "CAMP-00d14"
@@ -322,7 +322,7 @@
  {
   "id": "CAMP-00ed8",
   "jp": "再開してもよろしいですか？[n]　はい…[~c832]○[~c888]　　いいえ…[~c558]×[~c888]",
-  "en": "",
+  "en": "Continue from this file?[n]  Yes: [~c832]O[~c888]    No: [~c558]X[~c888]",
   "off": 3800,
   "room": 72,
   "dup": "CAMP-00ed8"
@@ -330,7 +330,7 @@
  {
   "id": "CAMP-00f20",
   "jp": "ロードしました。",
-  "en": "",
+  "en": "Game loaded.",
   "off": 3872,
   "room": 20,
   "dup": "CAMP-00f20"
@@ -338,7 +338,7 @@
  {
   "id": "CAMP-00f50",
   "jp": "対象キャラクタ選択[n]",
-  "en": "",
+  "en": "Choose a character[n]",
   "off": 3920,
   "room": 20,
   "dup": "CAMP-00f50"
@@ -346,7 +346,7 @@
  {
   "id": "CAMP-00f64",
   "jp": "装備[n]アイテム[n]セーブ[n]ロード[n]開始[n]",
-  "en": "",
+  "en": "Equip[n]Items[n]Save[n]Load[n]Start[n]",
   "off": 3940,
   "room": 36,
   "dup": "CAMP-00f64"
@@ -354,7 +354,7 @@
  {
   "id": "CAMP-01034",
   "jp": "すでにデータが存在します。[n]上書きしてもよろしいですか？[n]　はい…[~c832]○[~c888]　　　いいえ…[~c558]×[~c888]",
-  "en": "",
+  "en": "This file already has data.[n]Overwrite it?[n]  Yes: [~c832]O[~c888]    No: [~c558]X[~c888]",
   "off": 4148,
   "room": 104,
   "dup": "CAMP-01034"
@@ -362,7 +362,7 @@
  {
   "id": "CAMP-0109c",
   "jp": "メモリーカードがフォーマットされて[n]いないので、データが書き込めません。[n]フォーマットしてもよろしいですか？[n]　　　はい…[~c832]○[~c888]　　　いいえ…[~c558]×[~c888]",
-  "en": "",
+  "en": "The memory card is not formatted,[n]so data cannot be saved.[n]Format it now?[n]  Yes: [~c832]O[~c888]    No: [~c558]X[~c888]",
   "off": 4252,
   "room": 160,
   "dup": "CAMP-0109c"
@@ -370,7 +370,7 @@
  {
   "id": "CAMP-0113c",
   "jp": "メモリーカードをフォーマット中…[n]絶対に途中で抜かないでください。",
-  "en": "",
+  "en": "Formatting the memory card...[n]Do not remove the memory card!",
   "off": 4412,
   "room": 68,
   "dup": "CAMP-0113c"
@@ -378,7 +378,7 @@
  {
   "id": "CAMP-01180",
   "jp": "メモリーカードに書き込み中…[n]絶対に途中で抜かないでください。",
-  "en": "",
+  "en": "Writing to the memory card...[n]Do not remove the memory card!",
   "off": 4480,
   "room": 64,
   "dup": "CAMP-01180"
@@ -386,7 +386,7 @@
  {
   "id": "CAMP-011c0",
   "jp": "メモリーカードから読み込み中…[n]絶対に途中で抜かないでください。",
-  "en": "",
+  "en": "Reading from the memory card...[n]Do not remove the memory card!",
   "off": 4544,
   "room": 64,
   "dup": "CAMP-011c0"
@@ -394,7 +394,7 @@
  {
   "id": "CAMP-01200",
   "jp": "メモリーカードをチェック中…[n]絶対に途中で抜かないでください。",
-  "en": "",
+  "en": "Checking the memory card...[n]Do not remove the memory card!",
   "off": 4608,
   "room": 64,
   "dup": "CAMP-01200"
@@ -402,7 +402,7 @@
  {
   "id": "CAMP-01400",
   "jp": "精霊召喚　～プリンセス　オブ　ダークネス～",
-  "en": "",
+  "en": "Ｐｒｉｎｃｅｓｓ　ｏｆ　Ｄａｒｋｎｅｓｓ",
   "off": 5120,
   "room": 44,
   "notes": "memory card save title: full-width only, at most 64 bytes",
@@ -411,7 +411,7 @@
  {
   "id": "CAMP-014cc",
   "jp": "開始してもよろしいですか？[n]　はい…[~c832]○[~c888]　　いいえ…[~c558]×[~c888]",
-  "en": "",
+  "en": "Start the battle now?[n]  Yes: [~c832]O[~c888]    No: [~c558]X[~c888]",
   "off": 5324,
   "room": 72,
   "dup": "CAMP-014cc"
@@ -419,7 +419,7 @@
  {
   "id": "CAMP-2266c",
   "jp": "ﾚﾅ",
-  "en": "",
+  "en": "Rena",
   "off": 140908,
   "room": 4,
   "dup": "CAMP-2266c"
@@ -427,7 +427,7 @@
  {
   "id": "CAMP-22670",
   "jp": "ｶﾞｲｱ",
-  "en": "",
+  "en": "Gaia",
   "off": 140912,
   "room": 8,
   "dup": "CAMP-22670"
@@ -435,7 +435,7 @@
  {
   "id": "CAMP-22678",
   "jp": "ｼﾙｸ",
-  "en": "",
+  "en": "Silk",
   "off": 140920,
   "room": 4,
   "dup": "CAMP-22678"
@@ -443,7 +443,7 @@
  {
   "id": "CAMP-2267c",
   "jp": "ﾏｰﾑ",
-  "en": "",
+  "en": "Marm",
   "off": 140924,
   "room": 4,
   "dup": "CAMP-2267c"
@@ -451,7 +451,7 @@
  {
   "id": "CAMP-22680",
   "jp": "ｼｭﾗ",
-  "en": "",
+  "en": "Shura",
   "off": 140928,
   "room": 4,
   "dup": "CAMP-22680"
@@ -459,7 +459,7 @@
  {
   "id": "CAMP-22684",
   "jp": "ﾌﾟﾘﾑ",
-  "en": "",
+  "en": "Prim",
   "off": 140932,
   "room": 8,
   "dup": "CAMP-22684"
@@ -467,7 +467,7 @@
  {
   "id": "CAMP-2268c",
   "jp": "ﾌｨｯﾄ",
-  "en": "",
+  "en": "Fitt",
   "off": 140940,
   "room": 8,
   "dup": "CAMP-2268c"
@@ -475,7 +475,7 @@
  {
   "id": "CAMP-2269c",
   "jp": "第%d話",
-  "en": "",
+  "en": "%d",
   "off": 140956,
   "room": 8,
   "dup": "CAMP-2269c"
@@ -483,7 +483,7 @@
  {
   "id": "CAMP-226a4",
   "jp": "第%d話",
-  "en": "",
+  "en": "%d",
   "off": 140964,
   "room": 8,
   "dup": "CAMP-2269c"

@@ -2,414 +2,473 @@
  {
   "id": "STAGE13B-001",
   "jp": "この私が負けるとは・・・[WK]",
-  "en": "",
+  "en": "To think that I would lose...",
   "line": 53,
-  "count": 1
+  "count": 1,
+  "speaker": "Zazan"
  },
  {
   "id": "STAGE13B-002",
   "jp": "ふっ・・・[n]しかし私はすぐに復活して[WK]",
-  "en": "",
+  "en": "Heh... But I will soon rise again...",
   "line": 55,
-  "count": 2
+  "count": 2,
+  "speaker": "Zazan"
  },
  {
   "id": "STAGE13B-003",
   "jp": "再びこの世界を『無』に[n]変えてくれるわ[WK]",
-  "en": "",
+  "en": "...and once more turn this world to nothingness.",
   "line": 58,
-  "count": 2
+  "count": 2,
+  "speaker": "Zazan"
  },
  {
   "id": "STAGE13B-004",
   "jp": "光りがある限り[n]闇は絶対になくなりはしない[WK]",
-  "en": "",
+  "en": "So long as there is light, darkness will never disappear.",
   "line": 61,
-  "count": 2
+  "count": 2,
+  "speaker": "Zazan"
  },
  {
   "id": "STAGE13B-005",
   "jp": "そして私も消える訳ではない[WK]",
-  "en": "",
+  "en": "And neither will I.",
   "line": 64,
-  "count": 1
+  "count": 1,
+  "speaker": "Zazan"
  },
  {
   "id": "STAGE13B-006",
   "jp": "いつでも闇がお前を[n]この世界を狙うぞ[WK]",
-  "en": "",
+  "en": "Darkness will forever lie in wait for you... and for this world!",
   "line": 66,
-  "count": 2
+  "count": 2,
+  "speaker": "Zazan"
  },
  {
   "id": "STAGE13B-007",
   "jp": "オレは闇を恐れはしない！！[WK]",
-  "en": "",
+  "en": "I'm not afraid of darkness!!",
   "line": 75,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE13B-008",
   "jp": "なに？！[WK]",
-  "en": "",
+  "en": "What?!",
   "line": 83,
-  "count": 1
+  "count": 1,
+  "speaker": "Zazan"
  },
  {
   "id": "STAGE13B-009",
   "jp": "フィット・・・[WK]",
-  "en": "",
+  "en": "Fitt...",
   "line": 91,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE13B-010",
   "jp": "確かに　闇は人の心に[n]『悪』や『恐怖』を宿しやすい[WK]",
-  "en": "",
+  "en": "It's true that darkness easily plants evil and fear in people's hearts.",
   "line": 99,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE13B-011",
   "jp": "それに闇を束ねる[n]お前の考えも分かった[WK]",
-  "en": "",
+  "en": "And I get how you see things, too. You rule the darkness, after all.",
   "line": 102,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE13B-012",
   "jp": "しかし[n]『止められない破滅に[n]　向かってあがきつづける人間』[n]お前は愚かだと言うが[n]オレはそんな人間が好きだ[WK]",
-  "en": "",
+  "en": "But humans struggle on and on against a ruin that can't be stopped... You call them fools, but that's what I love about them!",
   "line": 105,
-  "count": 5
+  "count": 5,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE13B-013",
   "jp": "そんな人間でいたい・・・・・[WK]",
-  "en": "",
+  "en": "And I want to stay one of them...",
   "line": 111,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE13B-014",
   "jp": "オレは『光の一族』だが[n]心の中に『光』しか持っていない[n]わけじゃない[WK]",
-  "en": "",
+  "en": "I may be of the Clan of Light, but light isn't the only thing I have in my heart.",
   "line": 113,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE13B-015",
   "jp": "『闇』の部分だって持っている[WK]",
-  "en": "",
+  "en": "There's darkness in me, too.",
   "line": 117,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE13B-016",
   "jp": "もしも　お前の言う[n]『光』も『闇』もない世界[n]『原始の世界』から[n]俺達が生まれたのなら・・・[n]光も闇も本質は一緒のはずだ！[WK]",
-  "en": "",
+  "en": "If we were all born from this \"primordial world\" of yours, with no light or darkness... then deep down, light and darkness must be the same!",
   "line": 119,
-  "count": 5
+  "count": 5,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE13B-017",
   "jp": "それに　ただ破滅に[n]向かって待っている・・・[n]オレはこの世界を[n]そんな風にはしたくない！[WK]",
-  "en": "",
+  "en": "And just sitting here waiting for ruin to come... I don't want our world to end up like that!",
   "line": 125,
-  "count": 4
+  "count": 4,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE13B-018",
   "jp": "私がまだ光と共にあるころ・・・[WK]",
-  "en": "",
+  "en": "Long ago, when I was still one with the light...",
   "line": 136,
-  "count": 1
+  "count": 1,
+  "speaker": "Zazan"
  },
  {
   "id": "STAGE13B-019",
   "jp": "世界には空間も時間すらもなく[WK]",
-  "en": "",
+  "en": "...the world had neither space nor even time.",
   "line": 138,
-  "count": 1
+  "count": 1,
+  "speaker": "Zazan"
  },
  {
   "id": "STAGE13B-020",
   "jp": "無だけがそこに存在した[WK]",
-  "en": "",
+  "en": "Only nothingness existed there.",
   "line": 140,
-  "count": 1
+  "count": 1,
+  "speaker": "Zazan"
  },
  {
   "id": "STAGE13B-021",
   "jp": "何もないはずなのに[WK]",
-  "en": "",
+  "en": "And though there should have been nothing...",
   "line": 142,
-  "count": 1
+  "count": 1,
+  "speaker": "Zazan"
  },
  {
   "id": "STAGE13B-022",
   "jp": "そこには希望が満ちていた・・・[WK]",
-  "en": "",
+  "en": "...that place was full of hope...",
   "line": 144,
-  "count": 1
+  "count": 1,
+  "speaker": "Zazan"
  },
  {
   "id": "STAGE13B-023",
   "jp": "ふっ・・・[n]お前がどんな世界を作るのか[n]楽しみだ[WK]",
-  "en": "",
+  "en": "Heh... I look forward to seeing what kind of world you create.",
   "line": 146,
-  "count": 3
+  "count": 3,
+  "speaker": "Zazan"
  },
  {
   "id": "STAGE13B-024",
   "jp": "私はしばし　眠りにつこう・・・[WK]",
-  "en": "",
+  "en": "I shall sleep for a while...",
   "line": 150,
-  "count": 1
+  "count": 1,
+  "speaker": "Zazan"
  },
  {
   "id": "STAGE13B-025",
   "jp": "忘れるな・・・[n]忘れるなよ[n]『光の王』・・・[WK]",
-  "en": "",
+  "en": "Do not forget... Never forget, King of Light...",
   "line": 152,
-  "count": 3
+  "count": 3,
+  "speaker": "Zazan"
  },
  {
   "id": "STAGE13B-026",
   "jp": "光があれば必ず闇が[n]生まれると言う事を・・[WK]",
-  "en": "",
+  "en": "Where there is light, darkness is always born...",
   "line": 156,
-  "count": 2
+  "count": 2,
+  "speaker": "Zazan"
  },
  {
   "id": "STAGE13B-027",
   "jp": "そして　私は決して[n]破滅への道を[n]諦めた訳ではないという事を・・[WK]",
-  "en": "",
+  "en": "And I have by no means given up the path to ruin...",
   "line": 159,
-  "count": 3
+  "count": 3,
+  "speaker": "Zazan"
  },
  {
   "id": "STAGE13B-028",
   "jp": "さらばだ・・・[WK]",
-  "en": "",
+  "en": "Farewell...",
   "line": 163,
-  "count": 1
+  "count": 1,
+  "speaker": "Zazan"
  },
  {
   "id": "STAGE13B-029",
   "jp": "フィット・・・[WK]",
-  "en": "",
+  "en": "Fitt...",
   "line": 373,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE13B-030",
   "jp": "これからどうするの？[WK]",
-  "en": "",
+  "en": "What are you going to do now?",
   "line": 375,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE13B-031",
   "jp": "ああ　そうだな[WK]",
-  "en": "",
+  "en": "Yeah... Let me think.",
   "line": 383,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE13B-032",
   "jp": "取り敢えず　もう少し旅を[n]続けてみるよ・・・[WK]",
-  "en": "",
+  "en": "For now, I think I'll keep traveling a little longer...",
   "line": 385,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE13B-033",
   "jp": "まだ　魔族の残党が[n]残っているかもしれないし[WK]",
-  "en": "",
+  "en": "There might still be some demons left out there.",
   "line": 388,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE13B-034",
   "jp": "オレを育ててくれた[n]父さんのお墓参りもしたいしね[WK]",
-  "en": "",
+  "en": "And I want to visit Dad's grave, too... He raised me, after all.",
   "line": 391,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE13B-035",
   "jp": "・・・じゃあ　私も付いて行く[WK]",
-  "en": "",
+  "en": "...Then I'm coming with you!",
   "line": 400,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE13B-036",
   "jp": "フィット一人じゃ心配だから[WK]",
-  "en": "",
+  "en": "I'd worry about you if you went alone, Fitt.",
   "line": 402,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE13B-037",
   "jp": "それに強力な魔族が[n]まだ残っていたら私の力も[n]必要でしょ[WK]",
-  "en": "",
+  "en": "And if there are any strong demons left, you'll need my power, too, right?",
   "line": 404,
-  "count": 3
+  "count": 3,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE13B-038",
   "jp": "ダメだよ[n]レナは・・・[WK]",
-  "en": "",
+  "en": "No, Rena. You're...",
   "line": 414,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE13B-039",
   "jp": "君は　この世界の王女なんだよ[WK]",
-  "en": "",
+  "en": "You're the princess of this world, you know.",
   "line": 417,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE13B-040",
   "jp": "世界がこれからだって言う時に[n]お城に誰もいなくちゃ[n]しょうがないだろ[WK]",
-  "en": "",
+  "en": "The world's about to make a new start. There has to be someone in the castle!",
   "line": 419,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE13B-041",
   "jp": "あら　じゃあフィットだって[n]この世界の・・・[WK]",
-  "en": "",
+  "en": "Oh? Well then, Fitt, that makes you this world's...",
   "line": 429,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE13B-042",
   "jp": "やれやれ　こんなことじゃ[WK]",
-  "en": "",
+  "en": "Sheesh, if these two keep this up...",
   "line": 602,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE13B-043",
   "jp": "この世界もこの先[n]思いやられるな・・・[WK]",
-  "en": "",
+  "en": "...I hate to think what's gonna become of this world...",
   "line": 604,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE13B-044",
   "jp": "そうね・・・[n]マスターってあまり政治向き[n]じゃないみたいですし[WK]",
-  "en": "",
+  "en": "Yes... Master does not appear to be cut out for politics...",
   "line": 613,
-  "count": 3
+  "count": 3,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE13B-045",
   "jp": "私は　いいと思いますけど・・・[WK]",
-  "en": "",
+  "en": "I think he'd do just fine, though...",
   "line": 623,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE13B-046",
   "jp": "ま　なるようにしか[n]ならないだろう[WK]",
-  "en": "",
+  "en": "Well, what will be, will be.",
   "line": 631,
-  "count": 2
+  "count": 2,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE13B-047",
   "jp": "みんな[WK]",
-  "en": "",
+  "en": "Everybody!",
   "line": 640,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE13B-048",
   "jp": "魔王を倒したからって[n]闇がなくなった訳じゃないのよ[WK]",
-  "en": "",
+  "en": "Darkness isn't gone just because we defeated the Demon King.",
   "line": 642,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE13B-049",
   "jp": "魔王も言ってたように[WK]",
-  "en": "",
+  "en": "It's like the Demon King said.",
   "line": 645,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE13B-050",
   "jp": "『光がある所には[n]　必ず闇が生まれる』[WK]",
-  "en": "",
+  "en": "\"Where there is light, darkness is always born.\"",
   "line": 647,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE13B-051",
   "jp": "でも　もう二度とあの[n]魔王のような存在を[n]許してはいけない[WK]",
-  "en": "",
+  "en": "But we must never allow someone like that Demon King to exist again.",
   "line": 650,
-  "count": 3
+  "count": 3,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE13B-052",
   "jp": "そうだな[WK]",
-  "en": "",
+  "en": "You're right.",
   "line": 660,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE13B-053",
   "jp": "とかく人は魔を宿しやすい[WK]",
-  "en": "",
+  "en": "Humans are all too prone to harboring evil.",
   "line": 662,
-  "count": 1
+  "count": 1,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE13B-054",
   "jp": "いつ　その心が悪の方へ[n]傾くかわからない・・・[WK]",
-  "en": "",
+  "en": "There is no telling when a heart may lean toward it...",
   "line": 664,
-  "count": 2
+  "count": 2,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE13B-055",
   "jp": "でも　マスター達なら上手く[n]やっていけるんじゃないかな[WK]",
-  "en": "",
+  "en": "But I believe Master and the others will manage quite well.",
   "line": 673,
-  "count": 2
+  "count": 2,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE13B-056",
   "jp": "なんて言ったって[n]『この私のマスター』なんだから[WK]",
-  "en": "",
+  "en": "After all, he is MY Master.",
   "line": 676,
-  "count": 2
+  "count": 2,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE13B-057",
   "jp": "ガイア！[n]『私』じゃない[n]『私達』ですわ！[WK]",
-  "en": "",
+  "en": "Gaia! Not \"my\" Master! He is OUR Master!",
   "line": 685,
-  "count": 3
+  "count": 3,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE13B-058",
   "jp": "そうですね[n]私達もこれから忙しくなりそうですね[WK]",
-  "en": "",
+  "en": "That's right. It looks like we'll be busy from now on, too.",
   "line": 695,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE13B-059",
   "jp": "ミュー　ミュー[WK]",
-  "en": "",
+  "en": "Meww! Meww!",
   "line": 704,
-  "count": 1
+  "count": 1,
+  "speaker": "Mew"
  }
 ]

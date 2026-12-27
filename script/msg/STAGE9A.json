@@ -2,540 +2,617 @@
  {
   "id": "STAGE9A-001",
   "jp": "ここは・・・[WK]",
-  "en": "",
+  "en": "This is...",
   "line": 153,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE9A-002",
   "jp": "この場所は　見た事があるぞ！[WK]",
-  "en": "",
+  "en": "I've seen this place before!",
   "line": 155,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE9A-003",
   "jp": "ミュ？[WK]",
-  "en": "",
+  "en": "Mew?",
   "line": 163,
-  "count": 1
+  "count": 1,
+  "speaker": "Mew"
  },
  {
   "id": "STAGE9A-004",
   "jp": "本当ですか？　マスター[WK]",
-  "en": "",
+  "en": "Are you sure, Master?",
   "line": 171,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE9A-005",
   "jp": "でもここは　マスターが[n]住んでいた場所から[n]そうとう離れています[WK]",
-  "en": "",
+  "en": "But we're a very long way from where you used to live, Master.",
   "line": 173,
-  "count": 3
+  "count": 3,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE9A-006",
   "jp": "普通では見れる筈は[n]ないんですが・・・[WK]",
-  "en": "",
+  "en": "Normally, there's no way you could have seen it...",
   "line": 177,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE9A-007",
   "jp": "そうだな　でもどっかで・・・[WK]",
-  "en": "",
+  "en": "You're right. But I know I have, somewhere...",
   "line": 186,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE9A-008",
   "jp": "えーと・・・・[n]どこで見たんだっけかなー[WK]",
-  "en": "",
+  "en": "Let's see... Where was it...?",
   "line": 188,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE9A-009",
   "jp": "うーん・・・[WK]",
-  "en": "",
+  "en": "Hmm...",
   "line": 191,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE9A-010",
   "jp": "この地は[n]何か嫌な感じがするな・・・[WK]",
-  "en": "",
+  "en": "Something about this land feels unpleasant...",
   "line": 199,
-  "count": 2
+  "count": 2,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE9A-011",
   "jp": "何故だろう？[WK]",
-  "en": "",
+  "en": "I wonder why?",
   "line": 202,
-  "count": 1
+  "count": 1,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE9A-012",
   "jp": "ガイアもですの[WK]",
-  "en": "",
+  "en": "You feel it as well, Gaia?",
   "line": 210,
-  "count": 1
+  "count": 1,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE9A-013",
   "jp": "私も先程から[n]変な気がしてなりませんの[WK]",
-  "en": "",
+  "en": "I, too, have had the strangest feeling for some time now.",
   "line": 212,
-  "count": 2
+  "count": 2,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE9A-014",
   "jp": "私も感じます[WK]",
-  "en": "",
+  "en": "I feel it, too.",
   "line": 221,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE9A-015",
   "jp": "この気[n]ただ事じゃありません・・・[WK]",
-  "en": "",
+  "en": "There's something very wrong about this presence...",
   "line": 223,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE9A-016",
   "jp": "何なんでしょう？[WK]",
-  "en": "",
+  "en": "What could it be?",
   "line": 226,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE9A-017",
   "jp": "みんな　どうしたんだ[WK]",
-  "en": "",
+  "en": "What's up with you guys?",
   "line": 234,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE9A-018",
   "jp": "私は何も感じないけどなー[WK]",
-  "en": "",
+  "en": "I don't feel a thing.",
   "line": 236,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE9A-019",
   "jp": "シュラ　あなたも結構鈍いわね[WK]",
-  "en": "",
+  "en": "Shura, you really are rather dense.",
   "line": 244,
-  "count": 1
+  "count": 1,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE9A-020",
   "jp": "この妖気と聖なる気の[n]入り交じったような[n]へんな感覚[WK]",
-  "en": "",
+  "en": "This strange sensation, as if an evil aura and a holy one were mixed together...",
   "line": 246,
-  "count": 3
+  "count": 3,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE9A-021",
   "jp": "気付きませんの？[WK]",
-  "en": "",
+  "en": "Do you not notice it?",
   "line": 250,
-  "count": 1
+  "count": 1,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE9A-022",
   "jp": "近くに魔族が[n]いるのかもしれません・・・[WK]",
-  "en": "",
+  "en": "There may be a demon nearby...",
   "line": 258,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE9A-023",
   "jp": "そうだな[n]気を引き締めていた方が[n]よさそうだ[WK]",
-  "en": "",
+  "en": "Yes. We had best stay on our guard.",
   "line": 267,
-  "count": 3
+  "count": 3,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE9A-024",
   "jp": "ミュー　ミュー[WK]",
-  "en": "",
+  "en": "Meww! Meww!",
   "line": 277,
-  "count": 1
+  "count": 1,
+  "speaker": "Mew"
  },
  {
   "id": "STAGE9A-025",
   "jp": "うーーん　思い出せない[WK]",
-  "en": "",
+  "en": "Hmmm, I just can't remember!",
   "line": 285,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE9A-026",
   "jp": "マスター　きっと[n]夢でも見たんですよ[WK]",
-  "en": "",
+  "en": "Maybe you just dreamed it, Master!",
   "line": 293,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE9A-027",
   "jp": "そうか・・・そうだな・・ん？[WK]",
-  "en": "",
+  "en": "Yeah... Maybe I did... Hm?",
   "line": 302,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE9A-028",
   "jp": "ゆめ・・・夢・・・・・・・・[WK]",
-  "en": "",
+  "en": "A dream... a dream...",
   "line": 304,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE9A-029",
   "jp": "！！[n]そうだ夢で見たんだ！[WK]",
-  "en": "",
+  "en": "!! That's it! I saw it in a dream!",
   "line": 308,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE9A-030",
   "jp": "はい　そうですよ　きっと[WK]",
-  "en": "",
+  "en": "Yes! I'm sure you did!",
   "line": 317,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE9A-031",
   "jp": "違う　違う[WK]",
-  "en": "",
+  "en": "No, no, that's not what I mean!",
   "line": 325,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE9A-032",
   "jp": "夢で見た『女の子』[n]あの子がいた場所が[n]ここにそっくりなんだ！[WK]",
-  "en": "",
+  "en": "The girl I saw in my dream! She was somewhere that looked just like this!",
   "line": 327,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE9A-033",
   "jp": "あの木[n]あの岩[n]そうそう[n]ここにこんな感じで・・・[WK]",
-  "en": "",
+  "en": "That tree! That rock! Yeah, yeah, it was just like this...",
   "line": 331,
-  "count": 4
+  "count": 4,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE9A-034",
   "jp": "確かこの向こうに・・・・[WK]",
-  "en": "",
+  "en": "So if I'm right, over there...",
   "line": 336,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE9A-035",
   "jp": "何者だ！[WK]",
-  "en": "",
+  "en": "Who goes there!?",
   "line": 447,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE9A-036",
   "jp": "ここには私の結界を[n]張ってあったのに[WK]",
-  "en": "",
+  "en": "I sealed this place with my own barrier...",
   "line": 449,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE9A-037",
   "jp": "こうもやすやすと入って来るとは[WK]",
-  "en": "",
+  "en": "...and yet you walk in here with such ease.",
   "line": 452,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE9A-038",
   "jp": "お前は何者だ！[WK]",
-  "en": "",
+  "en": "Who are you!?",
   "line": 454,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE9A-039",
   "jp": "マスター　魔族です[n]さがって下さい[WK]",
-  "en": "",
+  "en": "Master, it's a demon! Please, get back!",
   "line": 462,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE9A-040",
   "jp": "みんな敵よ！[WK]",
-  "en": "",
+  "en": "Everyone, it's an enemy!",
   "line": 465,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE9A-041",
   "jp": "マ　マスター？[WK]",
-  "en": "",
+  "en": "M-Master?",
   "line": 467,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE9A-042",
   "jp": "に　似ている・・・・[WK]",
-  "en": "",
+  "en": "Sh-She looks like her...",
   "line": 475,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE9A-043",
   "jp": "姿こそ変えているが[n]間違いない・・・[WK]",
-  "en": "",
+  "en": "She looks different, but there's no mistake...",
   "line": 477,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE9A-044",
   "jp": "あの子だ・・・・[WK]",
-  "en": "",
+  "en": "It's that girl...",
   "line": 480,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE9A-045",
   "jp": "まさか？[n]あの魔族が[n]レナ王女だって言うんですか[WK]",
-  "en": "",
+  "en": "It can't be... You mean that demon is Princess Rena?",
   "line": 488,
-  "count": 3
+  "count": 3,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE9A-046",
   "jp": "あんな邪悪な気を[n]放っている魔族が・・・・[WK]",
-  "en": "",
+  "en": "A demon giving off an aura that evil...?",
   "line": 492,
-  "count": 2
+  "count": 2,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE9A-047",
   "jp": "ほう　人間と精霊・・・[WK]",
-  "en": "",
+  "en": "Oh? A human and spirits...",
   "line": 501,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE9A-048",
   "jp": "そうか　お前達か[WK]",
-  "en": "",
+  "en": "I see. So it is you.",
   "line": 503,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE9A-049",
   "jp": "聞いているぞ[n]魔族どもから　お前達の事はな[WK]",
-  "en": "",
+  "en": "The demons have told me all about you.",
   "line": 505,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE9A-050",
   "jp": "しかし　よくもこの私『レナ』の元にたどり着けたものだ[WK]",
-  "en": "",
+  "en": "Still, I am impressed. You have found your way to me, to Rena herself.",
   "line": 508,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE9A-051",
   "jp": "よし　私がじきじきに[n]相手をしてやろう・・・[WK]",
-  "en": "",
+  "en": "Very well. I will deal with you myself...",
   "line": 510,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE9A-052",
   "jp": "ん　どうした？[WK]",
-  "en": "",
+  "en": "Hm? What is the matter?",
   "line": 513,
-  "count": 1
+  "count": 1,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE9A-053",
   "jp": "マスター　あの魔族[WK]",
-  "en": "",
+  "en": "Master, that demon...",
   "line": 521,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE9A-054",
   "jp": "今までとは比べ物に[n]ならないくらいの戦闘値です[WK]",
-  "en": "",
+  "en": "Her battle power is beyond anything we've faced until now!",
   "line": 523,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE9A-055",
   "jp": "気を付けて下さい[WK]",
-  "en": "",
+  "en": "Please be careful!",
   "line": 526,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE9A-056",
   "jp": "な　なんだ[n]このでたらめな妖気は・・・[WK]",
-  "en": "",
+  "en": "Wh-What's with this crazy aura...?",
   "line": 534,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE9A-057",
   "jp": "あの魔族からでている・・・[WK]",
-  "en": "",
+  "en": "It's coming from that demon...",
   "line": 537,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE9A-058",
   "jp": "立っているだけでも[n]押しつぶされそうですわ[WK]",
-  "en": "",
+  "en": "Merely standing here, I feel as if I shall be crushed...",
   "line": 545,
-  "count": 2
+  "count": 2,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE9A-059",
   "jp": "あ　あれがマスターの・・・[WK]",
-  "en": "",
+  "en": "Th-That's Master's...",
   "line": 554,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE9A-060",
   "jp": "ミュー　ミュー[WK]",
-  "en": "",
+  "en": "Meww! Meww!",
   "line": 562,
-  "count": 1
+  "count": 1,
+  "speaker": "Mew"
  },
  {
   "id": "STAGE9A-061",
   "jp": "マスター　敵がきます[WK]",
-  "en": "",
+  "en": "Master, the enemy is coming.",
   "line": 570,
-  "count": 1
+  "count": 1,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE9A-062",
   "jp": "戦闘準備を！[WK]",
-  "en": "",
+  "en": "Prepare for battle!",
   "line": 572,
-  "count": 1
+  "count": 1,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE9A-063",
   "jp": "・・・あの子と[n]戦わなければいけないのか？[WK]",
-  "en": "",
+  "en": "...Do I have to fight her?",
   "line": 580,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE9A-064",
   "jp": "どうしても・・[WK]",
-  "en": "",
+  "en": "Is there really no other way...?",
   "line": 583,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE9A-065",
   "jp": "マスター　しっかりして下さい[WK]",
-  "en": "",
+  "en": "Master, please, pull yourself together!",
   "line": 591,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE9A-066",
   "jp": "オ　オレは・・・[WK]",
-  "en": "",
+  "en": "I... I...",
   "line": 600,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE9A-067",
   "jp": "人間　かかってこないなら[n]私から行くぞ[WK]",
-  "en": "",
+  "en": "Human! If you will not come at me, then I will come at you!",
   "line": 608,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE9A-068",
   "jp": "（助けて・・・・[n]　私を倒して・・・）[WK]",
-  "en": "",
+  "en": "(Help me... Defeat me...)",
   "line": 611,
-  "count": 2
+  "count": 2,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE9A-069",
   "jp": "こ　この声は・・・・・・・[WK]",
-  "en": "",
+  "en": "Th-That voice...!",
   "line": 620,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE9A-070",
   "jp": "（はやく・・[n]　私を・・・[n]　倒して・・・）[WK]",
-  "en": "",
+  "en": "(Hurry... You must... defeat me...)",
   "line": 628,
-  "count": 3
+  "count": 3,
+  "speaker": "Rena"
  },
  {
   "id": "STAGE9A-071",
   "jp": "[W6]・・・・・[WK]",
-  "en": "",
+  "en": "...",
   "line": 637,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE9A-072",
   "jp": "・・・・・[WK]",
-  "en": "",
+  "en": "...",
   "line": 638,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE9A-073",
   "jp": "・・・・・[WK]",
-  "en": "",
+  "en": "...",
   "line": 639,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE9A-074",
   "jp": "・・・・・[WK]",
-  "en": "",
+  "en": "...",
   "line": 640,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE9A-075",
   "jp": "わかった・・・[WK]",
-  "en": "",
+  "en": "I understand...",
   "line": 644,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE9A-076",
   "jp": "よし　みんな行くぞ！[WK]",
-  "en": "",
+  "en": "All right! Let's go, everyone!",
   "line": 646,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE9A-077",
   "jp": "はい　マスター[WK]",
-  "en": "",
+  "en": "Yes, Master!",
   "line": 658,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  }
 ]

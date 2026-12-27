@@ -94,16 +94,29 @@ def differences(image):
 
 
 def edits():
-    """{disc path: new bytes} for the translation. Empty until text is inserted (phase 5 on)."""
-    return {}
+    """{disc path: new bytes} for the translation: the scripts, the EXE strings and the pictures."""
+    import extract  # these import this module
+    import gfx
+    import latin
+    import layout
+
+    out = gfx.files()
+    for path, disc, data in extract.sources():
+        entries = [{**e, "en": layout.final(e)} for e in extract.load(path)]
+        if disc.endswith(".MSG"):
+            out[disc] = gfx.show(disc, latin.script(data, entries))
+        else:
+            out[disc] = latin.overlay(path.stem, data, entries)
+    return out
 
 
 def text_files():
-    """{disc path: original bytes} of every file the translation will replace: the scripts and the EXEs."""
+    """{disc path: original bytes} of every file the translation will replace: the scripts, the EXEs and the
+    pictures with text."""
     unpack()
     tree = DISC / "tree"
-    return {p.relative_to(tree).as_posix(): p.read_bytes()
-            for p in sorted([*tree.glob("MSG/**/*.MSG"), *tree.glob("BIN/*.EXE")])}
+    kinds = ("MSG/**/*.MSG", "BIN/*.EXE", "BATTLE/NAME.TIM", "VISUAL/TITLE/*.TIM", "VISUAL/NA/*.TIM", "VISUAL/STAFF/*.TIM")
+    return {p.relative_to(tree).as_posix(): p.read_bytes() for p in sorted(p for k in kinds for p in tree.glob(k))}
 
 
 def cue_indices(cue):

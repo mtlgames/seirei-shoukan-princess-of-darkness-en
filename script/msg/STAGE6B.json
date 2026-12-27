@@ -2,211 +2,241 @@
  {
   "id": "STAGE6B-001",
   "jp": "ゲゲゲッ[n]俺様が人間ごときに破れるとは[WK]",
-  "en": "",
+  "en": "Geh-heh-heh... Me, beaten by a mere human...",
   "line": 63,
-  "count": 2
+  "count": 2,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE6B-002",
   "jp": "しかも・・・[n]この力は　レナと同じ・・・[WK]",
-  "en": "",
+  "en": "And that power... It's the same as Rena's...",
   "line": 66,
-  "count": 2
+  "count": 2,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE6B-003",
   "jp": "さあ　話してもらおうか[WK]",
-  "en": "",
+  "en": "Now, start talking.",
   "line": 75,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE6B-004",
   "jp": "約束だ[WK]",
-  "en": "",
+  "en": "You promised.",
   "line": 77,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE6B-005",
   "jp": "ゲゲゲッ　馬鹿め[WK]",
-  "en": "",
+  "en": "Geh-heh-heh! You idiot!",
   "line": 85,
-  "count": 1
+  "count": 1,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE6B-006",
   "jp": "そんな約束なんぞ・・・[n]魔族が守るものか[WK]",
-  "en": "",
+  "en": "Since when does a demon keep a promise like that?",
   "line": 87,
-  "count": 2
+  "count": 2,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE6B-007",
   "jp": "お前等も道連れだ！[WK]",
-  "en": "",
+  "en": "I'm taking you all with me!",
   "line": 90,
-  "count": 1
+  "count": 1,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE6B-008",
   "jp": "マスター[n]危ない！！[WK]",
-  "en": "",
+  "en": "Master, look out!!",
   "line": 98,
-  "count": 2
+  "count": 2,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE6B-009",
   "jp": "ふう　助かったよガイア[WK]",
-  "en": "",
+  "en": "Phew. You saved us, Gaia.",
   "line": 132,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE6B-010",
   "jp": "ガイアが岩の壁を[n]作ってくれていなかったら[WK]",
-  "en": "",
+  "en": "If you hadn't made that wall of rock, Gaia...",
   "line": 134,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE6B-011",
   "jp": "今頃オレ達・・・[WK]",
-  "en": "",
+  "en": "...we'd all be...",
   "line": 137,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE6B-012",
   "jp": "マスター[n]無事で何よりです[WK]",
-  "en": "",
+  "en": "I am just glad you are safe, Master.",
   "line": 145,
-  "count": 2
+  "count": 2,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE6B-013",
   "jp": "ありがとう[WK]",
-  "en": "",
+  "en": "Thank you.",
   "line": 154,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE6B-014",
   "jp": "それにしてもあの魔族・・・[WK]",
-  "en": "",
+  "en": "Still, that demon...",
   "line": 156,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE6B-015",
   "jp": "マスター[n]あの魔族が言った事は[n]本当でしょうか？[WK]",
-  "en": "",
+  "en": "Master, do you think what the demon said was true?",
   "line": 164,
-  "count": 3
+  "count": 3,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE6B-016",
   "jp": "・・・・・[WK]",
-  "en": "",
+  "en": "...",
   "line": 174,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE6B-017",
   "jp": "マスター　元気だしなよ[WK]",
-  "en": "",
+  "en": "Aw, cheer up, Master!",
   "line": 182,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE6B-018",
   "jp": "私達がついてるじゃないか[WK]",
-  "en": "",
+  "en": "You've got us, don'tcha?",
   "line": 184,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE6B-019",
   "jp": "マスター[n]悲しんでます[WK]",
-  "en": "",
+  "en": "Master's sad...",
   "line": 192,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE6B-020",
   "jp": "シルクも悲しいです・・・[WK]",
-  "en": "",
+  "en": "That makes Silk sad, too...",
   "line": 195,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE6B-021",
   "jp": "マスター[n]私達はいつも一緒ですわ[WK]",
-  "en": "",
+  "en": "Master, we are with you, always.",
   "line": 203,
-  "count": 2
+  "count": 2,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE6B-022",
   "jp": "元気だしてください・・・[WK]",
-  "en": "",
+  "en": "So please, do cheer up...",
   "line": 206,
-  "count": 1
+  "count": 1,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE6B-023",
   "jp": "同じ場所で・・・[n]１５年振りの魔族との再会[WK]",
-  "en": "",
+  "en": "Here in the very same place... meeting that demon again after fifteen years...",
   "line": 214,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE6B-024",
   "jp": "・・・マスター[WK]",
-  "en": "",
+  "en": "...Master.",
   "line": 217,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE6B-025",
   "jp": "ああ・・・[n]みんな心配かけてすまない[WK]",
-  "en": "",
+  "en": "Yeah... Sorry for making you all worry.",
   "line": 226,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE6B-026",
   "jp": "これから先どうなるか[n]わからないけど[WK]",
-  "en": "",
+  "en": "I don't know what's going to happen from here.",
   "line": 229,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE6B-027",
   "jp": "でも　レナが生きているかも[n]しれないって事はわかった[WK]",
-  "en": "",
+  "en": "But at least now I know that Rena might be alive.",
   "line": 232,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE6B-028",
   "jp": "この先　少し希望が持てそうだ[WK]",
-  "en": "",
+  "en": "That gives me a little hope to go on.",
   "line": 235,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE6B-029",
   "jp": "行こうか・・・[WK]",
-  "en": "",
+  "en": "Let's get going...",
   "line": 237,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE6B-030",
   "jp": "はい　マスター[WK]",
-  "en": "",
+  "en": "Yes, Master.",
   "line": 245,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  }
 ]

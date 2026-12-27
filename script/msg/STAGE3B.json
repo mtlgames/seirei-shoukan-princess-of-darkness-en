@@ -2,232 +2,265 @@
  {
   "id": "STAGE3B-001",
   "jp": "どうやら倒したようだな[WK]",
-  "en": "",
+  "en": "Looks like we beat them.",
   "line": 35,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE3B-002",
   "jp": "そうですね[n]段々　敵も手強くなってきますね[WK]",
-  "en": "",
+  "en": "It does. Our enemies are getting tougher and tougher, aren't they?",
   "line": 43,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE3B-003",
   "jp": "マスターのおかげです[n]ありがとうございました[WK]",
-  "en": "",
+  "en": "It is all thanks to you, Master. I am most grateful.",
   "line": 84,
-  "count": 2
+  "count": 2,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE3B-004",
   "jp": "あ　あの・・・オレ[n]いつのまに君と契約した・・・[WK]",
-  "en": "",
+  "en": "U-Um... Since when do I have a pact with you...?",
   "line": 93,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE3B-005",
   "jp": "マームとお呼び下さい[n]マスター[WK]",
-  "en": "",
+  "en": "Please, call me Marm, Master.",
   "line": 102,
-  "count": 2
+  "count": 2,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE3B-006",
   "jp": "マスターが来た時[n]私感じたんです[WK]",
-  "en": "",
+  "en": "I felt it the moment you arrived, Master.",
   "line": 105,
-  "count": 2
+  "count": 2,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE3B-007",
   "jp": "『私のマスターになる方は[n]　この人しかいない』って[WK][cls]",
-  "en": "",
+  "en": "\"This is the only one who could ever be my Master,\" I thought.",
   "line": 110,
-  "count": 2
+  "count": 2,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE3B-008",
   "jp": "マスターも心の中で私の力が必要だと思われたでしょう？[WK]",
-  "en": "",
+  "en": "And in your heart, Master, did you not feel that you needed my power?",
   "line": 114,
-  "count": 1
+  "count": 1,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE3B-009",
   "jp": "だから契約が成立したんですわ[WK]",
-  "en": "",
+  "en": "That is why our pact was formed.",
   "line": 116,
-  "count": 1
+  "count": 1,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE3B-010",
   "jp": "契約って大切なもんなんだろう？[WK]",
-  "en": "",
+  "en": "But isn't a pact supposed to be a big deal?",
   "line": 124,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE3B-011",
   "jp": "いいのか[n]そんなに簡単に決めて・・・[WK]",
-  "en": "",
+  "en": "Are you sure you should decide it that easily...?",
   "line": 126,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE3B-012",
   "jp": "簡単にじゃありません[n]私にはマスターしかいません！[WK]",
-  "en": "",
+  "en": "I did not decide it lightly! There is no Master for me but you!",
   "line": 135,
-  "count": 2
+  "count": 2,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE3B-013",
   "jp": "フン[n]相変わらず思い込みの激しい[n]ヤツだな・・・[WK]",
-  "en": "",
+  "en": "Hmph! Same as ever. Once ya get an idea in your head, there's no stoppin' you...",
   "line": 144,
-  "count": 3
+  "count": 3,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE3B-014",
   "jp": "その短絡的な思考[n]どうも私は好きになれない[WK]",
-  "en": "",
+  "en": "I just can't stand how ya jump to conclusions like that.",
   "line": 148,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE3B-015",
   "jp": "まあ　シュラ[n]あなたもいましたの？[WK]",
-  "en": "",
+  "en": "Oh my, Shura. Were you here, too?",
   "line": 157,
-  "count": 2
+  "count": 2,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE3B-016",
   "jp": "どうりで蒸し暑いと思いましたわ[WK]",
-  "en": "",
+  "en": "I was wondering why it had become so dreadfully muggy.",
   "line": 160,
-  "count": 1
+  "count": 1,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE3B-017",
   "jp": "私もあなたのその[n]ガサツな性格が苦手ですわ[WK]",
-  "en": "",
+  "en": "I cannot abide that coarse manner of yours, either.",
   "line": 162,
-  "count": 2
+  "count": 2,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE3B-018",
   "jp": "何をー！[WK]",
-  "en": "",
+  "en": "Why, you...!",
   "line": 171,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE3B-019",
   "jp": "よしなさい二人とも[WK]",
-  "en": "",
+  "en": "Stop it, both of you.",
   "line": 179,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE3B-020",
   "jp": "こんな所で火と水の精霊が暴れたらこの地一帯はただではすまなくなってしまいますよ[WK]",
-  "en": "",
+  "en": "If the Spirit of Fire and the Spirit of Water ran wild here, this whole area would be in for it!",
   "line": 181,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE3B-021",
   "jp": "ここにはマスターも[n]いるんですから[WK]",
-  "en": "",
+  "en": "Our Master is here as well, you know.",
   "line": 183,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE3B-022",
   "jp": "プリム！[n]あなたも来てたのね[n]久しぶりですわー[WK]",
-  "en": "",
+  "en": "Prim! You came, too! It has simply been ages!",
   "line": 205,
-  "count": 3
+  "count": 3,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE3B-023",
   "jp": "ケッ[n]来てたも何も一緒に[n]戦ってたじゃないか・・・[WK]",
-  "en": "",
+  "en": "Tch! What d'ya mean, \"You came, too\"? She was fightin' right next to ya...",
   "line": 215,
-  "count": 3
+  "count": 3,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE3B-024",
   "jp": "ええ　マーム[n]私もマスターの精霊になったの[WK]",
-  "en": "",
+  "en": "Yes, Marm. I've become the Master's spirit as well.",
   "line": 225,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE3B-025",
   "jp": "これからよろしくね[WK]",
-  "en": "",
+  "en": "It'll be good to have you with us.",
   "line": 228,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE3B-026",
   "jp": "はい！[n]こちらこそよろしくお願いします[WK]",
-  "en": "",
+  "en": "Yes! The pleasure is all mine!",
   "line": 236,
-  "count": 2
+  "count": 2,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE3B-027",
   "jp": "私の時とは随分態度が[n]違うじゃないか・・・[WK]",
-  "en": "",
+  "en": "That ain't how she treated me, is it...",
   "line": 245,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE3B-028",
   "jp": "さ　いきましょ[n]マスター[n]プリム[WK]",
-  "en": "",
+  "en": "Come, let us be off! Master! Prim!",
   "line": 254,
-  "count": 3
+  "count": 3,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE3B-029",
   "jp": "何だか大変なパーティに[n]なりそうだな・・・[WK]",
-  "en": "",
+  "en": "I'm gonna have my hands full with this party...",
   "line": 264,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE3B-030",
   "jp": "光の精霊　プリム[WK]",
-  "en": "",
+  "en": "Prim, the Spirit of Light.",
   "line": 267,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE3B-031",
   "jp": "火の精霊　シュラ[WK]",
-  "en": "",
+  "en": "Shura, the Spirit of Fire.",
   "line": 269,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE3B-032",
   "jp": "水の精霊　マーム　か・・・[WK][cls]",
-  "en": "",
+  "en": "And Marm, the Spirit of Water, huh...",
   "line": 271,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE3B-033",
   "jp": "それにしても精霊って[n]みんな強引なんだな・・・[WK]",
-  "en": "",
+  "en": "Still... are all spirits this pushy...?",
   "line": 274,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  }
 ]

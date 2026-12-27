@@ -16,3 +16,8 @@ D1-D8 are the owner's standing answers for unattended runs.
 | D6 | 2026-12-28 | Specs and plans | need approval, pre-approved | Pre-approved: go through every checkpoint without asking. No publishing, no change of repo visibility: the run ends at a verified release zip |
 | D7 | 2026-12-28 | Review agent | claude, codex, opencode, antigravity | codex |
 | D8 | 2026-12-28 | Existing saves, memory cards, savestates | - | None: build the debug tool as usual |
+| D9 | 2026-12-28 | Name spellings | official, fan patch, Hepburn, natural spelling | No official or fan English spelling was found (web check), so names are natural spellings of the katakana, checked against the disc's own file names (`glossary.md`). Agent's default |
+| D10 | 2026-12-28 | 魔王様 with D1's honorifics | Demon King-sama, Demon King | "Demon King": -sama stays on names only (Gelg-sama), not on a title. Agent's default |
+| D11 | 2026-12-28 | Save title on the memory card | full title, subtitle only | Subtitle only, "Ｐｒｉｎｃｅｓｓ　ｏｆ　Ｄａｒｋｎｅｓｓ": the BIOS needs two-byte characters and the slot holds 21. The full title would take 37, over the 32 of the PS1 save header too |
+| D12 | 2026-12-28 | People in the credits | Hepburn readings, keep kanji | Hepburn, Western order. Voice actors use their known readings; staff and minor cast whose reading isn't printed on the disc have the likeliest one. Nicknames as romaji (Satochi, Momii, Team Sabamiso) |
+| D13 | 2026-12-28 | Attack plates (74px) | shorten, condensed font | Condensed font at double height; every name whole, except that a paired kanji name (飛燕・燕返し) is one English name |

@@ -2,568 +2,649 @@
  {
   "id": "STAGE7A-001",
   "jp": "随分深い森に入ったね[WK]",
-  "en": "",
+  "en": "We've come pretty deep into the forest.",
   "line": 158,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE7A-002",
   "jp": "ここは『妖精の森』のようですね[WK]",
-  "en": "",
+  "en": "This seems to be the Fairy Forest.",
   "line": 166,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE7A-003",
   "jp": "まだこんな所が[n]残っていたなんて・・・[WK]",
-  "en": "",
+  "en": "I didn't know a place like this was still around...",
   "line": 168,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE7A-004",
   "jp": "『妖精の森』？[WK]",
-  "en": "",
+  "en": "The Fairy Forest?",
   "line": 177,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE7A-005",
   "jp": "妖精がいるのか？[WK]",
-  "en": "",
+  "en": "So there are fairies here?",
   "line": 179,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE7A-006",
   "jp": "はい[n]今では随分少なくなって[n]しまいましたが[WK]",
-  "en": "",
+  "en": "Yes. Though there are very few of them left these days.",
   "line": 187,
-  "count": 3
+  "count": 3,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE7A-007",
   "jp": "この森にはまだいるようです[WK]",
-  "en": "",
+  "en": "It seems some still live in this forest.",
   "line": 191,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE7A-008",
   "jp": "気配を感じます・・・[WK]",
-  "en": "",
+  "en": "I can sense them...",
   "line": 193,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE7A-009",
   "jp": "マスター[WK]",
-  "en": "",
+  "en": "Master.",
   "line": 201,
-  "count": 1
+  "count": 1,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE7A-010",
   "jp": "妖精は　私達精霊と違って[n]言葉も話せませんし[n]悪戯好きですから[n]お気を付け下さい[WK]",
-  "en": "",
+  "en": "Fairies are not like us spirits. They cannot speak, and they love mischief. Please be careful.",
   "line": 203,
-  "count": 4
+  "count": 4,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE7A-011",
   "jp": "それっておかしいですわ　ガイア[WK]",
-  "en": "",
+  "en": "Now that is just silly, Gaia.",
   "line": 214,
-  "count": 1
+  "count": 1,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE7A-012",
   "jp": "妖精達を司る[n]『五大精霊』の私達が[n]全員そろっているっていうのに[n]『妖精の悪戯に気を付けろ』[n]だなんて[WK]",
-  "en": "",
+  "en": "All Five Great Spirits who rule over the fairies are here, and you say \"beware of fairy mischief\"?",
   "line": 216,
-  "count": 5
+  "count": 5,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE7A-013",
   "jp": "全くもうあなたは真面目というか[n]固いですわ[WK]",
-  "en": "",
+  "en": "Honestly, you are so serious... or should I say stuffy?",
   "line": 222,
-  "count": 2
+  "count": 2,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE7A-014",
   "jp": "そ　そうかな？[WK]",
-  "en": "",
+  "en": "A-Am I?",
   "line": 231,
-  "count": 1
+  "count": 1,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE7A-015",
   "jp": "まあまあ　マーム[WK]",
-  "en": "",
+  "en": "Now, now, Marm.",
   "line": 239,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE7A-016",
   "jp": "ガイアもマスターのことが[n]心配なのよ[WK]",
-  "en": "",
+  "en": "Gaia is just worried about our Master.",
   "line": 241,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE7A-017",
   "jp": "それに魔族が[n]潜んでいるかもしれないし[WK]",
-  "en": "",
+  "en": "Besides, there might be demons hiding here.",
   "line": 244,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE7A-018",
   "jp": "気を付けるのに越した事はないわ[WK]",
-  "en": "",
+  "en": "It never hurts to be careful.",
   "line": 247,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE7A-019",
   "jp": "そういえば[n]シルクは妖精達と[n]仲が良さそうだな[WK]",
-  "en": "",
+  "en": "Come to think of it, Silk, you seem to get along well with fairies.",
   "line": 255,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE7A-020",
   "jp": "え　ええ[WK]",
-  "en": "",
+  "en": "Y-Yes...",
   "line": 265,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE7A-021",
   "jp": "マスター達に会うまでは[n]私の唯一の[n]話し相手でしたから・・・[WK]",
-  "en": "",
+  "en": "Until I met you and the others, Master, they were the only ones I had to talk to...",
   "line": 267,
-  "count": 3
+  "count": 3,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE7A-022",
   "jp": "く・・・・・[n]暗いわよ　シルク[WK]",
-  "en": "",
+  "en": "Th-That's... so gloomy, Silk!",
   "line": 277,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE7A-023",
   "jp": "花も恥じらう[n]うら若き精霊が[n]そんなことじゃいけないわ[WK]",
-  "en": "",
+  "en": "A spirit in the bloom of youth, fair enough to make the flowers blush, can't be like that!",
   "line": 280,
-  "count": 3
+  "count": 3,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE7A-024",
   "jp": "私がみっちり教えてあげる！[WK]",
-  "en": "",
+  "en": "I'll teach you everything you need to know!",
   "line": 284,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE7A-025",
   "jp": "シルク　よした方がいいですわ[WK]",
-  "en": "",
+  "en": "Silk, you had better not.",
   "line": 292,
-  "count": 1
+  "count": 1,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE7A-026",
   "jp": "シュラに教わると[n]女らしさなんて[n]消し飛びますわよ[WK]",
-  "en": "",
+  "en": "Take lessons from Shura, and every last trace of your femininity will vanish.",
   "line": 294,
-  "count": 3
+  "count": 3,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE7A-027",
   "jp": "なにをー！[n]マーム[WK]",
-  "en": "",
+  "en": "Why, you...! Marm!",
   "line": 304,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE7A-028",
   "jp": "クスクス・・・[n]こんな楽しい気分は初めて[WK]",
-  "en": "",
+  "en": "Tee hee... I've never had this much fun before.",
   "line": 313,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE7A-029",
   "jp": "私　うれしいです[WK]",
-  "en": "",
+  "en": "I'm so happy.",
   "line": 316,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE7A-030",
   "jp": "く　くらい・・・[WK]",
-  "en": "",
+  "en": "S-So gloomy...",
   "line": 325,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE7A-031",
   "jp": "わ・・・ね・・[WK]",
-  "en": "",
+  "en": "...ain't... she...",
   "line": 333,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE7A-032",
   "jp": "あ　あれ？[WK]",
-  "en": "",
+  "en": "H-Huh?",
   "line": 419,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE7A-033",
   "jp": "あんなところに[n]水煙が出ているぞ！[WK]",
-  "en": "",
+  "en": "There's a cloud of steam over there!",
   "line": 421,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE7A-034",
   "jp": "まあ　本当ですね[WK]",
-  "en": "",
+  "en": "Oh, you're right.",
   "line": 429,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE7A-035",
   "jp": "何でしょう　あれは？[WK]",
-  "en": "",
+  "en": "I wonder what it could be?",
   "line": 431,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE7A-036",
   "jp": "何だか暖かい風が[n]吹いているようですが・・・[WK]",
-  "en": "",
+  "en": "It feels like there's a warm wind blowing from it...",
   "line": 439,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE7A-037",
   "jp": "お湯が湧き出ているようですね[WK]",
-  "en": "",
+  "en": "Hot water seems to be welling up there.",
   "line": 442,
-  "count": 1
+  "count": 1,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE7A-038",
   "jp": "あ　温泉だ！[WK]",
-  "en": "",
+  "en": "Hey, it's a hot spring!",
   "line": 463,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE7A-039",
   "jp": "温泉ができてる！！[WK]",
-  "en": "",
+  "en": "There's a hot spring here!!",
   "line": 465,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE7A-040",
   "jp": "『オンセン』って・・・[n]何ですか？[WK]",
-  "en": "",
+  "en": "A \"hot spring\"... What is that?",
   "line": 473,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE7A-041",
   "jp": "『温泉』だよ　プリム[WK]",
-  "en": "",
+  "en": "It's a hot spring, Prim.",
   "line": 482,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE7A-042",
   "jp": "そうか　精霊は温泉なんか[n]入らないものな[WK]",
-  "en": "",
+  "en": "Oh, right. Spirits don't go in hot springs, do they?",
   "line": 484,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE7A-043",
   "jp": "知らなくても無理ないか[WK]",
-  "en": "",
+  "en": "No wonder you don't know about them.",
   "line": 487,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE7A-044",
   "jp": "ちょっと行ってみようよ[WK]",
-  "en": "",
+  "en": "Come on, let's go check it out!",
   "line": 489,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE7A-045",
   "jp": "[W4]・・・・・[WK]",
-  "en": "",
+  "en": "...",
   "line": 508,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE7A-046",
   "jp": "わー　気持ちいいですねー[n]マスター[WK]",
-  "en": "",
+  "en": "Oooh, this feels so good, Master!",
   "line": 528,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE7A-047",
   "jp": "ああ　温泉には疲れをとり[n]身体を活性化する[n]働きがあるんだ[WK]",
-  "en": "",
+  "en": "Yeah. A hot spring takes away your aches and gets you feeling lively again.",
   "line": 537,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE7A-048",
   "jp": "ここでちょっと[n]戦いの疲れを癒して行こう[WK]",
-  "en": "",
+  "en": "Let's take a little break here and rest up from all the fighting.",
   "line": 541,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE7A-049",
   "jp": "・・・・・・・・・[n]なるほど・・・[n]イオンとナトリウムの成分が・・[WK]",
-  "en": "",
+  "en": "... I see... The ion and sodium content is...",
   "line": 550,
-  "count": 3
+  "count": 3,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE7A-050",
   "jp": "今度　妖精達にも[n]教えてあげようっと[WK]",
-  "en": "",
+  "en": "I'll have to tell the fairies about this!",
   "line": 560,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE7A-051",
   "jp": "イヤー[n]水にこんな効果があるなんてなー[WK]",
-  "en": "",
+  "en": "Man, who knew water could do somethin' like this?",
   "line": 569,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE7A-052",
   "jp": "ええ　火も使い方次第で[n]結構いいものですわー[WK]",
-  "en": "",
+  "en": "Indeed. Fire is rather nice, too, if one uses it properly.",
   "line": 578,
-  "count": 2
+  "count": 2,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE7A-053",
   "jp": "ああ　そうさ[WK]",
-  "en": "",
+  "en": "That's right.",
   "line": 587,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE7A-054",
   "jp": "『火』と『水』相反するものだけど二つを合わせると[n]こんな気分のいいものにも[n]なるってことさ[WK]",
-  "en": "",
+  "en": "Fire and water are opposites, but put the two together, and you can get something this nice.",
   "line": 589,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE7A-055",
   "jp": "みんな仲良く行こうよ[WK]",
-  "en": "",
+  "en": "So let's all get along, okay?",
   "line": 593,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE7A-056",
   "jp": "はい　マスター[WK]",
-  "en": "",
+  "en": "Yes, Master.",
   "line": 601,
-  "count": 1
+  "count": 1,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE7A-057",
   "jp": "マスター[n]やっぱり私のマスターだ[WK]",
-  "en": "",
+  "en": "Now that's my Master for ya!",
   "line": 609,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE7A-058",
   "jp": "やっぱりイオンが・・・・[WK]",
-  "en": "",
+  "en": "So it is the ions after all...",
   "line": 618,
-  "count": 1
+  "count": 1,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE7A-059",
   "jp": "よし　身体も癒えたし[n]そろそろ行こうか[WK]",
-  "en": "",
+  "en": "Okay, we're all rested up. Let's get going.",
   "line": 626,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE7A-060",
   "jp": "おや　あれは？[WK]",
-  "en": "",
+  "en": "Hm? What's that?",
   "line": 659,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE7A-061",
   "jp": "おーい　みんな来てくれ[WK]",
-  "en": "",
+  "en": "Heeey! Everyone, come here!",
   "line": 661,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE7A-062",
   "jp": "あそこに変な鳥みたいなのが[n]襲われているようだ[WK]",
-  "en": "",
+  "en": "There's some kind of weird bird over there, and it's being attacked.",
   "line": 689,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE7A-063",
   "jp": "マスター　どうしたんですか？[WK]",
-  "en": "",
+  "en": "What is it, Master?",
   "line": 705,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE7A-064",
   "jp": "あ　あれは魔族！[WK]",
-  "en": "",
+  "en": "Ah! That's a demon!",
   "line": 707,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE7A-065",
   "jp": "近くには見慣れない[n]妖精がいるようだな[WK]",
-  "en": "",
+  "en": "There is a fairy nearby. One I have never seen before.",
   "line": 715,
-  "count": 2
+  "count": 2,
+  "speaker": "Gaia"
  },
  {
   "id": "STAGE7A-066",
   "jp": "妖精？[WK]",
-  "en": "",
+  "en": "A fairy?",
   "line": 724,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE7A-067",
   "jp": "あの変な鳥みたいなのが？[WK]",
-  "en": "",
+  "en": "That weird bird thing?",
   "line": 726,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE7A-068",
   "jp": "とにかく行ってみよう[WK]",
-  "en": "",
+  "en": "Anyway, let's go!",
   "line": 728,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE7A-069",
   "jp": "ギッ　魔王様の命令で[n]『光の一族』に関するもの達を[n]全て滅ぼしてこいと言われたが[WK]",
-  "en": "",
+  "en": "Gih! The Demon King told us to wipe out everyone with ties to the Clan of Light, but...",
   "line": 745,
-  "count": 3
+  "count": 3,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE7A-070",
   "jp": "こいつは妖精か？[WK]",
-  "en": "",
+  "en": "Is this thing a fairy?",
   "line": 759,
-  "count": 1
+  "count": 1,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE7A-071",
   "jp": "まさか魔族ではあるまい・・・[WK]",
-  "en": "",
+  "en": "It can't be a demon, can it...?",
   "line": 771,
-  "count": 1
+  "count": 1,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE7A-072",
   "jp": "まあ　どちらにしても同じ事[WK]",
-  "en": "",
+  "en": "Bah, it's all the same to me!",
   "line": 783,
-  "count": 1
+  "count": 1,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE7A-073",
   "jp": "こんな変な生き物は[n]殺してくれる[WK]",
-  "en": "",
+  "en": "I'll just kill the weird little thing!",
   "line": 795,
-  "count": 2
+  "count": 2,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE7A-074",
   "jp": "ミュー・・・[n]ミュー[WK]",
-  "en": "",
+  "en": "Meww... Meww!",
   "line": 827,
-  "count": 2
+  "count": 2,
+  "speaker": "Mew"
  },
  {
   "id": "STAGE7A-075",
   "jp": "やめろ！　魔族[WK]",
-  "en": "",
+  "en": "Stop right there, demon!",
   "line": 841,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE7A-076",
   "jp": "何だお前は　人間か？[WK]",
-  "en": "",
+  "en": "Who're you? A human?",
   "line": 873,
-  "count": 1
+  "count": 1,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE7A-077",
   "jp": "ん　精霊もいるようだな[WK]",
-  "en": "",
+  "en": "Hm? And spirits, too, I see.",
   "line": 888,
-  "count": 1
+  "count": 1,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE7A-078",
   "jp": "ギッ　これはとんだところで[n]思わぬ収穫だ[WK]",
-  "en": "",
+  "en": "Gih! Now here's a catch I never expected!",
   "line": 890,
-  "count": 2
+  "count": 2,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE7A-079",
   "jp": "精霊を殺して連れていけば[n]魔王様もお喜びになる[WK]",
-  "en": "",
+  "en": "If I kill the spirits and bring 'em back, the Demon King will be delighted!",
   "line": 899,
-  "count": 2
+  "count": 2,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE7A-080",
   "jp": "よし　魔獣どもかかれ！[WK]",
-  "en": "",
+  "en": "All right, demon beasts, get 'em!",
   "line": 902,
-  "count": 1
+  "count": 1,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE7A-081",
   "jp": "みんな　行くぞ！！[WK]",
-  "en": "",
+  "en": "Everyone, let's go!!",
   "line": 910,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  }
 ]

@@ -2,148 +2,169 @@
  {
   "id": "SILUC_A-001",
   "jp": "[W3]どうしたんですか[W7]？　[n][W6]こんな所で・[W9]・・[n][W5]みんな休んでますよ　マスター[WK]",
-  "en": "",
+  "en": "What are you doing out here? Everybody's asleep, Master.",
   "line": 44,
-  "count": 3
+  "count": 3,
+  "speaker": "Silk"
  },
  {
   "id": "SILUC_A-002",
   "jp": "[W5]ああ[W9]・・・[n]うん　[W5]風が心地よくって[W9]ね・・・[n][W3]シルクこそどうしたんだい？[WK]",
-  "en": "",
+  "en": "Oh... Yeah. The wind just felt so nice... What about you, Silk?",
   "line": 52,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "SILUC_A-003",
   "jp": "[W4]私は風のささやきが[n]気になって・・・[WK]",
-  "en": "",
+  "en": "I was wondering about what the wind was whispering...",
   "line": 60,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "SILUC_A-004",
   "jp": "[W5]そうか・・・[n]シルクは風の声が[W3]分かるんだっけ[WK]",
-  "en": "",
+  "en": "Oh, right... You can understand the voice of the wind, can't you, Silk?",
   "line": 67,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "SILUC_A-005",
   "jp": "[W9]あの・・・マスター・・・[n]少し[W6]お話ししてもいいですか？[WK]",
-  "en": "",
+  "en": "Um... Master... Can I talk to you for a little bit?",
   "line": 74,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "SILUC_A-006",
   "jp": "[W4]ああ[W9]　[n][W4]なんだい　シルク[WK]",
-  "en": "",
+  "en": "Sure. What is it, Silk?",
   "line": 81,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "SILUC_A-007",
   "jp": "[W8]マスター・・・[n]私　ここで[W5]風の精と共に暮らそうって思ってるんです[WK]",
-  "en": "",
+  "en": "Master... I'm thinking of living here, with the wind fairies...",
   "line": 88,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "SILUC_A-008",
   "jp": "[W5]契約を破棄したいって言うのか[n]シルク・・・？[n]その事は前にも・・・[WK]",
-  "en": "",
+  "en": "You mean you want to dissolve our pact, Silk...? We've already talked about that...",
   "line": 95,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "SILUC_A-009",
   "jp": "[W6]あ・・・違いますマスター[n]契約は結んだままです・・・[W9]　[n][W6]以前マスターに怒られました[W9]から[n]・・・・・それに私[n][W4]まだマスターのお手伝いがしたいか[W9]ら・・・[n]だから・・・[W6]契約は結んだまま　私だけここに残っ[W9]て・・・　　　[W6]何かあった時に　[n]呼んで欲しいんです・・・[WK]",
-  "en": "",
+  "en": "Oh... No, Master! We'd keep our pact... I mean, you got mad at me about that before... And... I still want to help you, Master... So... we'd keep our pact, and I'd just stay here by myself... And if anything happens, I want you to call me...",
   "line": 103,
-  "count": 7
+  "count": 7,
+  "speaker": "Silk"
  },
  {
   "id": "SILUC_A-010",
   "jp": "[W3]何言ってるんだ[W9]　[n][W3]こんな所にシルク一人置いてけるはずないじゃないか[WK]",
-  "en": "",
+  "en": "What are you saying? There's no way I could leave you all alone in a place like this, Silk!",
   "line": 115,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "SILUC_A-011",
   "jp": "[W5]大丈夫です[W8]　マスター・・・[n][W9]私　マスターが[W5]来るまで[n]ずっと一人でしたから[n]さみしくはありません[n]・・・それに　ここには風の精もい[W9]ます・・・・・・　　　　　　[n]だから・・・　　　　　[n]だから・・・　　　　　[n][W6]さよならです・・・[n]マスター・・・[WK]",
-  "en": "",
+  "en": "I'll be okay, Master... I was always alone until you came, so I won't be lonely... And the wind fairies are here, too... So... So... this is goodbye... Master...",
   "line": 122,
-  "count": 9
+  "count": 9,
+  "speaker": "Silk"
  },
  {
   "id": "SILUC_A-012",
   "jp": "[W5]シルク・・・[WK]",
-  "en": "",
+  "en": "Silk...",
   "line": 136,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "SILUC_A-013",
   "jp": "[W6]ずっ[W9]と・・・　[n][W5]好きでした・・・マスターの事[n][W9]・・・・・[W6]マスターと契約した[n]あの時か[W9]ら　　　[n]ずっと・・[W5]・[n]ずっと・・・マスターの事[n]想ってきました[W9]・・・　　[n][W7]精霊と人間の恋なんて・・・・[n]許されないって分かってたから・・・[n]あきらめなくちゃって　そう思ったけど・・・[n]やっぱり私[n]私・・・・・・・・・[n]マスターの事・・・・・・[n][W7]大好きなんです・・・・・・[WK]",
-  "en": "",
+  "en": "I've always... loved you... Master... Ever since we made our pact... All this time... All this time, I've been in love with you... I knew that love between a spirit and a human... could never be allowed... I thought I had to give up, but... I still... I... Master... I love you so much...",
   "line": 142,
-  "count": 14
+  "count": 14,
+  "speaker": "Silk"
  },
  {
   "id": "SILUC_A-014",
   "jp": "[W5]だったら　なぜ・・・[n][W3]なぜなんだい　シルク？[n]どうして・・・[WK]",
-  "en": "",
+  "en": "Then why...? Why, Silk? Why would you...?",
   "line": 161,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "SILUC_A-015",
   "jp": "[W9]だって・・・　　[n]だって・・・　　[n][W6]マスターには[n]レナ王女って素敵な方が・・・[WK]",
-  "en": "",
+  "en": "Because... because... you have someone as wonderful as Princess Rena, Master...",
   "line": 169,
-  "count": 4
+  "count": 4,
+  "speaker": "Silk"
  },
  {
   "id": "SILUC_A-016",
   "jp": "[W3]何言ってんだよ　シルク[W4]！　　[n]レナは妹じゃないか！！[WK]",
-  "en": "",
+  "en": "What are you talking about, Silk!? Rena's my sister!!",
   "line": 178,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "SILUC_A-017",
   "jp": "[W4]ですが　人間で[W9]す・・・　　[n][W6]私達とは違う　　[n][W8]マスターと同じ・・・[n]人間です・・・[WK]",
-  "en": "",
+  "en": "But she's human... She's not like us... She's the same as you, Master... She's human...",
   "line": 185,
-  "count": 4
+  "count": 4,
+  "speaker": "Silk"
  },
  {
   "id": "SILUC_A-018",
   "jp": "[W3]人間と精霊が愛しあっちゃいけないって　誰が決めたん[W9]だ！　　[n][W4]オレがシルクを・・・[n][W3]君を愛してるって事だけじ[W2]ゃ[n]ダメなのか？[WK]",
-  "en": "",
+  "en": "Who decided that humans and spirits can't love each other!? Silk, I... I love you... Isn't that enough?",
   "line": 194,
-  "count": 4
+  "count": 4,
+  "speaker": "Fitt"
  },
  {
   "id": "SILUC_A-019",
   "jp": "[W9]マスターが・・・私を・・・？[n]そんな・・・・・・[WK]",
-  "en": "",
+  "en": "You... love me... Master...? That's...",
   "line": 203,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "SILUC_A-020",
   "jp": "[W5]愛してるシルク・[W8]・・[n]君に・・・[n][W4]シルクにオレの側に[n]居て欲しいんだ・・・[WK]",
-  "en": "",
+  "en": "I love you, Silk... I want... I want you to stay by my side, Silk...",
   "line": 210,
-  "count": 4
+  "count": 4,
+  "speaker": "Fitt"
  },
  {
   "id": "SILUC_A-021",
   "jp": "[W8]マスター・・・[n][W4]本当ですか[W6]・・・・・・？[n][W5]マスターの事[n]信じていいんですか[W8]・・・？[n]ずっと・・・ずっと・・・[n][W6]側に居ていいんで[W9]すか？　　　　[n]マスター・・・私　[W6]嬉しいです[W9]　[n]・・・マスターが[n]・・・マスターが[n][W6]私の事そんな風に[n]想ってくれてたなん[W9]て・・・[n]私・・・　　　[n][W7]好きになって良かっ[W9]た・・・[n][W8]マスターの事・・・[n]好きになって良かった・・・・・[n]マスターの事・・・　[n]想ってて良[W9]かった・・・　　　[n]私　[W8]世界で・・・　　　　　[n]一番幸せな精霊で[W9]す・・・　　[n]だって・・・　　[n]だって[W7]・・・　[n][W5]マスターに想われてるんですもの[W9]・・・・・・[n]私・・・私・・・　　　　[n][W6]大好きです・・・・・・[n]マスター・・・[WK]",
-  "en": "",
+  "en": "Master... Do you mean it...? Can I believe you, Master...? Can I stay by your side... for always and always...? Master... I'm so happy... ...To think that you... that you felt that way about me, Master... I... I'm glad I fell in love with you... Master... I'm so glad I fell in love with you... I'm so glad I kept on loving you, Master... I'm... the happiest spirit... in the whole world... Because... because... you love me, Master... I... I... I love you so much... Master...",
   "line": 219,
-  "count": 25
+  "count": 25,
+  "speaker": "Silk"
  }
 ]

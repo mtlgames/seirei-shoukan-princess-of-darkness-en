@@ -2,659 +2,753 @@
  {
   "id": "STAGE4A-001",
   "jp": "マスター　ここはどこですか？[n]随分何もない所ですね[WK]",
-  "en": "",
+  "en": "Master, where are we? There is nothing here at all.",
   "line": 80,
-  "count": 2
+  "count": 2,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE4A-002",
   "jp": "そうだな　それにすごい風だ[WK]",
-  "en": "",
+  "en": "You're right. And this wind is something else.",
   "line": 88,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4A-003",
   "jp": "これじゃあ全然前に進めない[WK]",
-  "en": "",
+  "en": "We can't move forward at all like this.",
   "line": 90,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4A-004",
   "jp": "少しでも気をゆるめると飛ばされてしまいそうだ・・・[WK]",
-  "en": "",
+  "en": "Let your guard down for a second and you'd get blown away...",
   "line": 92,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4A-005",
   "jp": "この風は・・・[WK]",
-  "en": "",
+  "en": "This wind is...",
   "line": 100,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE4A-006",
   "jp": "そうだな・・・・・・[n]おーい　シルクー[n]いるんだろ　出て来いよ[WK]",
-  "en": "",
+  "en": "Yeah, it's gotta be... Heeey! Siiilk! I know you're there! Come on out!",
   "line": 108,
-  "count": 3
+  "count": 3,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE4A-007",
   "jp": "私　シュラだよ[n]この風を止めてくれー[WK]",
-  "en": "",
+  "en": "It's me, Shura! Stop this wind, will ya?",
   "line": 114,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE4A-008",
   "jp": "え？[n]まさかここに精霊がいるのか？[WK]",
-  "en": "",
+  "en": "Huh? You mean there's a spirit here?",
   "line": 123,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4A-009",
   "jp": "ええ　マスター[n]この風は[n]普通のものではありません[WK]",
-  "en": "",
+  "en": "Yes, Master. This is no ordinary wind.",
   "line": 132,
-  "count": 3
+  "count": 3,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE4A-010",
   "jp": "風の精霊『シルク』が起こしているものに違いありません[WK]",
-  "en": "",
+  "en": "Silk, the Spirit of Wind, must be the one causing it.",
   "line": 136,
-  "count": 1
+  "count": 1,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE4A-011",
   "jp": "どう違うんだろう・・・[WK]",
-  "en": "",
+  "en": "I wonder how it's different...",
   "line": 144,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4A-012",
   "jp": "シルクは内気で人見知りなんです[n]なかなか人前に[n]現れようとしません[WK]",
-  "en": "",
+  "en": "Silk is timid and shy with strangers. She hardly ever shows herself to anyone.",
   "line": 152,
-  "count": 3
+  "count": 3,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE4A-013",
   "jp": "それに　人に会うのを[n]極力拒むんです[n]何故かはよくわかりませんが・・[WK]",
-  "en": "",
+  "en": "And she avoids meeting humans at all costs. I'm not sure why, though...",
   "line": 158,
-  "count": 3
+  "count": 3,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE4A-014",
   "jp": "シルクー[n]いるんだろ[WK]",
-  "en": "",
+  "en": "Siiilk! You're there, aren't ya?",
   "line": 168,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE4A-015",
   "jp": "・・・シュラ？[n]本当にシュラなの？[WK]",
-  "en": "",
+  "en": "...Shura? Is it really you, Shura?",
   "line": 177,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4A-016",
   "jp": "本当に私だってば[WK]",
-  "en": "",
+  "en": "I'm tellin' ya, it's really me!",
   "line": 186,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE4A-017",
   "jp": "シルク[n]この風を止めてちょうだい[n]私達この先に進みたいの[WK]",
-  "en": "",
+  "en": "Silk, please stop this wind. We want to go on ahead.",
   "line": 194,
-  "count": 3
+  "count": 3,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE4A-018",
   "jp": "その声はプリム！[n]プリムもいるの？[WK]",
-  "en": "",
+  "en": "That voice... Prim! Prim's here, too?",
   "line": 204,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4A-019",
   "jp": "私もいるわよ[WK]",
-  "en": "",
+  "en": "And I am here as well!",
   "line": 213,
-  "count": 1
+  "count": 1,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE4A-020",
   "jp": "ど　どうしたの？[n]みんなそろって[WK]",
-  "en": "",
+  "en": "Wh-What's going on? You're all together...",
   "line": 236,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4A-021",
   "jp": "『光』『水』『火』三大精霊が[n]そろっているなんて・・・[WK]",
-  "en": "",
+  "en": "Three of the Great Spirits, Light, Water and Fire, all in one place...",
   "line": 243,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4A-022",
   "jp": "これから戦争でも[n]始まるんですか？[WK]",
-  "en": "",
+  "en": "Is there going to be a war or something?",
   "line": 246,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4A-023",
   "jp": "ああ[n]これから魔王を倒しに行くのさ[WK]",
-  "en": "",
+  "en": "Yeah. We're on our way to defeat the Demon King.",
   "line": 255,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4A-024",
   "jp": "キャア！　人が！[WK]",
-  "en": "",
+  "en": "Eek! A h-human!",
   "line": 264,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4A-025",
   "jp": "どうして人が[n]こんなところまで・・・・[n]ずっと風の結界を張っていたから[WK]",
-  "en": "",
+  "en": "Why is there a human all the way out here...? I kept my wind barrier up the whole time...",
   "line": 276,
-  "count": 3
+  "count": 3,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4A-026",
   "jp": "精霊や魔族ですら入るのが[n]難しいはずなのに・・・[WK]",
-  "en": "",
+  "en": "Even spirits and demons should have trouble getting in...",
   "line": 282,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4A-027",
   "jp": "そうか[n]風の結界が張ってあったのか[WK]",
-  "en": "",
+  "en": "Oh, so there was a wind barrier up.",
   "line": 291,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4A-028",
   "jp": "どうりで凄い風が[n]吹いていると思った[WK]",
-  "en": "",
+  "en": "No wonder it was blowing so hard.",
   "line": 294,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4A-029",
   "jp": "まったく[n]シルクの起こす風は何でも[n]吹き飛ばしてしまうからな[WK]",
-  "en": "",
+  "en": "Sheesh, when Silk stirs up a wind, she blows everything away.",
   "line": 303,
-  "count": 3
+  "count": 3,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE4A-030",
   "jp": "ちょっとした暴力だな・・[n]はっはっは[WK]",
-  "en": "",
+  "en": "It's downright violent, I tell ya... Ha ha ha!",
   "line": 309,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE4A-031",
   "jp": "シュラから『暴力』なんて言葉が出るなんて驚きだわ・・・・[WK]",
-  "en": "",
+  "en": "Shura, of all spirits, calling something \"violent\"? I am astonished...",
   "line": 318,
-  "count": 1
+  "count": 1,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE4A-032",
   "jp": "シュラの事だから[n]てっきり自分の行為を知らないんじゃないかと思っていたわ[WK]",
-  "en": "",
+  "en": "Knowing you, Shura, I was quite certain you had no idea how you behave.",
   "line": 320,
-  "count": 2
+  "count": 2,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE4A-033",
   "jp": "あのなー　マーム・・・[WK]",
-  "en": "",
+  "en": "Now listen here, Marm...",
   "line": 329,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE4A-034",
   "jp": "二人とも[n]いい加減にしなさいってば・・・[WK]",
-  "en": "",
+  "en": "That's enough, you two. Honestly...",
   "line": 337,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE4A-035",
   "jp": "・・・[WK]",
-  "en": "",
+  "en": "...",
   "line": 346,
-  "count": 1
+  "count": 1,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE4A-036",
   "jp": "・・・[WK]",
-  "en": "",
+  "en": "...",
   "line": 354,
-  "count": 1
+  "count": 1,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE4A-037",
   "jp": "シルク[n]この人は私達のマスターなの[WK]",
-  "en": "",
+  "en": "Silk, he's our Master.",
   "line": 362,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE4A-038",
   "jp": "大丈夫よ[n]お願いだから出てきてちょうだい[WK]",
-  "en": "",
+  "en": "It's all right. Please, won't you come out for us?",
   "line": 365,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE4A-039",
   "jp": "え！[n]じゃあ　その人が[n]『光の一族』の王子様？・・・[WK]",
-  "en": "",
+  "en": "Oh! Then he's the prince of the Clan of Light...?",
   "line": 374,
-  "count": 3
+  "count": 3,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4A-040",
   "jp": "そうよ[n]さすがに風の精霊[n]よく知ってるわね[WK]",
-  "en": "",
+  "en": "That's right. I'd expect the Spirit of Wind to be well informed.",
   "line": 384,
-  "count": 3
+  "count": 3,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE4A-041",
   "jp": "あ　あの・・・[n]風の妖精達が噂してたから・・・[WK]",
-  "en": "",
+  "en": "U-Um... the wind fairies were talking about him, so...",
   "line": 401,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4A-042",
   "jp": "世界をこんな風にしてしまった[n]魔王は絶対に許せないわ[WK]",
-  "en": "",
+  "en": "We can never forgive the Demon King for what he's done to the world.",
   "line": 410,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE4A-043",
   "jp": "私達はこれからマスターと[n]その魔王を倒しに行くの[WK]",
-  "en": "",
+  "en": "We're going with our Master to defeat him.",
   "line": 413,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE4A-044",
   "jp": "え！[n]魔王を・・・[WK]",
-  "en": "",
+  "en": "What!? The Demon King...?",
   "line": 422,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4A-045",
   "jp": "グウ[n]やっと風がおさまったと思ったら[WK]",
-  "en": "",
+  "en": "Gruh! The wind finally dies down, and what do I find...",
   "line": 450,
-  "count": 2
+  "count": 2,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE4A-046",
   "jp": "風の精霊が[n]風をおこしていたのか・・・[WK]",
-  "en": "",
+  "en": "So it was the Spirit of Wind stirring it up...",
   "line": 453,
-  "count": 2
+  "count": 2,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE4A-047",
   "jp": "ま　魔族！[WK]",
-  "en": "",
+  "en": "D-Demons!",
   "line": 462,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4A-048",
   "jp": "グウ　お前か！[WK]",
-  "en": "",
+  "en": "Gruh! So it's you!",
   "line": 470,
-  "count": 1
+  "count": 1,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE4A-049",
   "jp": "魔王様にたてついて[n]この地の進入を[n]阻んでいた精霊は[WK]",
-  "en": "",
+  "en": "The spirit who defies the Demon King and bars the way into this land!",
   "line": 472,
-  "count": 3
+  "count": 3,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE4A-050",
   "jp": "八つ裂きにしてやる！[WK]",
-  "en": "",
+  "en": "I'll tear you limb from limb!",
   "line": 478,
-  "count": 1
+  "count": 1,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE4A-051",
   "jp": "そうはさせないぞ！[n]魔族め！！[WK]",
-  "en": "",
+  "en": "We won't let you, demon!!",
   "line": 486,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4A-052",
   "jp": "グウ[n]ん？[n]おまえは・・・・・[WK]",
-  "en": "",
+  "en": "Gruh! Hm? You're...",
   "line": 495,
-  "count": 3
+  "count": 3,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE4A-053",
   "jp": "この先の村々で魔族を倒した奴がいると聞いていたが[WK]",
-  "en": "",
+  "en": "I heard someone was beating demons in the villages up ahead...",
   "line": 499,
-  "count": 1
+  "count": 1,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE4A-054",
   "jp": "そうかお前達か[n]グウ[n]おもしろい[WK]",
-  "en": "",
+  "en": "So it was you lot. Gruh! This'll be fun.",
   "line": 503,
-  "count": 3
+  "count": 3,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE4A-055",
   "jp": "だがお前達が倒した魔族どもは[n]闇の世界では[n]低いレベルの者達ばかりだ[WK]",
-  "en": "",
+  "en": "But the demons you've beaten are all bottom-rung types in the world of darkness.",
   "line": 507,
-  "count": 3
+  "count": 3,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE4A-056",
   "jp": "その程度の実力で[n]私に歯向かうなど[WK]",
-  "en": "",
+  "en": "You think you can take me on with that little power...?",
   "line": 511,
-  "count": 2
+  "count": 2,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE4A-057",
   "jp": "ぐぁっはっは[WK]",
-  "en": "",
+  "en": "Gwah hah hah!",
   "line": 514,
-  "count": 1
+  "count": 1,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE4A-058",
   "jp": "マスター[n]アイツは口だけではありません[n]かなりの強さです[WK]",
-  "en": "",
+  "en": "Master, he isn't all talk. He's extremely strong.",
   "line": 522,
-  "count": 3
+  "count": 3,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE4A-059",
   "jp": "ここにいても[n]ものすごい妖気が伝わってきます[WK]",
-  "en": "",
+  "en": "I can feel his terrible aura all the way over here.",
   "line": 526,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE4A-060",
   "jp": "へっ　腕が鳴るぜ[n]なっ　マーム[WK]",
-  "en": "",
+  "en": "Heh! I'm itchin' for a fight! Right, Marm?",
   "line": 535,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE4A-061",
   "jp": "も　もちろんですわ[WK]",
-  "en": "",
+  "en": "B-But of course.",
   "line": 544,
-  "count": 1
+  "count": 1,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE4A-062",
   "jp": "・・・[WK]",
-  "en": "",
+  "en": "...",
   "line": 552,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4A-063",
   "jp": "精霊達が弱気になっている・・[WK]",
-  "en": "",
+  "en": "(The spirits are losing their nerve...)",
   "line": 560,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4A-064",
   "jp": "そんなにこいつは強いのか[n]ううん・・・[WK]",
-  "en": "",
+  "en": "(Is this guy really that strong...? Hmm...)",
   "line": 562,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4A-065",
   "jp": "グウ[n]さすがに精霊は[n]よく分かっているな・・・[WK]",
-  "en": "",
+  "en": "Gruh! I'd expect no less from spirits. They know what they're up against...",
   "line": 571,
-  "count": 3
+  "count": 3,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE4A-066",
   "jp": "どうだ人間[n]取り引きをしないか？[WK]",
-  "en": "",
+  "en": "How about it, human? Care to make a deal?",
   "line": 575,
-  "count": 2
+  "count": 2,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE4A-067",
   "jp": "[W2]なに！[WK]",
-  "en": "",
+  "en": "What!",
   "line": 584,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4A-068",
   "jp": "そこにいる風の精霊を[n]こちらに渡せば[n]今回だけお前達は[n]見逃してやろう[WK]",
-  "en": "",
+  "en": "Hand over that Spirit of Wind, and I'll let the rest of you go, just this once.",
   "line": 592,
-  "count": 4
+  "count": 4,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE4A-069",
   "jp": "どうだ？[WK]",
-  "en": "",
+  "en": "What do you say?",
   "line": 597,
-  "count": 1
+  "count": 1,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE4A-070",
   "jp": "[W2]そんなことができるか！[WK]",
-  "en": "",
+  "en": "Like I'd ever do that!",
   "line": 605,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4A-071",
   "jp": "みすみす魔王に殺されるのがわかっているのに[WK]",
-  "en": "",
+  "en": "I know full well the Demon King would kill her.",
   "line": 607,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4A-072",
   "jp": "そんなことはオレにはできない　いくぞ　みんな！[WK]",
-  "en": "",
+  "en": "There's no way I could do something like that! Let's go, everyone!",
   "line": 609,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4A-073",
   "jp": "マスター・・・・・[n]はい！[WK]",
-  "en": "",
+  "en": "Master... Right!",
   "line": 617,
-  "count": 2
+  "count": 2,
+  "speaker": "Prim"
  },
  {
   "id": "STAGE4A-074",
   "jp": "さすがは私のマスター[n]いくぜ[WK]",
-  "en": "",
+  "en": "That's my Master for ya! Let's do this!",
   "line": 626,
-  "count": 2
+  "count": 2,
+  "speaker": "Shura"
  },
  {
   "id": "STAGE4A-075",
   "jp": "ええ　いきますわ[WK]",
-  "en": "",
+  "en": "Yes, let us go!",
   "line": 635,
-  "count": 1
+  "count": 1,
+  "speaker": "Marm"
  },
  {
   "id": "STAGE4A-076",
   "jp": "グウ　馬鹿な奴だ[n]この私に刃向かうか[WK]",
-  "en": "",
+  "en": "Gruh! You fool! You'd cross blades with me?",
   "line": 643,
-  "count": 2
+  "count": 2,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE4A-077",
   "jp": "まあ　どちらにしろ[n]お前達を倒すつもりでいたがな[WK]",
-  "en": "",
+  "en": "Well, either way, I meant to finish you off.",
   "line": 646,
-  "count": 2
+  "count": 2,
+  "speaker": "Demon"
  },
  {
   "id": "STAGE4A-078",
   "jp": "あ・・・あの・・・[n]あなたは・・・[n]あの・・・[WK]",
-  "en": "",
+  "en": "Um... Uh... You're... Um...",
   "line": 667,
-  "count": 3
+  "count": 3,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4A-079",
   "jp": "大丈夫[n]君を魔族に渡したりはしないよ[n]隠れてな[WK]",
-  "en": "",
+  "en": "It's okay. I won't hand you over to any demon. Stay hidden.",
   "line": 677,
-  "count": 3
+  "count": 3,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4A-080",
   "jp": "あ・・・あなた[n]『いいひと』なんですね[WK]",
-  "en": "",
+  "en": "Y-You're... a \"good person,\" aren't you?",
   "line": 687,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4A-081",
   "jp": "ん？[n]ああ[n]そんな事言われたのは初めてだな[n]ははは・・・[WK]",
-  "en": "",
+  "en": "Hm? Oh... Nobody's ever told me that before. Ha ha ha...",
   "line": 696,
-  "count": 4
+  "count": 4,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4A-082",
   "jp": "[W6]あの・・・・・・[WK]",
-  "en": "",
+  "en": "Um...",
   "line": 707,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4A-083",
   "jp": "どうしたんだい？[WK]",
-  "en": "",
+  "en": "What is it?",
   "line": 715,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4A-084",
   "jp": "私も・・・[WK]",
-  "en": "",
+  "en": "C-Could I...",
   "line": 723,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4A-085",
   "jp": "[W2]『マスター』って[n]呼んでいいですか？[WK]",
-  "en": "",
+  "en": "Could I call you \"Master,\" too?",
   "line": 725,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4A-086",
   "jp": "オレと契約してくれるの？[WK]",
-  "en": "",
+  "en": "You'd make a pact with me?",
   "line": 734,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4A-087",
   "jp": "私じゃダメですか？[WK]",
-  "en": "",
+  "en": "Am I... not good enough?",
   "line": 742,
-  "count": 1
+  "count": 1,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4A-088",
   "jp": "そんなことはないよ[n]ありがとう　シルク[WK]",
-  "en": "",
+  "en": "Of course you are! Thank you, Silk.",
   "line": 750,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4A-089",
   "jp": "うれしいよ[n]共に魔族をやっつけよう！[WK]",
-  "en": "",
+  "en": "I'm really happy. Let's beat those demons together!",
   "line": 755,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4A-090",
   "jp": "は　はい！[n]マスター[WK]",
-  "en": "",
+  "en": "Y-Yes... Master!",
   "line": 764,
-  "count": 2
+  "count": 2,
+  "speaker": "Silk"
  },
  {
   "id": "STAGE4A-091",
   "jp": "[W2]プリム　",
-  "en": "",
+  "en": "Prim!",
   "line": 774,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4A-092",
   "jp": "シュラ　　　",
-  "en": "",
+  "en": "Shura!",
   "line": 784,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4A-093",
   "jp": "マーム　　　　",
-  "en": "",
+  "en": "Marm!",
   "line": 793,
-  "count": 1
+  "count": 1,
+  "speaker": "Fitt"
  },
  {
   "id": "STAGE4A-094",
   "jp": "シルク　　　　[n]行くぞ！[WK]",
-  "en": "",
+  "en": "Silk! Let's go!",
   "line": 802,
-  "count": 2
+  "count": 2,
+  "speaker": "Fitt"
  }
 ]
