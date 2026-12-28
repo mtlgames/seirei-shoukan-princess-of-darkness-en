@@ -23,3 +23,4 @@ D1-D8 are the owner's standing answers for unattended runs.
 | D13 | 2026-12-28 | Attack plates (74px) | shorten, condensed font | Condensed font at double height; every name whole, except that a paired kanji name (飛燕・燕返し) is one English name |
 | D14 | 2026-12-28 | 魔 in the narration and dialogue | evil, demonic, dark power | "Demonic" (once "our own power", Zazan speaking): 魔 is the force that balances 聖, and the script keeps it apart from 悪, moral evil. 妖気 is a "demonic aura". From the phase 6 review |
 | D15 | 2026-12-28 | 経験値 in battle messages | EXP, experience | "experience" spelled out (D4): it fits both the windows and the strings' own bytes. The status panel's "Exp" is the original art. Agent's default, from the second phase 6 review |
+| D16 | 2026-12-28 | Publish v1.0 | - | The user asked to publish, then clean up: repository made public, GitHub release v1.0. D6's "no publishing" still holds for later versions until the user asks |

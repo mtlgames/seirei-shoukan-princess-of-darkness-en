@@ -2,7 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release (done). Phases 0 through 9 passed 2026-12-28. Nothing is published.
+- **Phase:** 9. Release (done). Phases 0 through 9 passed 2026-12-28. v1.0 published the same day, repository
+  public: https://github.com/mtlgames/seirei-shoukan-princess-of-darkness-en/releases/tag/v1.0
+- **Cleaned after the release** (the skill's `clean.py`): `build/`, `work/disc/`, `work/playtest/`, most QA frames, and
+  pcsx, armips and xdelta3 in `tools/` are deleted. Before the next build, refetch those three with `fetch_emu.py`
+  (`AGENTS.md` §Paths has the versions), then `python -X utf8 tools/build.py --split`. Kept: `rom/`, `release/`,
+  `work/states/`, the QA verdicts and their sheets, the playtest reports (`work/review/playtest/`).
 - **Release:** `release/Seirei_Shoukan_Princess_of_Darkness_EN_v1.0.zip` (xdelta for Track 1 and the README), made by
   `python -X utf8 tools/release.py --version 1.0 --force` (all gates, about 10 minutes). Track 2 and the `.cue` of the
   dump stay as they are; `build/release/` holds that layout, playable.
@@ -30,7 +35,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `--debugger`, about 5x faster. `view.py` covers script files only, not the strings inside the EXEs.
 - **Open bugs:** none known in the game. PCSX-Redux's recompiler crashes in the opening movie (`docs/skill-gotchas.md`).
 - **Waiting on the user:** nothing that stops the work.
-  - Publishing: not done (no GitHub release, repository visibility unchanged).
   - Credits: the kanji names of staff and minor cast have no printed reading, so some romanizations are guesses, the
     least sure being Gaten Kurauchi (蔵内我天), Hiroshi Fujioka (藤岡央), Hideaki Maetomo (前塘英昭) and the company
     Samtack (サムタック). Corrections go in `gfx/text.json`.
